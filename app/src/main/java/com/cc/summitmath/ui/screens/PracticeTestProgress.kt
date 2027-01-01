@@ -65,6 +65,7 @@ fun PracticeHubScreen(
     onStart: (String?) -> Unit,
 ) {
     val course by viewModel.course.collectAsState()
+    val progress by viewModel.progress.collectAsState()
     val loaded = course ?: return
     Column(Modifier.fillMaxSize()) {
         TopAppBar(
@@ -76,19 +77,24 @@ fun PracticeHubScreen(
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
             item {
-                Text("Each quiz set has 12 questions: 4 easy, 4 medium, and 4 hard. After the set, you can review every solution.", color = Muted)
-            }
-            item {
+                val last = progress.lastSets["all"]
                 SummitCard(onClick = { onStart(null) }) {
                     Text("Mixed quiz", style = MaterialTheme.typography.titleLarge)
                     Text("From every unit, easier ones first", color = Muted)
+                    if (last != null) {
+                        Text("Last score: ${last.score}/${last.total}", color = Navy)
+                    }
                 }
             }
             items(loaded.units) { unit ->
                 val look = unitLook(unit.id)
+                val last = progress.lastSets[unit.id]
                 SummitCard(onClick = { onStart(unit.id) }) {
                     Text(unit.title, style = MaterialTheme.typography.titleMedium, color = look.color)
                     Text(unit.description, color = Muted)
+                    if (last != null) {
+                        Text("Last score: ${last.score}/${last.total}", color = look.color)
+                    }
                 }
             }
         }
@@ -178,12 +184,17 @@ fun TestScreen(
         )
         LazyColumn(contentPadding = PaddingValues(20.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
             item {
+                val last = progress.tests.firstOrNull()
                 SummitCard {
                     Text("Timed practice", style = MaterialTheme.typography.titleLarge)
                     SpacerH(8)
                     Text("$questionCount questions · $minutes minutes · 4 choices each", color = Muted)
                     SpacerH(8)
                     Text("Work at a steady pace. There is no penalty for guessing, so answer every question.")
+                    if (last != null) {
+                        SpacerH(8)
+                        Text("Last score: ${last.score}/${last.total}", color = Navy)
+                    }
                     SpacerH(16)
                     SummitButton(
                         text = "Start test",

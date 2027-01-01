@@ -235,13 +235,6 @@ fun HomeScreen(
         }
         item {
             SummitButton(
-                text = "Check progress",
-                onClick = onOpenProgress,
-                modifier = Modifier.fillMaxWidth(),
-            )
-        }
-        item {
-            SummitButton(
                 text = "Parent check-in",
                 onClick = onOpenParent,
                 modifier = Modifier.fillMaxWidth(),

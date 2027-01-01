@@ -113,10 +113,13 @@ fun LessonScreen(
             error != null -> CenterMessage { Text(error!!) }
             loaded == null -> CenterMessage { CircularProgressIndicator() }
             else -> {
+                val lessonProgress = progress.lessons[loaded.id]
+                val practiceDone = (lessonProgress?.practiceTotal ?: 0) > 0 &&
+                    (lessonProgress?.practiceBest ?: 0) >= (lessonProgress?.practiceTotal ?: 0)
                 TabRow(selectedTabIndex = tab, containerColor = Cream) {
-                    Tab(selected = tab == 0, onClick = { tab = 0 }, text = { Text("Learn") })
-                    Tab(selected = tab == 1, onClick = { tab = 1 }, text = { Text("Examples") })
-                    Tab(selected = tab == 2, onClick = { tab = 2 }, text = { Text("Practice") })
+                    Tab(selected = tab == 0, onClick = { tab = 0 }, text = { Text(if (lessonProgress?.theoryRead == true) "Learn ✓" else "Learn") })
+                    Tab(selected = tab == 1, onClick = { tab = 1 }, text = { Text(if (lessonProgress?.examplesViewed == true) "Examples ✓" else "Examples") })
+                    Tab(selected = tab == 2, onClick = { tab = 2 }, text = { Text(if (practiceDone) "Practice ✓" else "Practice") })
                 }
                 when (tab) {
                     0 -> LearnTab(loaded, learnScroll) {
@@ -356,10 +359,12 @@ private fun PracticeTab(
             Text("Question ${index + 1} of ${exercises.size}", color = Muted)
             DifficultyChip(current.difficulty)
         }
-        Text(
-            if (retryIds == null) "12 questions · 4 easy, 4 medium, 4 hard" else "Retry · ${exercises.size} ${if (exercises.size == 1) "question" else "questions"}",
-            color = Navy,
-        )
+        if (retryIds != null) {
+            Text(
+                "Retry · ${exercises.size} ${if (exercises.size == 1) "question" else "questions"}",
+                color = Navy,
+            )
+        }
         SpacerH(8)
         MathText(current.prompt, textSizeSp = 18)
         current.figure?.let { figure ->

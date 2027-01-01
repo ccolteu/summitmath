@@ -35,7 +35,7 @@
     {
       "id": "place-value-q12",
       "lessonId": "place-value",
-      "lessonTitle": "Digits, Place Value, and the Equals Sign",
+      "lessonTitle": "Digits, Place Value, and the Equal Sign",
       "unitId": "number-sense",
       "difficulty": "hard",
       "prompt": "Which statement is a false equation?",
@@ -58,7 +58,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "An equation is a statement with an equals sign. It is false when the two sides name different amounts. $8 + 6 = 14$, not $15$, so $8 + 6 = 15$ is a false equation. The other three statements are true: $9 - 4 = 5$, $3 \\times 5 = 15$, and $12 \\div 3 = 4$."
+      "explanation": "An equation is a statement with an equal sign. It is false when the two sides name different amounts. $8 + 6 = 14$, not $15$, so $8 + 6 = 15$ is a false equation. The other three statements are true: $9 - 4 = 5$, $3 \\times 5 = 15$, and $12 \\div 3 = 4$."
     },
     {
       "id": "equations-q6",

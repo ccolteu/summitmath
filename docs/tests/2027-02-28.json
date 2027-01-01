@@ -119,14 +119,14 @@
     {
       "id": "place-value-q8",
       "lessonId": "place-value",
-      "lessonTitle": "Digits, Place Value, and the Equals Sign",
+      "lessonTitle": "Digits, Place Value, and the Equal Sign",
       "unitId": "number-sense",
       "difficulty": "hard",
-      "prompt": "Maya says $4 + 7 = 12$ because she added $4 + 8$ by mistake. Which statement correctly uses the equals sign?",
+      "prompt": "Maya says $4 + 7 = 12$ because she added $4 + 8$ by mistake. Which statement correctly uses the equal sign?",
       "choices": [
         {
           "id": "a",
-          "text": "$4 + 7 = 12$ is true, because Maya wrote an equals sign."
+          "text": "$4 + 7 = 12$ is true, because Maya wrote an equal sign."
         },
         {
           "id": "b",
@@ -142,7 +142,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The equals sign means the amount on the left is the same amount as the amount on the right. $4 + 7 = 11$ is true because both sides name $11$. $4 + 7 = 12$ is false because $11$ and $12$ are different amounts. Writing an equals sign does not make a statement true. Whether a number is odd does not decide whether an equation is true."
+      "explanation": "The equal sign means the amount on the left is the same amount as the amount on the right. $4 + 7 = 11$ is true because both sides name $11$. $4 + 7 = 12$ is false because $11$ and $12$ are different amounts. Writing an equal sign does not make a statement true. Whether a number is odd does not decide whether an equation is true."
     },
     {
       "id": "probability-q10",

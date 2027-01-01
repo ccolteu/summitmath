@@ -870,7 +870,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "An algebraic expression is a combination of numbers, variables, and operations with no equals sign. $2x + 9$ has no equals sign, so it is an expression. Each of the other choices includes an equals sign, so each is an equation."
+      "explanation": "An algebraic expression is a combination of numbers, variables, and operations with no equal sign. $2x + 9$ has no equal sign, so it is an expression. Each of the other choices includes an equal sign, so each is an equation."
     },
     {
       "id": "multiply-divide-integers-q1",
@@ -931,7 +931,7 @@
     {
       "id": "place-value-q6",
       "lessonId": "place-value",
-      "lessonTitle": "Digits, Place Value, and the Equals Sign",
+      "lessonTitle": "Digits, Place Value, and the Equal Sign",
       "unitId": "number-sense",
       "difficulty": "medium",
       "prompt": "A library has $8{,}305$ books. Which sum shows the value of each nonzero digit in $8{,}305$?",

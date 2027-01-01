@@ -76,7 +76,7 @@ private fun CoordinateCanvas(figure: Figure) {
     Canvas(
         modifier = Modifier
             .fillMaxWidth()
-            .height(280.dp),
+            .height(300.dp),
     ) {
         val plot = equalPlot(figure)
         drawGrid(figure, plot)
@@ -134,6 +134,10 @@ private fun CoordinateCanvas(figure: Figure) {
             drawLabel("rise", Offset(corner.x + 28f, (corner.y + end.y) / 2f), Teal, clamp = true)
         }
         val occupied = mutableListOf<FigureLabelBox>()
+        figure.points.forEach { point ->
+            val pos = plot.toScreen(point.x, point.y)
+            occupied += FigureLabelBox(pos.x - 12f, pos.y - 12f, pos.x + 12f, pos.y + 12f)
+        }
         val strokes = coordinateLabelStrokes(figure, plot)
         figure.points.forEach { point ->
             val pos = plot.toScreen(point.x, point.y)
@@ -368,7 +372,7 @@ private fun DrawScope.equalPlot(figure: Figure): PlotMap {
     val padLeft = 36f
     val padRight = 18f
     val padTop = 16f
-    val padBottom = 28f
+    val padBottom = 56f
     val availW = size.width - padLeft - padRight
     val availH = size.height - padTop - padBottom
     val xSpan = (figure.xMax - figure.xMin).coerceAtLeast(1.0)
@@ -430,8 +434,26 @@ private fun DrawScope.drawAxes(figure: Figure, plot: PlotMap) {
 
 private fun coordinateLabelStrokes(figure: Figure, plot: PlotMap): List<Pair<Offset, Offset>> {
     val strokes = mutableListOf<Pair<Offset, Offset>>()
+    figure.lines.forEach { line ->
+        if (line.x != null) {
+            strokes += plot.toScreen(line.x, figure.yMin) to plot.toScreen(line.x, figure.yMax)
+        } else {
+            val m = line.m ?: return@forEach
+            val b = line.b ?: 0.0
+            val clipped = clipLine(m, b, figure.xMin, figure.xMax, figure.yMin, figure.yMax) ?: return@forEach
+            strokes += plot.toScreen(clipped.first.first, clipped.first.second) to
+                plot.toScreen(clipped.second.first, clipped.second.second)
+        }
+    }
+    figure.verticalGuides.forEach { x ->
+        strokes += plot.toScreen(x, figure.yMax) to plot.toScreen(x, figure.yMin)
+    }
     figure.segments.forEach { segment ->
         strokes += plot.toScreen(segment.x1, segment.y1) to plot.toScreen(segment.x2, segment.y2)
+    }
+    figure.riseRun?.let { rise ->
+        strokes += plot.toScreen(rise.x1, rise.y1) to plot.toScreen(rise.x2, rise.y1)
+        strokes += plot.toScreen(rise.x2, rise.y1) to plot.toScreen(rise.x2, rise.y2)
     }
     figure.rightAngles.forEach { mark ->
         val v = plot.toScreen(mark.x, mark.y)
@@ -481,6 +503,12 @@ private fun DrawScope.placeCoordinatePointLabel(
         Offset(pos.x - 28f, pos.y - 28f) to Paint.Align.RIGHT,
         Offset(pos.x + 28f, pos.y + 32f) to Paint.Align.LEFT,
         Offset(pos.x - 28f, pos.y + 32f) to Paint.Align.RIGHT,
+        Offset(pos.x + 40f, pos.y - 36f) to Paint.Align.LEFT,
+        Offset(pos.x - 40f, pos.y - 36f) to Paint.Align.RIGHT,
+        Offset(pos.x + 40f, pos.y + 40f) to Paint.Align.LEFT,
+        Offset(pos.x - 40f, pos.y + 40f) to Paint.Align.RIGHT,
+        Offset(pos.x, pos.y - 42f) to Paint.Align.CENTER,
+        Offset(pos.x, pos.y + 46f) to Paint.Align.CENTER,
     )
     var best = candidates.first()
     var bestScore = Float.POSITIVE_INFINITY
@@ -502,6 +530,11 @@ private fun DrawScope.placeCoordinatePointLabel(
     return best
 }
 
+private fun xAxisLabelBaseline(axisY: Float): Float {
+    val metrics = figureLabelPaint(Muted, Paint.Align.CENTER, 26f).fontMetrics
+    return axisY + 6f + 8f - metrics.ascent
+}
+
 private fun DrawScope.drawAxesLabels(figure: Figure, plot: PlotMap) {
     val originX = figure.xMin <= 0.0 && figure.xMax >= 0.0
     val originY = figure.yMin <= 0.0 && figure.yMax >= 0.0
@@ -514,7 +547,7 @@ private fun DrawScope.drawAxesLabels(figure: Figure, plot: PlotMap) {
         for (x in xStart..xEnd step step) {
             if (x == 0) continue
             val pos = plot.toScreen(x.toDouble(), 0.0)
-            drawLabel(x.toString(), Offset(pos.x, pos.y + 26f), Muted, clamp = true)
+            drawLabel(x.toString(), Offset(pos.x, xAxisLabelBaseline(pos.y)), Muted, clamp = true)
         }
     }
     if (originX) {
@@ -526,7 +559,7 @@ private fun DrawScope.drawAxesLabels(figure: Figure, plot: PlotMap) {
     }
     if (originX && originY) {
         val origin = plot.toScreen(0.0, 0.0)
-        drawLabel("0", Offset(origin.x - 14f, origin.y + 24f), Muted, align = Paint.Align.RIGHT, clamp = true)
+        drawLabel("0", Offset(origin.x - 14f, xAxisLabelBaseline(origin.y)), Muted, align = Paint.Align.RIGHT, clamp = true)
     }
     drawLabel(figure.xLabel ?: "x", plot.toScreen(figure.xMax, 0.0).let { Offset(it.x - 4f, it.y - 16f) }, Ink, clamp = true)
     drawLabel(figure.yLabel ?: "y", plot.toScreen(0.0, figure.yMax).let { Offset(it.x + 16f, it.y + 14f) }, Ink, clamp = true)

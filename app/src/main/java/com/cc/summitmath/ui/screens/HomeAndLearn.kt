@@ -32,6 +32,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.cc.summitmath.progress.DAILY_GOAL
+import com.cc.summitmath.content.weekYearLabel
 import com.cc.summitmath.progress.dailyCountToday
 import com.cc.summitmath.progress.lessonsLeftInUnit
 import com.cc.summitmath.progress.daysPracticedThisWeek
@@ -72,6 +73,7 @@ fun HomeScreen(
     val error by viewModel.error.collectAsState()
     val course by viewModel.course.collectAsState()
     val progress by viewModel.progress.collectAsState()
+    val weeklyTest by viewModel.weeklyTest.collectAsState()
 
     if (loading) {
         CenterMessage { CircularProgressIndicator() }
@@ -234,10 +236,15 @@ fun HomeScreen(
                 }
                 SummitCard(modifier = Modifier.weight(1f), onClick = onOpenTest) {
                     Text("Timed test", style = MaterialTheme.typography.titleMedium)
+                    val weekLabel = weeklyTest?.weekYearLabel()
                     Text(
-                        if (lastTest != null) "Last score: ${lastTest.score}/${lastTest.total}" else "34 questions · 45 min",
+                        weekLabel
+                            ?: if (lastTest != null) "Last score: ${lastTest.score}/${lastTest.total}" else "34 questions · 45 min",
                         color = Muted,
                     )
+                    if (weekLabel != null && lastTest != null) {
+                        Text("Last score: ${lastTest.score}/${lastTest.total}", color = Muted)
+                    }
                 }
             }
         }

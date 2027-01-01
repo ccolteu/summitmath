@@ -12,6 +12,8 @@ import java.net.URL
 @Serializable
 data class WeeklyTest(
     val weekId: String,
+    val week: Int = 0,
+    val year: Int = 0,
     val minutes: Int = 45,
     val questions: List<WeeklyQuestion>,
 )
@@ -74,6 +76,10 @@ class WeeklyTestStore(context: Context) {
     private fun validate(test: WeeklyTest) {
         require(test.weekId.isNotBlank()) { "Weekly test is missing a week id." }
         require(test.questions.isNotEmpty()) { "Weekly test has no questions." }
+        if (test.week != 0 || test.year != 0) {
+            require(test.week in 1..53) { "Weekly test week must be between 1 and 53." }
+            require(test.year in 2000..2100) { "Weekly test year is missing." }
+        }
         test.questions.forEach { question ->
             require(question.choices.size == 4) { "Question ${question.id} needs 4 choices." }
             require(question.choices.any { it.id == question.answerId }) {
@@ -85,6 +91,23 @@ class WeeklyTestStore(context: Context) {
     companion object {
         const val CURRENT_URL = "https://ccolteu.github.io/summitmath/tests/current.json"
     }
+}
+
+fun WeeklyTest.weekYearLabel(): String? {
+    val resolvedWeek: Int
+    val resolvedYear: Int
+    if (week in 1..53 && year in 2000..2100) {
+        resolvedWeek = week
+        resolvedYear = year
+    } else {
+        val iso = Regex("""^(\d{4})-W(\d{1,2})$""", RegexOption.IGNORE_CASE).matchEntire(weekId)
+        val stamp = Regex("""^(\d{4})-(\d{1,2})$""").matchEntire(weekId)
+        val match = iso ?: stamp ?: return null
+        resolvedYear = match.groupValues[1].toInt()
+        resolvedWeek = match.groupValues[2].toInt()
+        if (resolvedWeek !in 1..53) return null
+    }
+    return "Week $resolvedWeek, $resolvedYear"
 }
 
 fun WeeklyTest.toPracticeItems(courseId: String): List<PracticeItem> {

@@ -36,6 +36,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.cc.summitmath.content.PracticeItem
+import com.cc.summitmath.content.weekYearLabel
 import com.cc.summitmath.ui.SummitViewModel
 import com.cc.summitmath.ui.components.DifficultyChip
 import com.cc.summitmath.ui.components.ScoreCard
@@ -192,12 +193,12 @@ fun TestScreen(
                 val last = progress.tests.firstOrNull()
                 SummitCard {
                     Text("Timed practice", style = MaterialTheme.typography.titleLarge)
+                    weeklyTest?.weekYearLabel()?.let { label ->
+                        SpacerH(8)
+                        Text(label, color = Navy)
+                    }
                     SpacerH(8)
                     Text("$questionCount questions · $minutes minutes · 4 choices each", color = Muted)
-                    if (weeklyTest != null) {
-                        SpacerH(6)
-                        Text("This week's test", color = Navy)
-                    }
                     SpacerH(8)
                     Text("Work at a steady pace. There is no penalty for guessing, so answer every question.")
                     if (last != null) {
@@ -254,10 +255,11 @@ fun TestRunScreen(
             else -> QuestionSession(
                 items = loaded,
                 timedSeconds = minutes * 60,
+                setLabel = weeklyTest?.weekYearLabel(),
                 onAnswer = { item, correct ->
                     viewModel.recordAnswer(item.lessonId, item.exercise.id, correct)
                 },
-                resultTitle = "Timed test",
+                resultTitle = weeklyTest?.weekYearLabel() ?: "Timed test",
                 lastScore = previousTest?.score,
                 lastTotal = previousTest?.total,
                 onFinished = { score, total, seconds ->

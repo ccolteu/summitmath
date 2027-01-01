@@ -39,6 +39,7 @@ class SummitViewModel(application: Application) : AndroidViewModel(application) 
 
     init {
         refresh()
+        viewModelScope.launch { refreshWeeklyTest() }
         viewModelScope.launch {
             progressStore.courseProgress("math").collect {
                 progressLoaded.value = true

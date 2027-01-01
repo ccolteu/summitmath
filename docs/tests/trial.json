@@ -1,5 +1,7 @@
 {
-  "weekId": "trial",
+  "weekId": "2027-1",
+  "week": 1,
+  "year": 2027,
   "minutes": 45,
   "questions": [
     {
@@ -347,7 +349,7 @@
               "l",
               "m"
             ],
-            "given": "108°",
+            "given": "108\u00b0",
             "givenIndex": 3
           }
         ]

@@ -201,6 +201,7 @@ fun SummitApp(viewModel: SummitViewModel = viewModel()) {
                     viewModel = viewModel,
                     firstRun = false,
                     onDone = { navController.popBackStack() },
+                    onOpenLesson = { navController.navigate("lesson/$it") },
                 )
             }
         }

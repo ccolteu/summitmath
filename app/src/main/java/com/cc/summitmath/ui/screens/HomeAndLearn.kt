@@ -2,14 +2,11 @@ package com.cc.summitmath.ui.screens
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -58,8 +55,18 @@ import com.cc.summitmath.ui.components.SummitCard
 import com.cc.summitmath.ui.components.TwoStats
 import com.cc.summitmath.ui.components.UnitPathStrip
 import com.cc.summitmath.ui.components.WeekStrip
+import com.cc.summitmath.ui.components.ChallengeBanner
+import com.cc.summitmath.ui.components.MathWorldBanner
+import com.cc.summitmath.ui.components.QuizBanner
+import com.cc.summitmath.ui.components.TodayBanner
+import com.cc.summitmath.ui.components.WarmupBanner
+import com.cc.summitmath.ui.components.WeekBanner
+import com.cc.summitmath.ui.components.WorldBanner
+import com.cc.summitmath.ui.components.WorldMapStop
+import com.cc.summitmath.ui.components.WorldPathJoin
 import com.cc.summitmath.ui.components.unitGrades
 import com.cc.summitmath.ui.components.unitLook
+import com.cc.summitmath.ui.components.worldTitle
 import com.cc.summitmath.ui.theme.Cream
 import com.cc.summitmath.ui.theme.Muted
 import com.cc.summitmath.ui.theme.Navy
@@ -146,13 +153,20 @@ fun HomeScreen(
                 remaining > 0 -> "$remaining questions left for today's goal"
                 else -> continueLesson?.title ?: "Lesson 1"
             }
-            val unitTitle = unit?.title ?: "Numbers"
+            val continueUnitId = continueLesson?.unitId ?: loaded.units.firstOrNull()?.id.orEmpty()
+            val unitTitle = unit?.let { worldTitle(it.id) } ?: "Numbers World"
             val unitLine = when (leftInUnit) {
                 1 -> "$unitTitle (1 lesson left)"
                 else -> "$unitTitle ($leftInUnit lessons left)"
             }
-            SummitCard(onClick = { continueLesson?.let { onOpenLesson(it.id) } ?: onOpenLearn() }) {
+            SummitCard(
+                onClick = { continueLesson?.let { onOpenLesson(it.id) } ?: onOpenLearn() },
+                background = continueLook.soft,
+                border = continueLook.color,
+            ) {
                 SectionLabel("Next")
+                WorldBanner(unitId = continueUnitId, height = 108)
+                SpacerH(12)
                 Text(headline, style = MaterialTheme.typography.titleLarge)
                 SpacerH(6)
                 Text(unitLine, color = continueLook.color)
@@ -161,6 +175,7 @@ fun HomeScreen(
                     text = "Start",
                     onClick = { continueLesson?.let { onOpenLesson(it.id) } ?: onOpenLearn() },
                     modifier = Modifier.fillMaxWidth(),
+                    color = continueLook.color,
                 )
             }
         }
@@ -171,9 +186,9 @@ fun HomeScreen(
             }
             SummitCard(onClick = onOpenTest) {
                 SectionLabel("New test every week")
-                Text("Timed test", style = MaterialTheme.typography.titleLarge)
-                SpacerH(6)
-                Text(weekLabel, color = Navy)
+                ChallengeBanner()
+                SpacerH(12)
+                Text("Timed test - $weekLabel", style = MaterialTheme.typography.titleLarge)
                 SpacerH(6)
                 Text(weeklyTestCountdownLine(), color = Muted)
                 if (lastTest != null) {
@@ -191,7 +206,9 @@ fun HomeScreen(
         item {
             SummitCard {
                 Text("Today", style = MaterialTheme.typography.titleLarge)
-                SpacerH(8)
+                SpacerH(10)
+                TodayBanner()
+                SpacerH(10)
                 if (todayCount >= DAILY_GOAL) {
                     Text("$todayCount answered · goal reached")
                 } else {
@@ -221,7 +238,9 @@ fun HomeScreen(
         item {
             SummitCard {
                 Text("This week", style = MaterialTheme.typography.titleLarge)
-                SpacerH(8)
+                SpacerH(10)
+                WeekBanner()
+                SpacerH(10)
                 Text("${daysPracticedThisWeek(progress)} of 7 days practiced", color = Muted)
                 SpacerH(12)
                 WeekStrip(weekDays, practicedDays)
@@ -229,9 +248,11 @@ fun HomeScreen(
         }
         item {
             SummitCard(onClick = onOpenProgress) {
-                Text("Course map", style = MaterialTheme.typography.titleLarge)
-                SpacerH(8)
-                Text("${loaded.units.size} units · ${loaded.lessons.size} lessons")
+                Text("Progress", style = MaterialTheme.typography.titleLarge)
+                SpacerH(10)
+                MathWorldBanner()
+                SpacerH(12)
+                Text("${loaded.units.size} worlds · ${loaded.lessons.size} lessons")
                 SpacerH(10)
                 ProgressBar(completion)
                 SpacerH(12)
@@ -246,37 +267,28 @@ fun HomeScreen(
             }
         }
         item {
-            Row(
-                horizontalArrangement = Arrangement.spacedBy(12.dp),
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .height(IntrinsicSize.Min),
-            ) {
-                val lastQuiz = progress.lastSets["all"]
-                SummitCard(
-                    modifier = Modifier
-                        .weight(1f)
-                        .fillMaxHeight(),
-                    onClick = onOpenWarmup,
-                ) {
-                    Text("Warm-up", style = MaterialTheme.typography.titleMedium)
-                    Text(
-                        if (progress.missed.isNotEmpty()) "From recent misses" else "A short set to start",
-                        color = Muted,
-                    )
-                }
-                SummitCard(
-                    modifier = Modifier
-                        .weight(1f)
-                        .fillMaxHeight(),
-                    onClick = onOpenPractice,
-                ) {
-                    Text("Quiz", style = MaterialTheme.typography.titleMedium)
-                    Text(
-                        if (lastQuiz != null) "Last score: ${lastQuiz.score}/${lastQuiz.total}" else "12 questions",
-                        color = Muted,
-                    )
-                }
+            SummitCard(onClick = onOpenWarmup) {
+                Text("Warm-up", style = MaterialTheme.typography.titleLarge)
+                SpacerH(10)
+                WarmupBanner()
+                SpacerH(10)
+                Text(
+                    if (progress.missed.isNotEmpty()) "From recent misses" else "A short set to start",
+                    color = Muted,
+                )
+            }
+        }
+        item {
+            val lastQuiz = progress.lastSets["all"]
+            SummitCard(onClick = onOpenPractice) {
+                Text("Quiz", style = MaterialTheme.typography.titleLarge)
+                SpacerH(10)
+                QuizBanner()
+                SpacerH(10)
+                Text(
+                    if (lastQuiz != null) "Last score: ${lastQuiz.score}/${lastQuiz.total}" else "12 questions",
+                    color = Muted,
+                )
             }
         }
         item {
@@ -336,6 +348,8 @@ fun LearnScreen(
                     )
                 }
             } else {
+                val continueId = progress.lastLessonId ?: loaded.lessons.firstOrNull()?.id
+                val hereUnitId = loaded.lessons.firstOrNull { it.id == continueId }?.unitId
                 items(loaded.units.size) { index ->
                     val unit = loaded.units[index]
                     val look = unitLook(unit.id)
@@ -348,16 +362,22 @@ fun LearnScreen(
                         val last = unitLessons.maxOf { it.number }
                         if (first == last) "Lesson $first" else "Lessons $first-$last"
                     } ?: "No lessons"
-                    CoursePathStop(
-                        look = look,
-                        title = unit.title,
-                        subtitle = "$lessonRange · ${unit.description}",
-                        progress = unitProgress,
-                        done = done,
-                        last = index == loaded.units.lastIndex,
-                        grades = unitGrades(unitLessons),
-                        onClick = { onOpenUnit(unit.id) },
-                    )
+                    Column {
+                        WorldMapStop(
+                            unitId = unit.id,
+                            title = worldTitle(unit.id),
+                            subtitle = "$lessonRange · ${unit.description}",
+                            progress = unitProgress,
+                            done = done,
+                            here = unit.id == hereUnitId,
+                            alignEnd = index % 2 == 1,
+                            grades = unitGrades(unitLessons),
+                            onClick = { onOpenUnit(unit.id) },
+                        )
+                        if (index != loaded.units.lastIndex) {
+                            WorldPathJoin(look.color)
+                        }
+                    }
                 }
             }
         }
@@ -381,7 +401,7 @@ fun UnitScreen(
 
     Column(Modifier.fillMaxSize()) {
         TopAppBar(
-            title = { Text(unit.title, color = look.color) },
+            title = { Text(worldTitle(unit.id), color = look.color) },
             navigationIcon = {
                 IconButton(onClick = onBack) {
                     Icon(Icons.AutoMirrored.Outlined.ArrowBack, contentDescription = "Back")
@@ -394,6 +414,8 @@ fun UnitScreen(
             verticalArrangement = Arrangement.spacedBy(0.dp),
         ) {
             item {
+                WorldBanner(unitId = unit.id)
+                SpacerH(14)
                 Text(unit.description, color = Muted, modifier = Modifier.padding(bottom = 16.dp))
             }
             items(lessons.size) { index ->

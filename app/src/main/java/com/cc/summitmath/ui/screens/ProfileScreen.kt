@@ -36,11 +36,16 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.cc.summitmath.progress.avatarUnlockHint
 import com.cc.summitmath.progress.avatarUnlocked
+import com.cc.summitmath.progress.lessonCompletion
 import com.cc.summitmath.ui.SummitViewModel
+import com.cc.summitmath.ui.components.SkillLesson
+import com.cc.summitmath.ui.components.SkillPath
+import com.cc.summitmath.ui.components.SkillWorld
 import com.cc.summitmath.ui.components.SpacerH
 import com.cc.summitmath.ui.components.StudentAvatar
 import com.cc.summitmath.ui.components.SummitButton
 import com.cc.summitmath.ui.components.studentAvatars
+import com.cc.summitmath.ui.components.worldTitle
 import com.cc.summitmath.ui.theme.Cream
 import com.cc.summitmath.ui.theme.Muted
 
@@ -50,6 +55,7 @@ fun ProfileScreen(
     viewModel: SummitViewModel,
     firstRun: Boolean,
     onDone: () -> Unit,
+    onOpenLesson: ((String) -> Unit)? = null,
 ) {
     val progress by viewModel.progress.collectAsState()
     val course by viewModel.course.collectAsState()
@@ -116,6 +122,26 @@ fun ProfileScreen(
                     StudentAvatar(option.id, size = 52, locked = true, showLockBadge = false)
                     Text(avatarUnlockHint(option.id).orEmpty(), color = Muted)
                 }
+            }
+            val loaded = course
+            if (!firstRun && loaded != null && onOpenLesson != null) {
+                SpacerH(8)
+                SkillPath(
+                    worlds = loaded.units.map { unit ->
+                        SkillWorld(
+                            unitId = unit.id,
+                            title = worldTitle(unit.id),
+                            lessons = loaded.lessons.filter { it.unitId == unit.id }.map { lesson ->
+                                SkillLesson(
+                                    id = lesson.id,
+                                    number = lesson.number,
+                                    done = lessonCompletion(progress.lessons[lesson.id]) >= 1f,
+                                )
+                            },
+                        )
+                    },
+                    onOpenLesson = onOpenLesson,
+                )
             }
             SpacerH(8)
             SummitButton(

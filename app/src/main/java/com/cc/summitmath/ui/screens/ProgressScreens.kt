@@ -46,14 +46,16 @@ import com.cc.summitmath.progress.practicedOn
 import com.cc.summitmath.progress.unitFinished
 import com.cc.summitmath.ui.SummitViewModel
 import com.cc.summitmath.ui.components.BadgeShelf
+import com.cc.summitmath.ui.components.MathWorldBanner
 import com.cc.summitmath.ui.components.ProgressBar
 import com.cc.summitmath.ui.components.SpacerH
 import com.cc.summitmath.ui.components.SummitButton
 import com.cc.summitmath.ui.components.SummitCard
 import com.cc.summitmath.ui.components.TwoStats
-import com.cc.summitmath.ui.components.UnitDot
 import com.cc.summitmath.ui.components.WeekStrip
+import com.cc.summitmath.ui.components.WorldBanner
 import com.cc.summitmath.ui.components.unitLook
+import com.cc.summitmath.ui.components.worldTitle
 import com.cc.summitmath.ui.theme.Cream
 import com.cc.summitmath.ui.theme.Muted
 import com.cc.summitmath.ui.theme.Navy
@@ -86,6 +88,9 @@ fun ProgressScreen(
         )
         LazyColumn(contentPadding = PaddingValues(20.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
             item {
+                MathWorldBanner()
+            }
+            item {
                 SummitCard {
                     Text("This week", style = MaterialTheme.typography.titleLarge)
                     SpacerH(8)
@@ -105,13 +110,10 @@ fun ProgressScreen(
             loaded.units.forEach { unit ->
                 val look = unitLook(unit.id)
                 item {
-                    Row(
-                        modifier = Modifier.padding(top = 8.dp),
-                        verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(10.dp),
-                    ) {
-                        UnitDot(look = look, filled = true, size = 18, label = "")
-                        Text(unit.title, style = MaterialTheme.typography.titleMedium, color = look.color)
+                    Column(modifier = Modifier.padding(top = 8.dp)) {
+                        WorldBanner(unitId = unit.id, height = 112)
+                        SpacerH(10)
+                        Text(worldTitle(unit.id), style = MaterialTheme.typography.titleMedium, color = look.color)
                     }
                 }
                 items(loaded.lessons.filter { it.unitId == unit.id }) { lessonRef ->

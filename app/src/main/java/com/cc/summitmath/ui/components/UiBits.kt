@@ -6,8 +6,10 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
@@ -65,13 +67,14 @@ fun SummitButton(
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
     enabled: Boolean = true,
+    color: Color = Navy,
 ) {
     Button(
         onClick = onClick,
         enabled = enabled,
         modifier = modifier,
         colors = ButtonDefaults.buttonColors(
-            containerColor = Navy,
+            containerColor = color,
             contentColor = Color.White,
             disabledContainerColor = SoftNavy,
             disabledContentColor = Muted,
@@ -90,6 +93,8 @@ fun SummitButton(
 fun SummitCard(
     modifier: Modifier = Modifier,
     onClick: (() -> Unit)? = null,
+    background: Color = Card,
+    border: Color = Line,
     content: @Composable () -> Unit,
 ) {
     val shape = RoundedCornerShape(20.dp)
@@ -97,8 +102,8 @@ fun SummitCard(
         modifier = modifier
             .fillMaxWidth()
             .clip(shape)
-            .background(Card)
-            .border(1.dp, Line, shape)
+            .background(background)
+            .border(1.dp, border, shape)
             .then(if (onClick != null) Modifier.clickable(onClick = onClick) else Modifier)
             .padding(18.dp),
     ) {
@@ -213,9 +218,10 @@ fun ProgressBar(value: Float, modifier: Modifier = Modifier, color: Color = Teal
 }
 
 @Composable
-fun StatPill(label: String, value: String) {
+fun StatPill(label: String, value: String, modifier: Modifier = Modifier) {
     Column(
-        modifier = Modifier
+        modifier = modifier
+            .fillMaxWidth()
             .clip(RoundedCornerShape(16.dp))
             .background(SoftNavy)
             .padding(horizontal = 14.dp, vertical = 10.dp),
@@ -264,9 +270,14 @@ fun SpacerW(width: Int) {
 
 @Composable
 fun TwoStats(leftLabel: String, leftValue: String, rightLabel: String, rightValue: String) {
-    Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
-        Box(Modifier.weight(1f)) { StatPill(leftLabel, leftValue) }
-        Box(Modifier.weight(1f)) { StatPill(rightLabel, rightValue) }
+    Row(
+        horizontalArrangement = Arrangement.spacedBy(10.dp),
+        modifier = Modifier
+            .fillMaxWidth()
+            .height(IntrinsicSize.Min),
+    ) {
+        StatPill(leftLabel, leftValue, Modifier.weight(1f).fillMaxHeight())
+        StatPill(rightLabel, rightValue, Modifier.weight(1f).fillMaxHeight())
     }
 }
 

@@ -34,18 +34,24 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import com.cc.summitmath.content.PracticeItem
 import com.cc.summitmath.content.weekYearLabel
+import com.cc.summitmath.progress.currentDisplayWeekYear
 import com.cc.summitmath.progress.weeklyTestCountdownLine
 import com.cc.summitmath.ui.SummitViewModel
 import com.cc.summitmath.ui.components.DifficultyChip
 import com.cc.summitmath.ui.components.GradeChip
+import com.cc.summitmath.ui.components.ChallengeBanner
+import com.cc.summitmath.ui.components.QuizBanner
 import com.cc.summitmath.ui.components.ScoreCard
 import com.cc.summitmath.ui.components.ScoreSlice
 import com.cc.summitmath.ui.components.SpacerH
 import com.cc.summitmath.ui.components.SummitButton
 import com.cc.summitmath.ui.components.SummitCard
+import com.cc.summitmath.ui.components.WarmupBanner
 import com.cc.summitmath.ui.components.balancedPracticeSet
 import com.cc.summitmath.ui.components.scoreDetail
 import com.cc.summitmath.ui.components.unitLook
@@ -79,6 +85,9 @@ fun PracticeHubScreen(
             contentPadding = PaddingValues(20.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
+            item {
+                QuizBanner()
+            }
             item {
                 val last = progress.lastSets["all"]
                 SummitCard(onClick = { onStart(null) }) {
@@ -146,6 +155,9 @@ fun PracticeSessionScreen(
             },
             colors = TopAppBarDefaults.topAppBarColors(containerColor = Cream),
         )
+        if (unitId == "warmup") {
+            WarmupBanner(modifier = Modifier.padding(horizontal = 20.dp, vertical = 8.dp))
+        }
         when {
             error != null -> CenterMessage { Text(error!!) }
             items == null -> CenterMessage { CircularProgressIndicator() }
@@ -186,19 +198,17 @@ fun TestScreen(
     }
 
     Column(Modifier.fillMaxSize()) {
-        TopAppBar(
-            title = { Text("Timed test") },
-            colors = TopAppBarDefaults.topAppBarColors(containerColor = Cream),
-        )
         LazyColumn(contentPadding = PaddingValues(20.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
             item {
+                ChallengeBanner()
+            }
+            item {
                 val last = progress.tests.firstOrNull()
+                val weekLabel = weeklyTest?.weekYearLabel() ?: currentDisplayWeekYear().let { (week, year) ->
+                    "Week $week, $year"
+                }
                 SummitCard {
-                    Text("Timed practice", style = MaterialTheme.typography.titleLarge)
-                    weeklyTest?.weekYearLabel()?.let { label ->
-                        SpacerH(8)
-                        Text(label, color = Navy)
-                    }
+                    Text("Timed test - $weekLabel", style = MaterialTheme.typography.titleLarge)
                     SpacerH(8)
                     Text(weeklyTestCountdownLine(), color = Muted)
                     SpacerH(8)
@@ -247,19 +257,31 @@ fun TestRunScreen(
         items = viewModel.timedTestItems()
     }
 
+    val weekLabel = weeklyTest?.weekYearLabel() ?: currentDisplayWeekYear().let { (week, year) ->
+        "Week $week, $year"
+    }
     Column(Modifier.fillMaxSize()) {
-        TopAppBar(
-            title = { Text("Timed test") },
-            colors = TopAppBarDefaults.topAppBarColors(containerColor = Cream),
-        )
         val loaded = items
         when {
-            loaded == null -> CenterMessage { CircularProgressIndicator() }
-            loaded.isEmpty() -> CenterMessage { Text("Add lesson practice questions before taking a test.") }
+            loaded == null -> {
+                TopAppBar(
+                    title = { Text("Timed test - $weekLabel") },
+                    colors = TopAppBarDefaults.topAppBarColors(containerColor = Cream),
+                )
+                CenterMessage { CircularProgressIndicator() }
+            }
+            loaded.isEmpty() -> {
+                TopAppBar(
+                    title = { Text("Timed test - $weekLabel") },
+                    colors = TopAppBarDefaults.topAppBarColors(containerColor = Cream),
+                )
+                CenterMessage { Text("Add lesson practice questions before taking a test.") }
+            }
             else -> QuestionSession(
                 items = loaded,
                 timedSeconds = minutes * 60,
-                setLabel = weeklyTest?.weekYearLabel(),
+                setLabel = null,
+                headerTitle = "Timed test - $weekLabel",
                 onAnswer = { item, correct ->
                     viewModel.recordAnswer(item.lessonId, item.exercise.id, correct)
                 },
@@ -279,6 +301,7 @@ private fun QuestionSession(
     items: List<PracticeItem>,
     timedSeconds: Int?,
     setLabel: String? = null,
+    headerTitle: String? = null,
     resultTitle: String = "This set",
     saveMissesForWarmup: Boolean = true,
     lastScore: Int? = null,
@@ -371,7 +394,29 @@ private fun QuestionSession(
     }
 
     val item = items[index]
-    LazyColumn(contentPadding = PaddingValues(20.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+    Column(Modifier.fillMaxSize()) {
+        if (!headerTitle.isNullOrBlank()) {
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 20.dp, vertical = 12.dp),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Text(
+                    headerTitle,
+                    modifier = Modifier.weight(1f),
+                    style = MaterialTheme.typography.titleLarge,
+                )
+                if (timedSeconds != null) {
+                    Text(
+                        formatTime(remaining),
+                        style = MaterialTheme.typography.headlineMedium.copy(fontSize = 28.sp, fontWeight = FontWeight.Bold),
+                    )
+                }
+            }
+        }
+        LazyColumn(contentPadding = PaddingValues(20.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
         item {
             Row(
                 modifier = Modifier.fillMaxWidth(),
@@ -386,9 +431,6 @@ private fun QuestionSession(
             }
             if (!setLabel.isNullOrBlank()) {
                 Text(setLabel, color = Navy)
-            }
-            if (timedSeconds != null) {
-                Text(formatTime(remaining), style = MaterialTheme.typography.titleMedium)
             }
             SpacerH(8)
             MathText(item.exercise.prompt, textSizeSp = 18)
@@ -428,6 +470,7 @@ private fun QuestionSession(
             if (reviewing) {
                 // Practice sessions still move one question at a time, then review at the end.
             }
+        }
         }
     }
 }

@@ -160,13 +160,13 @@
       "difficulty": "medium",
       "prompt": "Maya has $18$ dollars. She buys notebooks that cost $3$ dollars each and has $3$ dollars left. If $n$ is the number of notebooks, which equation matches the story, and what is $n$?",
       "choices": [
-        { "id": "a", "text": "$3n + 3 = 18$, so $n = 5$" },
+        { "id": "a", "text": "$3n + 3 = 15$, so $n = 4$" },
         { "id": "b", "text": "$3n - 3 = 18$, so $n = 7$" },
         { "id": "c", "text": "$18 - 3n = 3$, so $n = 5$" },
         { "id": "d", "text": "$3n = 18$, so $n = 6$" }
       ],
       "answerId": "c",
-      "explanation": "Maya starts with $18$ dollars, spends $3n$ dollars, and has $3$ dollars left, so $18 - 3n = 3$. Subtract $3$ from $18$: $15 = 3n$, so $n = 5$. Check: $18 - 3 \\times 5 = 18 - 15 = 3$. The equation $3n + 3 = 18$ would mean she paid for notebooks and then gained $3$ dollars. The equation $3n = 18$ ignores the $3$ dollars left."
+      "explanation": "Maya starts with $18$ dollars, spends $3n$ dollars, and has $3$ dollars left, so $18 - 3n = 3$. Subtract $3$ from $18$: $15 = 3n$, so $n = 5$. Check: $18 - 3 \\times 5 = 18 - 15 = 3$. The equation $3n + 3 = 15$ uses $15$ instead of the starting $18$ dollars. The equation $3n = 18$ ignores the $3$ dollars left."
     },
     {
       "id": "q8",

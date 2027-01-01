@@ -49,6 +49,7 @@ kotlin {
 val copyContentPacks = tasks.register<Copy>("copyContentPacks") {
     from(rootProject.layout.projectDirectory.dir("content"))
     into(layout.projectDirectory.dir("src/main/assets/content"))
+    exclude("math/weekly-generated.json")
 }
 
 tasks.named("preBuild") {

@@ -197,7 +197,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "prompt": "Two lines are graphed. Line $r$ has equation $y = -2x + 6$. Line $s$ has equation $y = -2x + 1$. A student says the system has solution $(0, 6)$. Which statement is correct?",
+      "prompt": "Two lines are given. Line $r$ has equation $y = -2x + 6$. Line $s$ has equation $y = -2x + 1$. A student says the system has solution $(0, 6)$. Which statement is correct?",
       "choices": [
         { "id": "a", "text": "The student is right, because $(0, 6)$ lies on line $r$." },
         { "id": "b", "text": "The student is wrong. The lines are parallel with different intercepts, so the system has no solution." },

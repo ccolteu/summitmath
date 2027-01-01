@@ -192,7 +192,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "prompt": "Which statement is true?",
+      "prompt": "Which statement about primes and odd numbers is true?",
       "choices": [
         { "id": "a", "text": "$1$ is prime, because its only factor is itself." },
         { "id": "b", "text": "$0$ is odd, because it is not a counting number." },

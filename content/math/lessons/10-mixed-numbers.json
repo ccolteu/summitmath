@@ -94,12 +94,12 @@
       "prompt": "Write $\\frac{17}{5}$ as a mixed number.",
       "choices": [
         { "id": "a", "text": "$3\\frac{2}{5}$" },
-        { "id": "b", "text": "$2\\frac{7}{5}$" },
+        { "id": "b", "text": "$2\\frac{2}{5}$" },
         { "id": "c", "text": "$3\\frac{1}{5}$" },
         { "id": "d", "text": "$4\\frac{2}{5}$" }
       ],
       "answerId": "a",
-      "explanation": "Divide $17$ by $5$. $5 \\times 3 = 15$, and $17 - 15 = 2$. The quotient is $3$ and the remainder is $2$, so $\\frac{17}{5} = 3\\frac{2}{5}$. Choice $b$ leaves a remainder that is not smaller than the denominator in simplest mixed-number form. Choice $c$ uses remainder $1$. Choice $d$ uses quotient $4$, but $5 \\times 4 = 20$, which is larger than $17$."
+      "explanation": "Divide $17$ by $5$. $5 \\times 3 = 15$, and $17 - 15 = 2$. The quotient is $3$ and the remainder is $2$, so $\\frac{17}{5} = 3\\frac{2}{5}$. Choice $b$ uses quotient $2$, but $5 \\times 2 = 10$ and $17 - 10 = 7$, not $2$. Choice $c$ uses remainder $1$. Choice $d$ uses quotient $4$, but $5 \\times 4 = 20$, which is larger than $17$."
     },
     {
       "id": "q9",

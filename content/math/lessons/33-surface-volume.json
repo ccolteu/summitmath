@@ -251,7 +251,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Volume of a rectangular box is $\\ell w h = 5 \\times 3 \\times 2 = 30$. The choice $10$ multiplies only two edges. The choice $31$ is half of the surface area plus a leftover. The surface area is $2(5 \\times 3 + 5 \\times 2 + 3 \\times 2) = 2(15 + 10 + 6) = 62$, which is choice $62$."
+      "explanation": "Volume of a rectangular box is $\\ell w h = 5 \\times 3 \\times 2 = 30$. The choice $10$ multiplies only two edges. The choice $31$ is half of the surface area. The surface area is $2(5 \\times 3 + 5 \\times 2 + 3 \\times 2) = 2(15 + 10 + 6) = 62$, which is choice $62$."
     },
     {
       "id": "q2",
@@ -303,7 +303,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Volume of a cylinder $= ($area of the base$) \\times$ height. The base area is $\\pi r^2 = \\pi \\times 4 = 4\\pi$. Then $4\\pi \\times 7 = 28\\pi$. The choice $14\\pi$ uses $2\\pi r h$ with $r = 2$, which is a lateral-area style product, not the volume. The choice $4\\pi$ stops at the base area. The choice $49\\pi$ squares the height."
+      "explanation": "Volume of a cylinder $= ($area of the base$) \\times$ height. The base area is $\\pi r^2 = \\pi \\times 4 = 4\\pi$. Then $4\\pi \\times 7 = 28\\pi$. The choice $14\\pi$ uses $\\pi r h = \\pi \\times 2 \\times 7$, which is not the volume. The choice $4\\pi$ stops at the base area. The choice $49\\pi$ squares the height."
     },
     {
       "id": "q9",

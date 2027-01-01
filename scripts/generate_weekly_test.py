@@ -12,6 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 COURSE_PATH = ROOT / "content" / "math" / "course.json"
+GENERATED_PATH = ROOT / "content" / "math" / "weekly-generated.json"
 TESTS_DIR = ROOT / "docs" / "tests"
 INDEX_PATH = ROOT / "docs" / "index.html"
 QUESTION_COUNT = 34
@@ -66,31 +67,48 @@ def collect_questions() -> list[dict]:
             if exercise.get("figure") is not None:
                 question["figure"] = exercise["figure"]
             questions.append(question)
+    if GENERATED_PATH.exists():
+        questions.extend(load_json(GENERATED_PATH).get("questions") or [])
     return questions
 
 
-def pick_questions(questions: list[dict], week_id: str) -> list[dict]:
+def used_question_ids(exclude: set[str] | None = None) -> set[str]:
+    exclude = exclude or set()
+    used: set[str] = set()
+    for path in TESTS_DIR.glob("????-??-??.json"):
+        if path.name in exclude:
+            continue
+        test = load_json(path)
+        used.update(question["id"] for question in test.get("questions") or [])
+    return used
+
+
+def pick_questions(questions: list[dict], week_id: str, used_ids: set[str] | None = None) -> list[dict]:
+    used_ids = used_ids or set()
+    available = [question for question in questions if question["id"] not in used_ids]
     by_lesson: dict[str, list[dict]] = {}
-    for question in questions:
+    for question in available:
         by_lesson.setdefault(question["lessonId"], []).append(question)
-    if len(questions) < QUESTION_COUNT:
-        raise SystemExit(f"Need {QUESTION_COUNT} lesson questions, found {len(questions)}.")
+    if len(available) < QUESTION_COUNT:
+        raise SystemExit(
+            f"Need {QUESTION_COUNT} unused questions for {week_id}, found {len(available)}."
+        )
 
     rng = random.Random(week_id)
-    lesson_ids = list(by_lesson)
+    lesson_ids = sorted(by_lesson, key=lambda lesson_id: (-len(by_lesson[lesson_id]), lesson_id))
+    # Keep coverage broad, then break ties with the week seed.
     rng.shuffle(lesson_ids)
+    lesson_ids.sort(key=lambda lesson_id: -len(by_lesson[lesson_id]))
 
     picked: list[dict] = []
-    used_ids: set[str] = set()
     for lesson_id in lesson_ids:
         if len(picked) == QUESTION_COUNT:
             break
         choice = rng.choice(by_lesson[lesson_id])
         picked.append(choice)
-        used_ids.add(choice["id"])
 
     if len(picked) < QUESTION_COUNT:
-        leftovers = [question for question in questions if question["id"] not in used_ids]
+        leftovers = [question for question in available if question not in picked]
         rng.shuffle(leftovers)
         picked.extend(leftovers[: QUESTION_COUNT - len(picked)])
 
@@ -139,14 +157,14 @@ def write_index() -> None:
     )
 
 
-def build_test(day: date, questions: list[dict]) -> dict:
+def build_test(day: date, questions: list[dict], used_ids: set[str] | None = None) -> dict:
     week, year, week_id = display_week(day)
     test = {
         "weekId": week_id,
         "week": week,
         "year": year,
         "minutes": MINUTES,
-        "questions": pick_questions(questions, week_id),
+        "questions": pick_questions(questions, week_id, used_ids),
     }
     validate(test)
     return test
@@ -189,13 +207,17 @@ def main() -> int:
     questions = collect_questions()
     written = 0
     skipped = 0
+    rewriting = {f"{sunday.isoformat()}.json" for sunday in days} if args.force else set()
+    used_ids = used_question_ids(exclude=rewriting)
     for sunday in days:
         path = TESTS_DIR / f"{sunday.isoformat()}.json"
         if path.exists() and not args.force:
             skipped += 1
+            used_ids.update(question["id"] for question in load_json(path).get("questions") or [])
             continue
-        test = build_test(sunday, questions)
+        test = build_test(sunday, questions, used_ids)
         write_test(test, path)
+        used_ids.update(question["id"] for question in test["questions"])
         written += 1
         print(f"Wrote {path.name} for Week {test['week']}, {test['year']}.")
 

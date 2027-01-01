@@ -158,7 +158,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "prompt": "Which statement is true?",
+      "prompt": "Which statement about integer multiplication and division is true?",
       "choices": [
         { "id": "a", "text": "A negative times a negative is negative." },
         { "id": "b", "text": "A positive times a negative is positive." },

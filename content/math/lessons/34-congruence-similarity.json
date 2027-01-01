@@ -453,7 +453,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The scale factor from smaller to larger is $\\frac{4}{3}$. Areas scale by $k^2 = \\left(\\frac{4}{3}\\right)^2 = \\frac{16}{9}$. The larger area is $18 \\times \\frac{16}{9} = 2 \\times 16 = 32$. The choice $24$ scales the area by $\\frac{4}{3}$ instead of by $\\frac{16}{9}$: $18 \\times \\frac{4}{3} = 24$. The choice $72$ multiplies by 4. The choice $42.67$ is about $18 \\times \\frac{4}{3} \\times \\frac{16}{9}$ wait, actually $18 \\times \\frac{64}{27}$ is not needed; $32$ is exact. A common extra mistake is $18 \\times \\frac{4}{3} \\times 2$."
+      "explanation": "The scale factor from smaller to larger is $\\frac{4}{3}$. Areas scale by $k^2 = \\left(\\frac{4}{3}\\right)^2 = \\frac{16}{9}$. The larger area is $18 \\times \\frac{16}{9} = 2 \\times 16 = 32$. The choice $24$ scales the area by $\\frac{4}{3}$ instead of by $\\frac{16}{9}$: $18 \\times \\frac{4}{3} = 24$. The choice $72$ multiplies by 4. The choice $42.67$ is about $18 \\times \\frac{64}{27}$, which cubes the scale factor instead of squaring it."
     },
     {
       "id": "q5",
@@ -505,7 +505,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "A 90° counterclockwise turn about the origin sends $(x, y)$ to $(-y, x)$. Here $x = 3$ and $y = -2$, so $-y = 2$ and the image is $(2, 3)$. Check the distance: $3^2 + (-2)^2 = 13$ and $2^2 + 3^2 = 13$. The choice $(-2, -3)$ uses a clockwise-style swap with a sign error. The choice $(-3, 2)$ reflects through the origin in one coordinate only. The choice $(2, -3)$ swaps the coordinates without the sign change required by the rule."
+      "explanation": "A 90° counterclockwise turn about the origin sends $(x, y)$ to $(-y, x)$. Here $x = 3$ and $y = -2$, so $-y = 2$ and the image is $(2, 3)$. Check the distance: $3^2 + (-2)^2 = 13$ and $2^2 + 3^2 = 13$. The choice $(-2, -3)$ is the 90° clockwise image, because a clockwise turn sends $(x, y)$ to $(y, -x)$. The choice $(-3, 2)$ reflects through the origin in one coordinate only. The choice $(2, -3)$ swaps the coordinates without the sign change required by the rule."
     },
     {
       "id": "q10",

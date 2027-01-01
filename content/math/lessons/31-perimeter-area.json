@@ -571,7 +571,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Area of a trapezoid $= \\frac{\\text{height}}{2} \\times (\\text{base}_1 + \\text{base}_2) = \\frac{6}{2} \\times (8 + 14) = 3 \\times 22 = 66$ m$^2$. The choice $132$ m$^2$ forgets to divide by 2. The choice $48$ m$^2$ uses only the longer base: $8 \\times 6 = 48$, or $14 \\times 6$ would be $84$. The choice $84$ m$^2$ uses $14 \\times 6$ and ignores the shorter base."
+      "explanation": "Area of a trapezoid $= \\frac{\\text{height}}{2} \\times (\\text{base}_1 + \\text{base}_2) = \\frac{6}{2} \\times (8 + 14) = 3 \\times 22 = 66$ m$^2$. The choice $132$ m$^2$ forgets to divide by 2. The choice $48$ m$^2$ uses only the shorter base: $8 \\times 6 = 48$. The choice $84$ m$^2$ uses $14 \\times 6$ and ignores the shorter base."
     },
     {
       "id": "q5",

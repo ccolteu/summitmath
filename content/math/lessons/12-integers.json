@@ -65,10 +65,10 @@
         { "id": "a", "text": "$-9$" },
         { "id": "b", "text": "$0$" },
         { "id": "c", "text": "$9$" },
-        { "id": "d", "text": "$|-9|$" }
+        { "id": "d", "text": "$18$" }
       ],
       "answerId": "c",
-      "explanation": "The opposite of a number is the number you add to it to get $0$. $(-9) + 9 = 0$, so the opposite of $-9$ is $9$. The absolute value $|-9|$ is also $9$, but the question asks for the opposite, which is the number that undoes $-9$ by addition."
+      "explanation": "The opposite of a number is the number you add to it to get $0$. $(-9) + 9 = 0$, so the opposite of $-9$ is $9$. Choice $a$ repeats the original number. Choice $b$ is zero. Choice $d$ doubles $9$."
     },
     {
       "id": "q2",
@@ -88,7 +88,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "prompt": "Which statement is true?",
+      "prompt": "Which comparison of integers is true?",
       "choices": [
         { "id": "a", "text": "$-4 > -1$" },
         { "id": "b", "text": "$-4 > 0$" },

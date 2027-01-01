@@ -213,7 +213,7 @@
         { "id": "d", "text": "$20$" }
       ],
       "answerId": "a",
-      "explanation": "Rewrite subtraction as adding the opposite: $-12 - 5 + (-3) = -12 + (-5) + (-3)$. All three addends are negative, so add the absolute values: $12 + 5 + 3 = 20$. Keep the negative sign. The result is $-20$. The choice $-4$ computes $-12 - 5 = -17$ and then adds $3$ instead of $-3$."
+      "explanation": "Rewrite subtraction as adding the opposite: $-12 - 5 + (-3) = -12 + (-5) + (-3)$. All three addends are negative, so add the absolute values: $12 + 5 + 3 = 20$. Keep the negative sign. The result is $-20$. The choice $-4$ drops the minus signs and computes $-12 + 5 + 3 = -4$."
     },
     {
       "id": "q11",

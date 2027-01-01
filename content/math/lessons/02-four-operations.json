@@ -89,15 +89,15 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "prompt": "Which check shows that $18 - 7 = 11$ is correct?",
+      "prompt": "Which addition check shows that $18 - 7 = 11$ is correct?",
       "choices": [
         { "id": "a", "text": "$11 + 7 = 18$" },
         { "id": "b", "text": "$18 + 7 = 25$" },
         { "id": "c", "text": "$11 \\times 7 = 77$" },
-        { "id": "d", "text": "$18 - 11 = 7$" }
+        { "id": "d", "text": "$11 + 7 = 17$" }
       ],
       "answerId": "a",
-      "explanation": "You can check subtraction by adding. If $18 - 7 = 11$, then $11 + 7$ should equal $18$. Choice $b$ adds the original numbers. Choice $c$ multiplies instead of checking by addition. Choice $d$ is a related subtraction, but the standard check in this lesson is to add the difference and the amount taken away."
+      "explanation": "You can check subtraction by adding. If $18 - 7 = 11$, then $11 + 7$ should equal $18$. Choice $b$ adds the original numbers. Choice $c$ multiplies instead of checking by addition. Choice $d$ adds the difference and the amount taken away, but $11 + 7 = 18$, not $17$."
     },
     {
       "id": "q3",

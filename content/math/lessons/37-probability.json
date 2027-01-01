@@ -322,10 +322,10 @@
         { "id": "a", "text": "$\\frac{1}{4}$" },
         { "id": "b", "text": "$\\frac{3}{14}$" },
         { "id": "c", "text": "$\\frac{1}{2}$" },
-        { "id": "d", "text": "$\\frac{4}{8}$" }
+        { "id": "d", "text": "$\\frac{3}{8}$" }
       ],
       "answerId": "b",
-      "explanation": "The first green probability is $\\frac{4}{8} = \\frac{1}{2}$. After one green is drawn, $3$ green marbles remain out of $7$, so the second probability is $\\frac{3}{7}$. Multiply: $\\frac{1}{2} \\times \\frac{3}{7} = \\frac{3}{14}$. Using $\\frac{4}{8}$ for the second draw would treat the draws as with replacement."
+      "explanation": "The first green probability is $\\frac{4}{8} = \\frac{1}{2}$. After one green is drawn, $3$ green marbles remain out of $7$, so the second probability is $\\frac{3}{7}$. Multiply: $\\frac{1}{2} \\times \\frac{3}{7} = \\frac{3}{14}$. The choice $\\frac{1}{2}$ stops after the first draw. The choice $\\frac{3}{8}$ uses $3$ remaining green marbles over the original $8$."
     }
   ]
 }

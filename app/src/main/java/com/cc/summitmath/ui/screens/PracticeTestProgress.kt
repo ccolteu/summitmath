@@ -269,14 +269,14 @@ fun TestRunScreen(
         when {
             loaded == null -> {
                 TopAppBar(
-                    title = { Text("Timed test - $weekLabel") },
+                    title = { Text(weekLabel) },
                     colors = TopAppBarDefaults.topAppBarColors(containerColor = Cream),
                 )
                 CenterMessage { CircularProgressIndicator() }
             }
             loaded.isEmpty() -> {
                 TopAppBar(
-                    title = { Text("Timed test - $weekLabel") },
+                    title = { Text(weekLabel) },
                     colors = TopAppBarDefaults.topAppBarColors(containerColor = Cream),
                 )
                 CenterMessage { Text("Add lesson practice questions before taking a test.") }
@@ -285,7 +285,7 @@ fun TestRunScreen(
                 items = loaded,
                 timedSeconds = minutes * 60,
                 setLabel = null,
-                headerTitle = "Timed test - $weekLabel",
+                headerTitle = weekLabel,
                 onAnswer = { item, correct ->
                     viewModel.recordAnswer(item.lessonId, item.exercise.id, correct)
                 },

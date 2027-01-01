@@ -167,7 +167,7 @@ fun PracticeSessionScreen(
                 timedSeconds = null,
                 setLabel = null,
                 onAnswer = { item, correct ->
-                    viewModel.recordAnswer(item.lessonId, item.exercise.id, correct)
+                    viewModel.recordAnswer(item.lessonId, item.exercise.id, correct, item.unitId)
                 },
                 resultTitle = resultTitle,
                 saveMissesForWarmup = unitId != "warmup",
@@ -287,7 +287,7 @@ fun TestRunScreen(
                 setLabel = null,
                 headerTitle = weekLabel,
                 onAnswer = { item, correct ->
-                    viewModel.recordAnswer(item.lessonId, item.exercise.id, correct)
+                    viewModel.recordAnswer(item.lessonId, item.exercise.id, correct, item.unitId)
                 },
                 resultTitle = weeklyTest?.weekYearLabel() ?: "Timed test",
                 lastScore = previousTest?.score,
@@ -321,7 +321,20 @@ private fun QuestionSession(
     val startedAt by remember { mutableLongStateOf(System.currentTimeMillis()) }
     val resultsScroll = rememberScrollState()
     var resultsSaved by remember { mutableStateOf(false) }
+    var recorded by remember { mutableStateOf(setOf<Int>()) }
     val reviewing = timedSeconds == null
+
+    fun recordQuestion(questionIndex: Int, choice: String?) {
+        if (questionIndex in recorded) return
+        val item = items[questionIndex]
+        recorded = recorded + questionIndex
+        if (choice != null) {
+            answers = answers + (questionIndex to choice)
+            onAnswer(item, choice == item.exercise.answerId)
+        } else if (timedSeconds != null) {
+            onAnswer(item, false)
+        }
+    }
 
     LaunchedEffect(timedSeconds) {
         if (timedSeconds != null) {
@@ -329,7 +342,13 @@ private fun QuestionSession(
                 delay(1000)
                 remaining -= 1
             }
-            if (!finished) finished = true
+            if (!finished) {
+                items.indices.forEach { questionIndex ->
+                    val choice = answers[questionIndex] ?: if (questionIndex == index) selected else null
+                    recordQuestion(questionIndex, choice)
+                }
+                finished = true
+            }
         }
     }
 
@@ -457,11 +476,13 @@ private fun QuestionSession(
             SummitButton(
                 text = if (index == items.lastIndex) "Finish" else "Next",
                 onClick = {
-                    if (selected != null) {
-                        answers = answers + (index to selected!!)
-                        onAnswer(item, selected == item.exercise.answerId)
-                    }
+                    recordQuestion(index, selected)
                     if (index == items.lastIndex) {
+                        if (timedSeconds != null) {
+                            items.indices.forEach { questionIndex ->
+                                recordQuestion(questionIndex, answers[questionIndex])
+                            }
+                        }
                         finished = true
                     } else {
                         index += 1

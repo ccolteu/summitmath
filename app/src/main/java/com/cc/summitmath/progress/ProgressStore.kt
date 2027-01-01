@@ -50,6 +50,12 @@ data class SetScore(
 )
 
 @Serializable
+data class DayScore(
+    val answered: Int = 0,
+    val correct: Int = 0,
+)
+
+@Serializable
 data class CourseProgress(
     val lessons: Map<String, LessonProgress> = emptyMap(),
     val tests: List<TestAttempt> = emptyList(),
@@ -70,9 +76,12 @@ data class CourseProgress(
     val avatarId: String = "star",
     val profileComplete: Boolean = false,
     val lastSets: Map<String, SetScore> = emptyMap(),
+    val dailyHistory: Map<String, DayScore> = emptyMap(),
+    val unitAnswers: Map<String, List<Boolean>> = emptyMap(),
 )
 
 const val DAILY_GOAL = 8
+const val UNIT_ANSWER_WINDOW = 20
 
 class ProgressStore(context: Context) {
     private val dataStore = context.applicationContext.progressDataStore
@@ -97,7 +106,7 @@ class ProgressStore(context: Context) {
         updateLesson(courseId, lessonId) { it.copy(examplesViewed = true, lastVisited = System.currentTimeMillis()) }
     }
 
-    suspend fun recordAnswer(courseId: String, lessonId: String, exerciseId: String, correct: Boolean) {
+    suspend fun recordAnswer(courseId: String, lessonId: String, exerciseId: String, correct: Boolean, unitId: String? = null) {
         val today = todayStamp()
         val yesterday = yesterdayStamp()
         val twoDaysAgo = dayStamp(-2)
@@ -124,6 +133,25 @@ class ProgressStore(context: Context) {
                 current.recoveredByLesson
             }
             val days = (current.practiceDays + today).distinct().takeLast(60)
+            val history = current.dailyHistory.toMutableMap()
+            current.dailyDate?.let { previous ->
+                if (previous != today && previous !in history && current.dailyCount > 0) {
+                    history[previous] = DayScore(current.dailyCount, current.dailyCorrect)
+                }
+            }
+            val todayScore = history[today] ?: if (sameDay) {
+                DayScore(current.dailyCount, current.dailyCorrect)
+            } else {
+                DayScore()
+            }
+            history[today] = DayScore(
+                answered = todayScore.answered + 1,
+                correct = todayScore.correct + if (correct) 1 else 0,
+            )
+            val trimmedHistory = history.entries
+                .sortedBy { it.key }
+                .takeLast(60)
+                .associate { it.key to it.value }
             current.copy(
                 dailyDate = today,
                 dailyCount = dailyCount,
@@ -136,6 +164,12 @@ class ProgressStore(context: Context) {
                 totalCorrect = current.totalCorrect + if (correct) 1 else 0,
                 freezeWeek = if (usedFreeze) week else current.freezeWeek,
                 recoveredByLesson = recovered,
+                dailyHistory = trimmedHistory,
+                unitAnswers = if (unitId.isNullOrBlank()) {
+                    current.unitAnswers
+                } else {
+                    current.unitAnswers + (unitId to ((current.unitAnswers[unitId] ?: emptyList()) + correct).takeLast(UNIT_ANSWER_WINDOW))
+                },
             )
         }
         updateLesson(courseId, lessonId) { lesson ->
@@ -188,6 +222,16 @@ class ProgressStore(context: Context) {
 
     suspend fun skipProfile(courseId: String) {
         updateCourse(courseId) { it.copy(profileComplete = true) }
+    }
+
+    suspend fun seedUnitAnswers(courseId: String, lessonUnits: Map<String, String>) {
+        updateCourse(courseId) { current ->
+            if (current.unitAnswers.values.any { it.isNotEmpty() }) {
+                current
+            } else {
+                current.copy(unitAnswers = reconstructedUnitAnswers(current, lessonUnits))
+            }
+        }
     }
 
     private suspend fun updateLesson(
@@ -275,6 +319,73 @@ fun dailyCountToday(progress: CourseProgress): Int {
 
 fun dailyCorrectToday(progress: CourseProgress): Int {
     return if (progress.dailyDate == todayStamp()) progress.dailyCorrect else 0
+}
+
+fun unitProficiency(
+    progress: CourseProgress,
+    unitId: String,
+    lessonUnits: Map<String, String> = emptyMap(),
+): Float {
+    val stored = progress.unitAnswers[unitId].orEmpty()
+    val answers = stored.ifEmpty { reconstructedUnitAnswers(progress, lessonUnits)[unitId].orEmpty() }
+    if (answers.isEmpty()) return 0f
+    return answers.count { it }.toFloat() / answers.size
+}
+
+fun reconstructedUnitAnswers(
+    progress: CourseProgress,
+    lessonUnits: Map<String, String>,
+): Map<String, List<Boolean>> {
+    if (lessonUnits.isEmpty()) return emptyMap()
+    val byUnit = linkedMapOf<String, MutableList<Boolean>>()
+    val lessonsByRecent = lessonUnits.keys.sortedByDescending { progress.lessons[it]?.lastVisited ?: 0L }
+    for (lessonId in lessonsByRecent) {
+        val unitId = lessonUnits[lessonId] ?: continue
+        val answers = byUnit.getOrPut(unitId) { mutableListOf() }
+        if (answers.size >= UNIT_ANSWER_WINDOW) continue
+        val lessonProgress = progress.lessons[lessonId] ?: LessonProgress()
+        val mastered = lessonProgress.masteredIds.map { normalizeExerciseId(lessonId, it) }.toSet()
+        val missed = progress.missed
+            .filter { it.lessonId == lessonId }
+            .map { normalizeExerciseId(lessonId, it.exerciseId) }
+            .filter { it !in mastered }
+            .distinct()
+        missed.forEach { answers.add(false) }
+        mastered.forEach { answers.add(true) }
+    }
+    return byUnit.mapValues { (_, answers) -> answers.take(UNIT_ANSWER_WINDOW) }
+        .filterValues { it.isNotEmpty() }
+}
+
+private fun normalizeExerciseId(lessonId: String, exerciseId: String): String {
+    val prefix = "$lessonId-"
+    return if (exerciseId.startsWith(prefix)) exerciseId.removePrefix(prefix) else exerciseId
+}
+
+fun dailyScoreOn(progress: CourseProgress, date: String): DayScore? {
+    progress.dailyHistory[date]?.let { return it }
+    if (progress.dailyDate == date && progress.dailyCount > 0) {
+        return DayScore(progress.dailyCount, progress.dailyCorrect)
+    }
+    return null
+}
+
+fun recentCorrectPercents(progress: CourseProgress, days: Int = 14): List<Pair<String, Float?>> {
+    val stamp = SimpleDateFormat("yyyy-MM-dd", Locale.US)
+    val label = SimpleDateFormat("M/d", Locale.US)
+    val points = ((days - 1) downTo 0).map { offset ->
+        val date = dayStamp(-offset)
+        val score = dailyScoreOn(progress, date)
+        val percent = if (score != null && score.answered > 0) {
+            score.correct.toFloat() / score.answered
+        } else {
+            null
+        }
+        val shown = stamp.parse(date)?.let { label.format(it) } ?: date
+        shown to percent
+    }
+    val first = points.indexOfFirst { it.second != null }
+    return if (first <= 0) points else points.drop(first)
 }
 
 fun practicedToday(progress: CourseProgress): Boolean {

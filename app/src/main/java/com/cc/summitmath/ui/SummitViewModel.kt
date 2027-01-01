@@ -55,7 +55,12 @@ class SummitViewModel(application: Application) : AndroidViewModel(application) 
                 repository.clearCache()
                 val loadedCatalog = repository.loadCatalog()
                 catalog.value = loadedCatalog
-                course.value = repository.loadCourse(loadedCatalog.defaultCourseId)
+                val loadedCourse = repository.loadCourse(loadedCatalog.defaultCourseId)
+                course.value = loadedCourse
+                progressStore.seedUnitAnswers(
+                    loadedCourse.id,
+                    loadedCourse.lessons.associate { it.id to it.unitId },
+                )
             } catch (ex: Exception) {
                 error.value = ex.message ?: "Could not load course content."
             } finally {
@@ -90,16 +95,17 @@ class SummitViewModel(application: Application) : AndroidViewModel(application) 
         if (weekly != null) {
             val lessons = repository.loadAllLessons(courseId()).associateBy { it.id }
             return weekly.toPracticeItems(courseId()).map { item ->
-                if (item.exercise.grades.isNotEmpty()) {
-                    item
+                val lesson = lessons[item.lessonId]
+                val unitId = item.unitId.ifBlank { lesson?.unitId.orEmpty() }
+                val grades = if (item.exercise.grades.isNotEmpty()) {
+                    item.exercise.grades
                 } else {
-                    val lesson = lessons[item.lessonId]
                     val match = lesson?.exercises?.firstOrNull {
                         item.exercise.id == it.id || item.exercise.id == "${item.lessonId}-${it.id}"
                     }
-                    val grades = match?.grades?.takeIf { it.isNotEmpty() } ?: lesson?.grades.orEmpty()
-                    item.copy(exercise = item.exercise.copy(grades = grades))
+                    match?.grades?.takeIf { it.isNotEmpty() } ?: lesson?.grades.orEmpty()
                 }
+                item.copy(unitId = unitId, exercise = item.exercise.copy(grades = grades))
             }
         }
         val questionCount = course.value?.testInfo?.questions ?: 34
@@ -118,8 +124,10 @@ class SummitViewModel(application: Application) : AndroidViewModel(application) 
         viewModelScope.launch { progressStore.markExamplesViewed(courseId(), lessonId) }
     }
 
-    fun recordAnswer(lessonId: String, exerciseId: String, correct: Boolean) {
-        viewModelScope.launch { progressStore.recordAnswer(courseId(), lessonId, exerciseId, correct) }
+    fun recordAnswer(lessonId: String, exerciseId: String, correct: Boolean, unitId: String? = null) {
+        val resolvedUnitId = unitId?.takeIf { it.isNotBlank() }
+            ?: course.value?.lessons?.firstOrNull { it.id == lessonId }?.unitId
+        viewModelScope.launch { progressStore.recordAnswer(courseId(), lessonId, exerciseId, correct, resolvedUnitId) }
     }
 
     fun recordPractice(lessonId: String, score: Int, total: Int) {

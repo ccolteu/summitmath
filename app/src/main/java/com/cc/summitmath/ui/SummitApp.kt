@@ -28,6 +28,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
+import com.cc.summitmath.ui.screens.AboutScreen
 import com.cc.summitmath.ui.screens.HomeScreen
 import com.cc.summitmath.ui.screens.LearnScreen
 import com.cc.summitmath.ui.screens.LessonScreen
@@ -115,6 +116,7 @@ fun SummitApp(viewModel: SummitViewModel = viewModel()) {
                     onOpenTest = { navController.navigateToTab("test") },
                     onOpenProgress = { navController.navigate("progress") },
                     onOpenParent = { navController.navigate("parent") },
+                    onOpenAbout = { navController.navigate("about") },
                     onOpenProfile = { navController.navigate("profile") },
                 )
             }
@@ -195,6 +197,9 @@ fun SummitApp(viewModel: SummitViewModel = viewModel()) {
                     viewModel = viewModel,
                     onBack = { navController.popBackStack() },
                 )
+            }
+            composable("about") {
+                AboutScreen(onBack = { navController.popBackStack() })
             }
             composable("profile") {
                 ProfileScreen(

@@ -1,12 +1,17 @@
 package com.cc.summitmath.ui.screens
 
+import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
 import androidx.compose.ui.Alignment
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -29,7 +34,14 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.unit.IntOffset
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
 import com.cc.summitmath.content.Lesson
@@ -44,6 +56,8 @@ import com.cc.summitmath.progress.nextBadgeLine
 import com.cc.summitmath.progress.practiceReady
 import com.cc.summitmath.progress.practicedOn
 import com.cc.summitmath.progress.unitFinished
+import com.cc.summitmath.progress.unitProficiency
+import com.cc.summitmath.progress.recentCorrectPercents
 import com.cc.summitmath.ui.SummitViewModel
 import com.cc.summitmath.ui.components.BadgeShelf
 import com.cc.summitmath.ui.components.MathWorldBanner
@@ -57,11 +71,14 @@ import com.cc.summitmath.ui.components.WorldBanner
 import com.cc.summitmath.ui.components.unitLook
 import com.cc.summitmath.ui.components.worldTitle
 import com.cc.summitmath.ui.theme.Cream
+import com.cc.summitmath.ui.theme.Line
 import com.cc.summitmath.ui.theme.Muted
 import com.cc.summitmath.ui.theme.Navy
+import com.cc.summitmath.ui.theme.Teal
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
+import kotlin.math.roundToInt
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -178,7 +195,7 @@ fun ParentScreen(
                         if (needsSetup) {
                             "This keeps the parent view separate from the student screens."
                         } else {
-                            "This view shows practice, scores, and topics that keep coming back."
+                            "This view shows practice and scores."
                         },
                         color = Muted,
                     )
@@ -217,13 +234,16 @@ fun ParentScreen(
         }
 
         val lessonsDone = loaded.lessons.count { lessonCompletion(progress.lessons[it.id]) >= 1f }
-        val missTopics = progress.missed
-            .groupBy { it.lessonId }
-            .map { (lessonId, misses) ->
-                val title = loaded.lessons.firstOrNull { it.id == lessonId }?.title ?: lessonId
-                Triple(title, misses.size, progress.recoveredByLesson[lessonId] ?: 0)
-            }
-            .sortedByDescending { it.second }
+        val lessonCompletionPercent = if (loaded.lessons.isEmpty()) {
+            0f
+        } else {
+            loaded.lessons.map { lessonCompletion(progress.lessons[it.id]) }.average().toFloat()
+        }
+        val correctPercent = if (progress.totalAnswered <= 0) {
+            0f
+        } else {
+            progress.totalCorrect.toFloat() / progress.totalAnswered
+        }
         val lastTest = progress.tests.firstOrNull()
 
         LazyColumn(contentPadding = PaddingValues(20.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -249,7 +269,18 @@ fun ParentScreen(
                             "Correct",
                             progress.totalCorrect.toString(),
                         )
+                        SpacerH(12)
+                        Text("${(correctPercent * 100).roundToInt()}% correct")
+                        SpacerH(8)
+                        ProgressBar(correctPercent)
                     }
+                }
+            }
+            item {
+                SummitCard {
+                    Text("Trend", style = MaterialTheme.typography.titleLarge)
+                    SpacerH(10)
+                    CorrectByDayChart(recentCorrectPercents(progress))
                 }
             }
             item {
@@ -261,6 +292,43 @@ fun ParentScreen(
                         "$lessonsDone / ${loaded.lessons.size}",
                         "Lessons left",
                         "${loaded.lessons.size - lessonsDone}",
+                    )
+                    SpacerH(12)
+                    Text("${(lessonCompletionPercent * 100).roundToInt()}% complete")
+                    SpacerH(8)
+                    ProgressBar(lessonCompletionPercent)
+                }
+            }
+            item {
+                SummitCard {
+                    Text("Proficiency", style = MaterialTheme.typography.titleLarge)
+                    loaded.units.forEach { unit ->
+                        val look = unitLook(unit.id)
+                        val value = unitProficiency(
+                            progress,
+                            unit.id,
+                            loaded.lessons.associate { it.id to it.unitId },
+                        )
+                        SpacerH(12)
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.SpaceBetween,
+                            verticalAlignment = Alignment.CenterVertically,
+                        ) {
+                            Text(
+                                badgeLabel(unit.id, unit.title),
+                                style = MaterialTheme.typography.titleMedium,
+                                color = look.color,
+                            )
+                            Text("${(value * 100).roundToInt()}%", color = Muted)
+                        }
+                        SpacerH(6)
+                        ProgressBar(value, color = look.color)
+                    }
+                    SpacerH(12)
+                    Text(
+                        "Each bar is a grade for that unit: the percent correct on the last 20 questions from that unit. A right answer raises the grade, and a wrong answer lowers it.",
+                        color = Muted,
                     )
                 }
             }
@@ -278,23 +346,17 @@ fun ParentScreen(
             }
             item {
                 SummitCard {
-                    Text("Topics that keep coming back", style = MaterialTheme.typography.titleLarge)
-                    SpacerH(8)
-                    if (missTopics.isEmpty()) {
-                        Text("No saved misses right now.", color = Muted)
+                    Text("Timed test scores", style = MaterialTheme.typography.titleLarge)
+                    SpacerH(10)
+                    if (progress.tests.isEmpty()) {
+                        Text("No timed test yet.", color = Muted)
                     } else {
-                        missTopics.forEach { (title, misses, recovered) ->
-                            Text(title, style = MaterialTheme.typography.titleMedium)
-                            Text(
-                                if (recovered > 0) {
-                                    "$misses still open · came back to $recovered earlier miss${if (recovered == 1) "" else "es"}"
-                                } else {
-                                    "$misses still open · not retried yet"
-                                },
-                                color = Muted,
-                            )
-                            SpacerH(8)
-                        }
+                        CorrectByDayChart(
+                            progress.tests.reversed().mapIndexed { index, test ->
+                                val percent = if (test.total > 0) test.score.toFloat() / test.total else 0f
+                                "${index + 1}" to percent
+                            },
+                        )
                     }
                 }
             }
@@ -311,6 +373,102 @@ fun ParentScreen(
                             }
                         }
                     }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun CorrectByDayChart(points: List<Pair<String, Float?>>) {
+    if (points.none { it.second != null }) {
+        Text("No answers yet.", color = Muted)
+        return
+    }
+    Column {
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Column(
+                modifier = Modifier
+                    .width(40.dp)
+                    .height(148.dp),
+                verticalArrangement = Arrangement.SpaceBetween,
+            ) {
+                Text("100%", color = Muted, style = MaterialTheme.typography.labelSmall)
+                Text("50%", color = Muted, style = MaterialTheme.typography.labelSmall)
+                Text("0%", color = Muted, style = MaterialTheme.typography.labelSmall)
+            }
+            Canvas(
+                modifier = Modifier
+                    .weight(1f)
+                    .height(148.dp),
+            ) {
+                val top = 8f
+                val bottom = size.height - 8f
+                fun py(value: Float) = bottom - value.coerceIn(0f, 1f) * (bottom - top)
+                fun px(index: Int): Float {
+                    val inset = 20f
+                    if (points.size <= 1) return inset
+                    return inset + index.toFloat() / (points.size - 1) * (size.width - 2f * inset)
+                }
+                listOf(0f, 0.5f, 1f).forEach { tick ->
+                    val y = py(tick)
+                    drawLine(Line, Offset(0f, y), Offset(size.width, y), strokeWidth = 2f)
+                }
+                val path = Path()
+                var started = false
+                points.forEachIndexed { index, point ->
+                    val percent = point.second
+                    if (percent == null) {
+                        started = false
+                    } else {
+                        val position = Offset(px(index), py(percent))
+                        if (!started) {
+                            path.moveTo(position.x, position.y)
+                            started = true
+                        } else {
+                            path.lineTo(position.x, position.y)
+                        }
+                    }
+                }
+                drawPath(path, Teal, style = Stroke(width = 5f, cap = StrokeCap.Round))
+                points.forEachIndexed { index, point ->
+                    val percent = point.second ?: return@forEachIndexed
+                    drawCircle(Teal, radius = 8f, center = Offset(px(index), py(percent)))
+                }
+            }
+        }
+        BoxWithConstraints(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(start = 40.dp)
+                .height(20.dp),
+        ) {
+            val density = LocalDensity.current
+            val labelWidth = 40.dp
+            val chartWidth = constraints.maxWidth.toFloat()
+            points.forEachIndexed { index, (label, _) ->
+                val showLabel = points.size <= 8 || index == 0 || index == points.lastIndex || (index % 4 == 0 && index < points.lastIndex - 1)
+                if (showLabel) {
+                    val inset = with(density) { 20.dp.toPx() }
+                    val center = if (points.size <= 1) {
+                        inset
+                    } else {
+                        inset + index.toFloat() / (points.size - 1) * (chartWidth - 2f * inset)
+                    }
+                    val x = (center - with(density) { labelWidth.toPx() } / 2f).toInt()
+                    Text(
+                        label,
+                        modifier = Modifier
+                            .width(labelWidth)
+                            .offset { IntOffset(x, 0) },
+                        color = Muted,
+                        style = MaterialTheme.typography.labelSmall,
+                        textAlign = TextAlign.Center,
+                        maxLines = 1,
+                    )
                 }
             }
         }

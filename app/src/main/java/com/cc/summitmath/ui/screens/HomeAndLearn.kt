@@ -22,6 +22,8 @@ import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -30,6 +32,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import com.cc.summitmath.progress.DAILY_GOAL
 import com.cc.summitmath.content.weekYearLabel
@@ -81,6 +84,7 @@ fun HomeScreen(
     onOpenTest: () -> Unit,
     onOpenProgress: () -> Unit,
     onOpenParent: () -> Unit,
+    onOpenAbout: () -> Unit,
     onOpenProfile: () -> Unit,
 ) {
     val loading by viewModel.loading.collectAsState()
@@ -297,6 +301,52 @@ fun HomeScreen(
                 onClick = onOpenParent,
                 modifier = Modifier.fillMaxWidth(),
             )
+        }
+        item {
+            SummitButton(
+                text = "About",
+                onClick = onOpenAbout,
+                modifier = Modifier.fillMaxWidth(),
+            )
+        }
+    }
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun AboutScreen(onBack: () -> Unit) {
+    val context = LocalContext.current
+    val description = remember {
+        runCatching {
+            context.assets.open("full_description.txt").bufferedReader().use { it.readText() }.trim()
+        }.getOrDefault("")
+    }
+    Column(Modifier.fillMaxSize()) {
+        TopAppBar(
+            title = { Text("About") },
+            navigationIcon = {
+                IconButton(onClick = onBack) {
+                    Icon(Icons.AutoMirrored.Outlined.ArrowBack, contentDescription = "Back")
+                }
+            },
+            colors = TopAppBarDefaults.topAppBarColors(containerColor = Cream),
+        )
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .verticalScroll(rememberScrollState())
+                .padding(20.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
+            description.split(Regex("\\n\\s*\\n")).forEach { block ->
+                val lines = block.trim().lines()
+                val heading = lines.size == 1 && lines[0] == lines[0].uppercase() && lines[0].any { it.isLetter() }
+                Text(
+                    text = block.trim(),
+                    style = if (heading) MaterialTheme.typography.titleMedium else MaterialTheme.typography.bodyLarge,
+                    color = if (heading) Navy else MaterialTheme.colorScheme.onBackground,
+                )
+            }
         }
     }
 }

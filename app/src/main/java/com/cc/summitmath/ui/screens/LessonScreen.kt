@@ -440,14 +440,15 @@ private fun PracticeTab(
                         checked = true
                         score += 1
                         missedIds = missedIds - current.id
-                        viewModel.recordAnswer(lesson.id, current.id, true)
+                        viewModel.recordAnswer(lesson.id, current.id, true, lesson.unitId)
                     } else if (nextAttempts == 1) {
                         firstWrongId = selected
                         selected = null
+                        viewModel.recordAnswer(lesson.id, current.id, false, lesson.unitId)
                     } else {
                         checked = true
                         missedIds = missedIds + current.id
-                        viewModel.recordAnswer(lesson.id, current.id, false)
+                        viewModel.recordAnswer(lesson.id, current.id, false, lesson.unitId)
                     }
                 },
                 enabled = selected != null && selected != firstWrongId,

@@ -52,8 +52,13 @@ val copyContentPacks = tasks.register<Copy>("copyContentPacks") {
     exclude("math/weekly-generated.json")
 }
 
+val copyStoreAbout = tasks.register<Copy>("copyStoreAbout") {
+    from(rootProject.layout.projectDirectory.file("store/full_description.txt"))
+    into(layout.projectDirectory.dir("src/main/assets"))
+}
+
 tasks.named("preBuild") {
-    dependsOn(copyContentPacks)
+    dependsOn(copyContentPacks, copyStoreAbout)
 }
 
 dependencies {

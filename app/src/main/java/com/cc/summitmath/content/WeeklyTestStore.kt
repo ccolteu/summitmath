@@ -90,6 +90,7 @@ class WeeklyTestStore(context: Context) {
             require(question.choices.any { it.id == question.answerId }) {
                 "Question ${question.id} has an answer that is not one of the choices."
             }
+            require(question.unitId.isNotBlank()) { "Question ${question.id} is missing a unit." }
         }
     }
 

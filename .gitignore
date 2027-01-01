@@ -13,3 +13,5 @@ local.properties
 app/src/main/assets/content/
 node_modules/
 dist/
+__pycache__/
+*.pyc

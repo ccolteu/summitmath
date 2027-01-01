@@ -2,6 +2,7 @@ package com.cc.summitmath.ui.math
 
 import android.graphics.Paint
 import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.runtime.Composable
@@ -14,6 +15,8 @@ import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.cc.summitmath.content.Figure
 import com.cc.summitmath.content.GeometryShape
@@ -34,31 +37,49 @@ import kotlin.math.sin
 
 @Composable
 internal fun GeometryCanvas(figure: Figure) {
+    val planeOnly = figure.shapes.isNotEmpty() && figure.shapes.none { it.kind in SOLID_KINDS }
+    val solidsOnly = figure.shapes.isNotEmpty() && figure.shapes.all { it.kind in SOLID_KINDS }
     val tall = figure.shapes.any { it.kind in SOLID_KINDS } || figure.shapes.size >= 6
-    Canvas(
-        modifier = Modifier
-            .fillMaxWidth()
-            .height(if (tall) 300.dp else 260.dp),
-    ) {
-        if (figure.shapes.isEmpty()) return@Canvas
-        val scene = GeoScene()
-        activeGeoScene = scene
-        try {
-            val solids = figure.shapes.filter { it.kind in SOLID_KINDS }
-            val planes = figure.shapes.filter { it.kind !in SOLID_KINDS }
-            if (planes.isNotEmpty()) {
-                val map = geometryMap(planes)
-                planes.forEach { drawPlaneShape(it, map) }
-            }
-            if (solids.isNotEmpty()) {
-                solids.forEachIndexed { index, shape ->
-                    val slot = size.width / solids.size
-                    drawSolid(shape, Offset(slot * index + slot / 2f, size.height / 2f), min(slot, size.height) * 0.38f)
+    BoxWithConstraints(Modifier.fillMaxWidth()) {
+        val canvasHeight = when {
+            planeOnly -> planeCanvasHeight(figure.shapes, maxWidth, tightY = true)
+            solidsOnly -> solidCanvasHeight(figure.shapes, maxWidth)
+            tall -> 300.dp
+            else -> 260.dp
+        }
+        Canvas(
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(canvasHeight),
+        ) {
+            if (figure.shapes.isEmpty()) return@Canvas
+            val scene = GeoScene()
+            activeGeoScene = scene
+            try {
+                val solids = figure.shapes.filter { it.kind in SOLID_KINDS }
+                val planes = figure.shapes.filter { it.kind !in SOLID_KINDS }
+                if (planes.isNotEmpty()) {
+                    val map = geometryMap(planes, tightY = planeOnly)
+                    planes.forEach { drawPlaneShape(it, map) }
                 }
+                if (solids.isNotEmpty()) {
+                    if (planes.isEmpty()) {
+                        drawSolidsTight(solids)
+                    } else {
+                        solids.forEachIndexed { index, shape ->
+                            if (solids.size == 1) {
+                                drawSolid(shape, Offset(size.width / 2f, size.height / 2f), min(size.width, size.height) * 0.38f)
+                            } else {
+                                val slot = size.height / solids.size
+                                drawSolid(shape, Offset(size.width / 2f, slot * index + slot / 2f), min(size.width, slot) * 0.38f)
+                            }
+                        }
+                    }
+                }
+                flushGeoLabels(scene)
+            } finally {
+                activeGeoScene = null
             }
-            flushGeoLabels(scene)
-        } finally {
-            activeGeoScene = null
         }
     }
 }
@@ -76,6 +97,9 @@ private data class PendingGeoLabel(
     val align: Paint.Align,
     val prefer: Offset,
     val stayOnPrefer: Boolean = false,
+    val sideA: Offset? = null,
+    val sideB: Offset? = null,
+    val segmentMid: Offset? = null,
 )
 
 private class GeoScene {
@@ -173,33 +197,47 @@ private fun DrawScope.flushGeoLabels(scene: GeoScene) {
     val placed = mutableListOf<FigureLabelBox>()
     scene.labels.forEach { label ->
         val chosen = placeGeoLabel(label, scene.strokes, placed)
-        drawLabel(label.text, chosen, label.color, label.align, 32f, halo = true, clamp = true)
-        placed += measureFigureLabel(label.text, chosen, label.align, 32f)
+        drawLabel(label.text, chosen, label.color, label.align, GEO_LABEL_SIZE, halo = false, clamp = true)
+        placed += measureFigureLabel(label.text, chosen, label.align, GEO_LABEL_SIZE)
     }
 }
+
+private fun labelStrokePad(): Float = GEO_LABEL_CLEARANCE
 
 private fun DrawScope.placeGeoLabel(
     label: PendingGeoLabel,
     strokes: List<GeoStroke>,
     placed: List<FigureLabelBox>,
 ): Offset {
-    val originBox = measureFigureLabel(label.text, label.at, label.align, 32f)
+    val originBox = measureFigureLabel(label.text, label.at, label.align, GEO_LABEL_SIZE)
     val reach = max(originBox.right - originBox.left, originBox.bottom - originBox.top) + 36f
     val candidates = mutableListOf(label.at)
     val preferLen = hypot(label.prefer.x, label.prefer.y)
-    if (preferLen > 0.1f) {
-        val ux = label.prefer.x / preferLen
-        val uy = label.prefer.y / preferLen
+    val ux = if (preferLen > 0.1f) label.prefer.x / preferLen else 0f
+    val uy = if (preferLen > 0.1f) label.prefer.y / preferLen else 0f
+    if (label.segmentMid != null) {
+        val mid = label.segmentMid
+        val baseDist = hypot(label.at.x - mid.x, label.at.y - mid.y)
+        candidates += Offset(mid.x - ux * baseDist, mid.y - uy * baseDist)
+        if (preferLen > 0.1f) {
+            var extra = 8f
+            while (extra <= 32f) {
+                candidates += Offset(label.at.x + ux * extra, label.at.y + uy * extra)
+                candidates += Offset(mid.x - ux * (baseDist + extra), mid.y - uy * (baseDist + extra))
+                extra += 8f
+            }
+        }
+    } else if (preferLen > 0.1f) {
         var dist = 8f
-        val maxPrefer = if (label.stayOnPrefer) reach + 24f else reach + 56f
+        val maxPrefer = if (label.stayOnPrefer) reach + 48f else reach + 72f
         while (dist <= maxPrefer) {
             candidates += Offset(label.at.x + ux * dist, label.at.y + uy * dist)
             dist += 8f
         }
     }
-    if (!label.stayOnPrefer) {
+    if (!label.stayOnPrefer && label.segmentMid == null) {
         var dist = 10f
-        while (dist <= reach + 40f) {
+        while (dist <= reach + 56f) {
             for (step in 0 until 16) {
                 val ang = step * (PI / 8.0)
                 candidates += Offset(
@@ -210,23 +248,47 @@ private fun DrawScope.placeGeoLabel(
             dist += 10f
         }
     }
-    val origin = clampFigureLabelAt(label.text, label.at, label.align, 32f, size.width, size.height)
+    val origin = clampFigureLabelAt(label.text, label.at, label.align, GEO_LABEL_SIZE, size.width, size.height)
+    val originHitsStroke = strokes.any {
+        segmentHitsBox(it.a, it.b, measureFigureLabel(label.text, origin, label.align, GEO_LABEL_SIZE), labelStrokePad())
+    }
     var best = origin
     var bestHits = Int.MAX_VALUE
     var bestMove = Float.MAX_VALUE
-    candidates.forEach { candidate ->
-        val clamped = clampFigureLabelAt(label.text, candidate, label.align, 32f, size.width, size.height)
-        val box = measureFigureLabel(label.text, clamped, label.align, 32f)
-        val strokeHits = strokes.count { segmentHitsBox(it.a, it.b, box, 8f) }
+    fun staysOutsideSide(at: Offset): Boolean {
+        val a = label.sideA ?: return true
+        val b = label.sideB ?: return true
+        val mid = Offset((a.x + b.x) / 2f, (a.y + b.y) / 2f)
+        val len = hypot(label.prefer.x, label.prefer.y)
+        if (len < 0.1f) return true
+        return ((at.x - mid.x) * label.prefer.x + (at.y - mid.y) * label.prefer.y) / len > 8f
+    }
+    fun consider(candidate: Offset): Offset? {
+        val clamped = clampFigureLabelAt(label.text, candidate, label.align, GEO_LABEL_SIZE, size.width, size.height)
+        val box = measureFigureLabel(label.text, clamped, label.align, GEO_LABEL_SIZE)
+        val strokeHits = strokes.count { segmentHitsBox(it.a, it.b, box, labelStrokePad()) }
         val labelHits = placed.count { box.overlaps(it, 4f) }
-        val crossedStroke = strokes.any { segmentCrossesSegment(origin, clamped, it.a, it.b) }
-        if (strokeHits == 0 && labelHits == 0 && !crossedStroke) return clamped
-        val hits = strokeHits + labelHits + if (crossedStroke) 1 else 0
+        val crossedStroke = label.segmentMid == null && !originHitsStroke && strokes.any { segmentCrossesSegment(origin, clamped, it.a, it.b) }
+        val outside = staysOutsideSide(clamped)
+        // A label must not cut a side.
+        if (strokeHits == 0 && labelHits == 0 && !crossedStroke && outside) return clamped
+        val hits = strokeHits + labelHits + (if (crossedStroke) 1 else 0) + (if (outside) 0 else 1)
         val move = hypot(clamped.x - origin.x, clamped.y - origin.y)
         if (hits < bestHits || (hits == bestHits && move < bestMove)) {
             best = clamped
             bestHits = hits
             bestMove = move
+        }
+        return null
+    }
+    candidates.forEach { candidate ->
+        consider(candidate)?.let { return it }
+    }
+    if (label.segmentMid == null && preferLen > 0.1f) {
+        var dist = reach + 80f
+        while (dist <= reach + 160f) {
+            consider(Offset(label.at.x + ux * dist, label.at.y + uy * dist))?.let { return it }
+            dist += 8f
         }
     }
     return best
@@ -257,7 +319,31 @@ private data class GeoMap(
     }
 }
 
-private fun DrawScope.geometryMap(shapes: List<GeometryShape>): GeoMap {
+private data class PlaneBounds(
+    val xMin: Double,
+    val xMax: Double,
+    val yMin: Double,
+    val yMax: Double,
+) {
+    val xSpan: Double get() = (xMax - xMin).coerceAtLeast(1.0)
+    val ySpan: Double get() = (yMax - yMin).coerceAtLeast(1.0)
+}
+
+private const val GEO_PAD_LEFT = 44f
+private const val GEO_PAD_RIGHT = 44f
+private const val GEO_PAD_TOP = 50f
+private const val GEO_PAD_BOTTOM = 54f
+private const val GEO_LABEL_SIZE = 32f
+private const val GEO_LABEL_CLEARANCE = 8f
+private const val SOLID_PAD_LEFT = 52f
+private const val SOLID_PAD_RIGHT = 60f
+private const val SOLID_PAD_TOP = 32f
+private const val SOLID_PAD_BOTTOM = 48f
+private const val SOLID_STACK_GAP = 56f
+private const val SOLID_LABEL_ROOM = 44f
+private const val SOLID_MAX_WIDTH_FRACTION = 0.72f
+
+private fun planeBounds(shapes: List<GeometryShape>, tightY: Boolean = false): PlaneBounds {
     val xs = mutableListOf<Double>()
     val ys = mutableListOf<Double>()
     fun add(x: Double?, y: Double?) {
@@ -306,26 +392,97 @@ private fun DrawScope.geometryMap(shapes: List<GeometryShape>): GeoMap {
         yMin -= 0.5
         yMax += 0.5
     }
-    val padX = (xMax - xMin) * 0.16
-    val padY = (yMax - yMin) * 0.18
-    xMin -= padX
-    xMax += padX
-    yMin -= padY
-    yMax += padY
-    val padLeft = 48f
-    val padRight = 48f
-    val padTop = 40f
-    val padBottom = 44f
-    val availW = size.width - padLeft - padRight
-    val availH = size.height - padTop - padBottom
-    val xSpan = (xMax - xMin).coerceAtLeast(1.0)
-    val ySpan = (yMax - yMin).coerceAtLeast(1.0)
-    val scale = min(availW / xSpan.toFloat(), availH / ySpan.toFloat())
-    val plotW = scale * xSpan.toFloat()
-    val plotH = scale * ySpan.toFloat()
-    val left = padLeft + (availW - plotW) / 2f
-    val top = padTop + (availH - plotH) / 2f
-    return GeoMap(left, top, plotW, plotH, xMin, xMax, yMin, yMax)
+    val padX = (xMax - xMin) * if (tightY) 0.10 else 0.16
+    val padY = (yMax - yMin) * if (tightY) 0.08 else 0.18
+    return PlaneBounds(xMin - padX, xMax + padX, yMin - padY, yMax + padY)
+}
+
+@Composable
+private fun planeCanvasHeight(shapes: List<GeometryShape>, width: Dp, tightY: Boolean): Dp {
+    val density = LocalDensity.current
+    val widthPx = with(density) { width.toPx() }.coerceAtLeast(1f)
+    val bounds = planeBounds(shapes, tightY)
+    val availW = (widthPx - GEO_PAD_LEFT - GEO_PAD_RIGHT).coerceAtLeast(1f)
+    val scale = availW / bounds.xSpan.toFloat()
+    val heightPx = scale * bounds.ySpan.toFloat() + GEO_PAD_TOP + GEO_PAD_BOTTOM
+    return with(density) { heightPx.toDp() }.coerceAtLeast(148.dp)
+}
+
+private fun solidHalfWidth(kind: String): Float = when (kind) {
+    "rectangular-prism" -> 1.15f / 2f + 0.55f
+    "cylinder" -> 0.85f
+    "cone" -> 0.90f
+    "pyramid" -> 1.20f / 2f + 0.45f
+    "sphere" -> 0.95f
+    else -> 1f
+}
+
+private fun solidTop(kind: String): Float = when (kind) {
+    "rectangular-prism" -> 0.85f / 2f + 0.55f
+    "cylinder" -> 1.15f / 2f + 0.52f
+    "cone" -> 0.85f
+    "pyramid" -> 0.85f
+    "sphere" -> 0.95f
+    else -> 1f
+}
+
+private fun solidBottom(kind: String): Float = when (kind) {
+    "rectangular-prism" -> 0.85f / 2f
+    "cylinder" -> 1.15f / 2f + 0.52f
+    "cone" -> 0.55f + 0.28f
+    "pyramid" -> 0.45f
+    "sphere" -> 0.95f
+    else -> 1f
+}
+
+private fun solidBottomPx(shape: GeometryShape, scale: Float): Float {
+    val drawn = solidBottom(shape.kind) * scale
+    val labelRoom = if (shape.kind == "pyramid" && shape.labels.isNotEmpty()) SOLID_LABEL_ROOM else 0f
+    return drawn + labelRoom
+}
+
+private fun solidDrawHeight(shape: GeometryShape, scale: Float): Float =
+    solidTop(shape.kind) * scale + solidBottomPx(shape, scale)
+
+private fun solidScale(shapes: List<GeometryShape>, widthPx: Float): Float {
+    val maxHalfW = shapes.maxOf { solidHalfWidth(it.kind) }.coerceAtLeast(0.1f)
+    val avail = min(widthPx - SOLID_PAD_LEFT - SOLID_PAD_RIGHT, widthPx * SOLID_MAX_WIDTH_FRACTION).coerceAtLeast(1f)
+    return (avail / (maxHalfW * 2f)).coerceAtLeast(1f)
+}
+
+@Composable
+private fun solidCanvasHeight(shapes: List<GeometryShape>, width: Dp): Dp {
+    val density = LocalDensity.current
+    val widthPx = with(density) { width.toPx() }.coerceAtLeast(1f)
+    val scale = solidScale(shapes, widthPx)
+    val drawH = shapes.sumOf { (solidDrawHeight(it, scale)).toDouble() }.toFloat()
+    val gap = if (shapes.size > 1) SOLID_STACK_GAP * (shapes.size - 1) else 0f
+    val heightPx = SOLID_PAD_TOP + SOLID_PAD_BOTTOM + drawH + gap
+    return with(density) { heightPx.toDp() }
+}
+
+private fun DrawScope.drawSolidsTight(solids: List<GeometryShape>) {
+    val scale = solidScale(solids, size.width)
+    var y = SOLID_PAD_TOP
+    solids.forEachIndexed { index, shape ->
+        val top = solidTop(shape.kind) * scale
+        val bot = solidBottomPx(shape, scale)
+        drawSolid(shape, Offset(size.width / 2f, y + top), scale)
+        y += top + bot
+        if (index < solids.lastIndex) y += SOLID_STACK_GAP
+    }
+}
+
+private fun DrawScope.geometryMap(shapes: List<GeometryShape>, tightY: Boolean = false): GeoMap {
+    val bounds = planeBounds(shapes, tightY)
+    val availW = size.width - GEO_PAD_LEFT - GEO_PAD_RIGHT
+    val availH = size.height - GEO_PAD_TOP - GEO_PAD_BOTTOM
+    val scale = min(availW / bounds.xSpan.toFloat(), availH / bounds.ySpan.toFloat())
+    val plotW = scale * bounds.xSpan.toFloat()
+    val plotH = scale * bounds.ySpan.toFloat()
+    val left = GEO_PAD_LEFT + (availW - plotW) / 2f
+    val top = GEO_PAD_TOP + (availH - plotH) / 2f
+    return GeoMap(left, top, plotW, plotH, bounds.xMin, bounds.xMax, bounds.yMin, bounds.yMax)
 }
 
 private fun DrawScope.drawPlaneShape(shape: GeometryShape, map: GeoMap) {
@@ -378,7 +535,7 @@ private fun DrawScope.drawSegmentShape(
     shape.label?.let {
         val mid = Offset((a.x + b.x) / 2f, (a.y + b.y) / 2f)
         val n = normal(a, b)
-        drawGeoLabel(it, Offset(mid.x + n.x * 26f, mid.y + n.y * 26f + 6f), Ink, prefer = n)
+        drawGeoLabel(it, Offset(mid.x + n.x * 26f, mid.y + n.y * 26f + 6f), Ink, prefer = n, stayOnPrefer = true)
     }
 }
 
@@ -434,12 +591,15 @@ private fun DrawScope.drawGeoLabel(
     align: Paint.Align = Paint.Align.CENTER,
     prefer: Offset = Offset.Zero,
     stayOnPrefer: Boolean = false,
+    sideA: Offset? = null,
+    sideB: Offset? = null,
+    segmentMid: Offset? = null,
 ) {
     val scene = activeGeoScene
     if (scene != null) {
-        scene.labels += PendingGeoLabel(text, at, color, align, prefer, stayOnPrefer)
+        scene.labels += PendingGeoLabel(text, at, color, align, prefer, stayOnPrefer, sideA, sideB, segmentMid)
     } else {
-        drawLabel(text, at, color, align, 32f, halo = true, clamp = true)
+        drawLabel(text, at, color, align, 32f, halo = false, clamp = true)
     }
 }
 
@@ -478,9 +638,9 @@ private fun DrawScope.drawPolygonShape(shape: GeometryShape, map: GeoMap, color:
         val b = pts[(index + 1) % pts.size]
         val mid = Offset((a.x + b.x) / 2f, (a.y + b.y) / 2f)
         val n = outwardNormal(a, b, centroid)
-        val box = measureFigureLabel(label, Offset.Zero, Paint.Align.CENTER, 32f)
-        val dist = max(box.right - box.left, box.bottom - box.top) * 0.55f + 18f
-        drawGeoLabel(label, Offset(mid.x + n.x * dist, mid.y + n.y * dist + 6f), Teal, prefer = n)
+        val box = measureFigureLabel(label, Offset.Zero, Paint.Align.CENTER, GEO_LABEL_SIZE)
+        val dist = max(box.right - box.left, box.bottom - box.top) * 0.55f + 22f
+        drawGeoLabel(label, Offset(mid.x + n.x * dist, mid.y + n.y * dist + 6f), Teal, prefer = n, sideA = a, sideB = b)
     }
 }
 
@@ -647,9 +807,9 @@ private fun DrawScope.drawRightTrianglePreset(shape: GeometryShape) {
     fun placeSide(label: String, p: Offset, q: Offset, color: Color) {
         val mid = Offset((p.x + q.x) / 2f, (p.y + q.y) / 2f)
         val n = outwardNormal(p, q, centroid)
-        val box = measureFigureLabel(label, Offset.Zero, Paint.Align.CENTER, 32f)
-        val dist = max(box.right - box.left, box.bottom - box.top) * 0.55f + 18f
-        drawGeoLabel(label, Offset(mid.x + n.x * dist, mid.y + n.y * dist + 6f), color, prefer = n)
+        val box = measureFigureLabel(label, Offset.Zero, Paint.Align.CENTER, GEO_LABEL_SIZE)
+        val dist = max(box.right - box.left, box.bottom - box.top) * 0.55f + 22f
+        drawGeoLabel(label, Offset(mid.x + n.x * dist, mid.y + n.y * dist + 6f), color, prefer = n, sideA = p, sideB = q)
     }
     labels.getOrNull(0)?.let { placeSide(it, a, b, Teal) }
     labels.getOrNull(1)?.let { placeSide(it, a, c, Teal) }
@@ -730,14 +890,20 @@ private fun DrawScope.drawPrism(shape: GeometryShape, center: Offset, scale: Flo
     inkLine(Navy, br, btr, 4f, StrokeCap.Round)
     inkLine(Navy, btr, btl, 4f, StrokeCap.Round)
     shape.labels.getOrNull(0)?.let { drawGeoLabel(it, Offset((fl.x + fr.x) / 2f, fl.y + 28f), Teal, prefer = Offset(0f, 1f)) }
-    shape.labels.getOrNull(1)?.let { drawGeoLabel(it, Offset(fr.x + 28f, (fr.y + ftr.y) / 2f), Teal, prefer = Offset(1f, 0f)) }
+    shape.labels.getOrNull(1)?.let {
+        val heightMid = Offset(br.x, (br.y + btr.y) / 2f)
+        drawGeoLabel(it, Offset(heightMid.x + 28f, heightMid.y), Teal, prefer = Offset(1f, 0f), stayOnPrefer = true, segmentMid = heightMid)
+    }
     shape.labels.getOrNull(2)?.let { drawGeoLabel(it, Offset((fr.x + br.x) / 2f + 16f, (fr.y + br.y) / 2f + 22f), Teal, prefer = Offset(1f, 1f)) }
     if (shape.showDiameter) {
         inkLine(Coral, fl, btr, 3f, StrokeCap.Round, dash)
         val mid = Offset((fl.x + btr.x) / 2f, (fl.y + btr.y) / 2f)
         val dir = unit(fl, btr)
         val perp = Offset(-dir.y, dir.x)
-        drawGeoLabel(shape.label ?: "space diagonal", Offset(mid.x + perp.x * 28f, mid.y + perp.y * 28f), Coral, prefer = perp)
+        val text = shape.label ?: "space diagonal"
+        val box = measureFigureLabel(text, Offset.Zero, Paint.Align.CENTER, GEO_LABEL_SIZE)
+        val dist = (box.right - box.left) / 2f * abs(perp.x) + (box.bottom - box.top) / 2f * abs(perp.y) + GEO_LABEL_CLEARANCE + 4f
+        drawGeoLabel(text, Offset(mid.x + perp.x * dist, mid.y + perp.y * dist), Coral, prefer = perp, stayOnPrefer = true, segmentMid = mid)
     } else {
         shape.label?.let { drawGeoLabel(it, Offset(center.x, center.y - h / 2f - d - 14f), Ink, prefer = Offset(0f, -1f)) }
     }
@@ -745,7 +911,7 @@ private fun DrawScope.drawPrism(shape: GeometryShape, center: Offset, scale: Flo
 
 private fun DrawScope.drawCylinder(shape: GeometryShape, center: Offset, scale: Float) {
     val rx = scale * 0.85f
-    val ry = scale * 0.28f
+    val ry = scale * 0.52f
     val h = scale * 1.15f
     val top = center.y - h / 2f
     val bot = center.y + h / 2f
@@ -757,8 +923,20 @@ private fun DrawScope.drawCylinder(shape: GeometryShape, center: Offset, scale: 
     drawArc(Navy, 0f, 180f, false, Offset(center.x - rx, bot - ry), Size(rx * 2, ry * 2), style = Stroke(width = 4f))
     drawArc(Muted, 180f, 180f, false, Offset(center.x - rx, bot - ry), Size(rx * 2, ry * 2), style = Stroke(width = 3f, pathEffect = PathEffect.dashPathEffect(floatArrayOf(8f, 7f))))
     activeGeoScene?.addOval(Offset(center.x, bot), rx, ry)
-    shape.labels.getOrNull(0)?.let { drawGeoLabel(it, Offset(center.x + rx / 2f, top - 10f), Coral, prefer = Offset(0f, -1f)) }
-    shape.labels.getOrNull(1)?.let { drawGeoLabel(it, Offset(center.x + rx + 28f, center.y), Teal, prefer = Offset(1f, 0f)) }
+    val topCenter = Offset(center.x, top)
+    val radiusEnd = Offset(center.x + rx, top)
+    inkLine(Coral, topCenter, radiusEnd, 3.5f, StrokeCap.Round)
+    drawCircle(Navy, 5f, topCenter)
+    shape.labels.getOrNull(0)?.let {
+        val radiusMid = Offset(center.x + rx / 2f, top)
+        val box = measureFigureLabel(it, Offset.Zero, Paint.Align.CENTER, GEO_LABEL_SIZE)
+        val dist = max((box.bottom - box.top) * 0.55f + GEO_LABEL_CLEARANCE, 22f)
+        drawGeoLabel(it, Offset(radiusMid.x, radiusMid.y - dist), Coral, prefer = Offset(0f, -1f), stayOnPrefer = true, segmentMid = radiusMid)
+    }
+    shape.labels.getOrNull(1)?.let {
+        val heightMid = Offset(center.x + rx, center.y)
+        drawGeoLabel(it, Offset(heightMid.x + 28f, heightMid.y), Teal, prefer = Offset(1f, 0f), stayOnPrefer = true, segmentMid = heightMid)
+    }
     shape.label?.let { drawGeoLabel(it, Offset(center.x, top - ry - 18f), Ink, prefer = Offset(0f, -1f)) }
 }
 
@@ -775,7 +953,10 @@ private fun DrawScope.drawCone(shape: GeometryShape, center: Offset, scale: Floa
     inkLine(Teal, base, Offset(center.x + rx, base.y), 3f, StrokeCap.Round)
     drawRightAngleMark(base, apex, Offset(center.x + rx, base.y), Coral)
     shape.labels.getOrNull(0)?.let { drawGeoLabel(it, Offset(center.x + rx / 2f, base.y + 28f), Teal, prefer = Offset(0f, 1f)) }
-    shape.labels.getOrNull(1)?.let { drawGeoLabel(it, Offset(center.x - 28f, (apex.y + base.y) / 2f), Coral, prefer = Offset(-1f, 0f)) }
+    shape.labels.getOrNull(1)?.let {
+        val heightMid = Offset(center.x, (apex.y + base.y) / 2f)
+        drawGeoLabel(it, Offset(heightMid.x - 28f, heightMid.y), Coral, prefer = Offset(-1f, 0f), stayOnPrefer = true, segmentMid = heightMid)
+    }
     val slantEnd = Offset(center.x + rx, base.y)
     val slantMid = Offset((apex.x + slantEnd.x) / 2f, (apex.y + slantEnd.y) / 2f)
     val slantDir = unit(apex, slantEnd)
@@ -787,11 +968,13 @@ private fun DrawScope.drawCone(shape: GeometryShape, center: Offset, scale: Floa
 private fun DrawScope.drawPyramid(shape: GeometryShape, center: Offset, scale: Float) {
     val w = scale * 1.2f
     val d = scale * 0.45f
+    val baseShift = d / 2f
     val apex = Offset(center.x, center.y - scale * 0.85f)
-    val fl = Offset(center.x - w / 2f, center.y + scale * 0.45f)
-    val fr = Offset(center.x + w / 2f, center.y + scale * 0.45f)
+    val fl = Offset(center.x - w / 2f - baseShift, center.y + scale * 0.45f)
+    val fr = Offset(center.x + w / 2f - baseShift, center.y + scale * 0.45f)
     val br = Offset(fr.x + d, fr.y - d)
     val bl = Offset(fl.x + d, fl.y - d)
+    val baseCenter = Offset(center.x, (fl.y + br.y) / 2f)
     val dash = PathEffect.dashPathEffect(floatArrayOf(8f, 7f))
     inkLine(Muted, fl, bl, 3f, pathEffect = dash)
     inkLine(Muted, bl, br, 3f, pathEffect = dash)
@@ -801,9 +984,12 @@ private fun DrawScope.drawPyramid(shape: GeometryShape, center: Offset, scale: F
     inkLine(Navy, apex, fl, 4f, StrokeCap.Round)
     inkLine(Navy, apex, fr, 4f, StrokeCap.Round)
     inkLine(Navy, apex, br, 4f, StrokeCap.Round)
-    inkLine(Coral, apex, Offset(center.x, (fl.y + br.y) / 2f), 3f, StrokeCap.Round, dash)
+    inkLine(Coral, apex, baseCenter, 3f, StrokeCap.Round, dash)
     shape.labels.getOrNull(0)?.let { drawGeoLabel(it, Offset((fl.x + fr.x) / 2f, fl.y + 28f), Teal, prefer = Offset(0f, 1f)) }
-    shape.labels.getOrNull(1)?.let { drawGeoLabel(it, Offset(center.x + 28f, center.y), Coral, prefer = Offset(1f, 0f)) }
+    shape.labels.getOrNull(1)?.let {
+        val heightMid = Offset(center.x, (apex.y + baseCenter.y) / 2f)
+        drawGeoLabel(it, Offset(heightMid.x + 28f, heightMid.y), Coral, prefer = Offset(1f, 0f), stayOnPrefer = true, segmentMid = heightMid)
+    }
     shape.label?.let { drawGeoLabel(it, Offset(center.x, apex.y - 18f), Ink, prefer = Offset(0f, -1f)) }
 }
 
@@ -816,7 +1002,12 @@ private fun DrawScope.drawSphere(shape: GeometryShape, center: Offset, scale: Fl
     activeGeoScene?.addOval(center, r, r * 0.28f)
     inkLine(Coral, center, Offset(center.x + r, center.y), 3.5f, StrokeCap.Round)
     drawCircle(Navy, 5f, center)
-    shape.labels.getOrNull(0)?.let { drawGeoLabel(it, Offset(center.x + r / 2f, center.y - 24f), Coral, prefer = Offset(0f, -1f)) }
+    shape.labels.getOrNull(0)?.let {
+        val radiusMid = Offset(center.x + r / 2f, center.y)
+        val box = measureFigureLabel(it, Offset.Zero, Paint.Align.CENTER, GEO_LABEL_SIZE)
+        val dist = max((box.bottom - box.top) * 0.55f + GEO_LABEL_CLEARANCE, 22f)
+        drawGeoLabel(it, Offset(radiusMid.x, radiusMid.y - dist), Coral, prefer = Offset(0f, -1f), stayOnPrefer = true, segmentMid = radiusMid)
+    }
     shape.label?.let { drawGeoLabel(it, Offset(center.x, center.y - r - 18f), Ink, prefer = Offset(0f, -1f)) }
 }
 

@@ -7,6 +7,7 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -29,6 +30,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.cc.summitmath.progress.avatarUnlockHint
@@ -78,7 +80,6 @@ fun ProfileScreen(
                 if (firstRun) "What should we call you?" else "Change your name or avatar",
                 style = MaterialTheme.typography.titleLarge,
             )
-            Text("This stays on this phone.", color = Muted)
             OutlinedTextField(
                 value = name,
                 onValueChange = { name = it.take(20) },
@@ -102,14 +103,13 @@ fun ProfileScreen(
                 }
             }
             studentAvatars.filter { !avatarUnlocked(it.id, course, progress) }.forEach { option ->
-                val label = when (option.id) {
-                    "trophy" -> "Trophy"
-                    "flame" -> "Flame"
-                    "spark" -> "Spark"
-                    "medal" -> "Medal"
-                    else -> option.id.replaceFirstChar { it.uppercase() }
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(10.dp),
+                ) {
+                    StudentAvatar(option.id, size = 52, locked = true, showLockBadge = false)
+                    Text(avatarUnlockHint(option.id).orEmpty(), color = Muted)
                 }
-                Text("$label · ${avatarUnlockHint(option.id)}", color = Muted)
             }
             SpacerH(8)
             SummitButton(

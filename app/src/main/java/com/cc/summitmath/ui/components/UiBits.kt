@@ -22,6 +22,7 @@ import androidx.compose.material.icons.outlined.AutoAwesome
 import androidx.compose.material.icons.outlined.Bolt
 import androidx.compose.material.icons.outlined.EmojiEvents
 import androidx.compose.material.icons.outlined.Face
+import androidx.compose.material.icons.outlined.Lock
 import androidx.compose.material.icons.outlined.MilitaryTech
 import androidx.compose.material.icons.outlined.MusicNote
 import androidx.compose.material.icons.outlined.Palette
@@ -295,22 +296,49 @@ fun studentAvatar(id: String): StudentAvatarOption {
 }
 
 @Composable
-fun StudentAvatar(avatarId: String, size: Int = 52, selected: Boolean = false, locked: Boolean = false) {
+fun StudentAvatar(
+    avatarId: String,
+    size: Int = 52,
+    selected: Boolean = false,
+    locked: Boolean = false,
+    showLockBadge: Boolean = locked,
+) {
     val option = studentAvatar(avatarId)
-    Box(
-        modifier = Modifier
-            .size(size.dp)
-            .clip(CircleShape)
-            .background(if (locked) SoftNavy else option.background)
-            .border(if (selected) 2.dp else 1.dp, if (selected) Navy else Line, CircleShape),
-        contentAlignment = Alignment.Center,
-    ) {
-        Icon(
-            imageVector = option.icon,
-            contentDescription = null,
-            tint = if (locked) Muted else option.tint,
-            modifier = Modifier.size((size * 0.52f).dp),
-        )
+    Box(modifier = Modifier.size(size.dp)) {
+        Box(
+            modifier = Modifier
+                .matchParentSize()
+                .clip(CircleShape)
+                .background(if (locked) SoftNavy else option.background)
+                .border(if (selected) 2.dp else 1.dp, if (selected) Navy else Line, CircleShape),
+            contentAlignment = Alignment.Center,
+        ) {
+            Icon(
+                imageVector = option.icon,
+                contentDescription = null,
+                tint = if (locked) Muted else option.tint,
+                modifier = Modifier.size((size * 0.52f).dp),
+            )
+        }
+        if (showLockBadge) {
+            val badge = (size * 0.50f).dp
+            Box(
+                modifier = Modifier
+                    .align(Alignment.BottomEnd)
+                    .size(badge)
+                    .clip(CircleShape)
+                    .background(Card)
+                    .border(1.dp, Line, CircleShape),
+                contentAlignment = Alignment.Center,
+            ) {
+                Icon(
+                    imageVector = Icons.Outlined.Lock,
+                    contentDescription = "Locked",
+                    tint = Navy,
+                    modifier = Modifier.size((size * 0.28f).dp),
+                )
+            }
+        }
     }
 }
 

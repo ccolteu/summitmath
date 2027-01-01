@@ -49,7 +49,7 @@ fun LessonFigure(figure: Figure, modifier: Modifier = Modifier) {
             .clip(RoundedCornerShape(14.dp))
             .background(Card)
             .border(1.dp, Line, RoundedCornerShape(14.dp))
-            .padding(10.dp),
+            .padding(6.dp),
     ) {
         when (figure.type) {
             "number-line" -> NumberLineCanvas(figure)
@@ -66,7 +66,7 @@ fun LessonFigure(figure: Figure, modifier: Modifier = Modifier) {
                 figure.caption,
                 textSizeSp = 13,
                 textColor = "#5C6778",
-                modifier = Modifier.padding(top = 8.dp, start = 4.dp, end = 4.dp),
+                modifier = Modifier.padding(top = 4.dp, start = 4.dp, end = 4.dp),
             )
         }
     }

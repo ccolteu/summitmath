@@ -13,7 +13,6 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
@@ -25,7 +24,6 @@ import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.nativeCanvas
 import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.unit.dp
-import kotlin.math.max
 import com.cc.summitmath.content.Figure
 import com.cc.summitmath.content.FigureLine
 import com.cc.summitmath.ui.theme.Card
@@ -123,8 +121,8 @@ private fun CoordinateCanvas(figure: Figure) {
             val start = plot.toScreen(rise.x1, rise.y1)
             val corner = plot.toScreen(rise.x2, rise.y1)
             val end = plot.toScreen(rise.x2, rise.y2)
-            drawLabel("run", Offset((start.x + corner.x) / 2f, start.y + 28f), Coral, halo = true, clamp = true)
-            drawLabel("rise", Offset(corner.x + 28f, (corner.y + end.y) / 2f), Teal, halo = true, clamp = true)
+            drawLabel("run", Offset((start.x + corner.x) / 2f, start.y + 28f), Coral, clamp = true)
+            drawLabel("rise", Offset(corner.x + 28f, (corner.y + end.y) / 2f), Teal, clamp = true)
         }
         figure.points.forEach { point ->
             val pos = plot.toScreen(point.x, point.y)
@@ -134,7 +132,6 @@ private fun CoordinateCanvas(figure: Figure) {
                     Offset(pos.x + 16f, pos.y - 18f),
                     Ink,
                     align = Paint.Align.LEFT,
-                    halo = true,
                     clamp = true,
                 )
             }
@@ -430,22 +427,22 @@ private fun DrawScope.drawAxesLabels(figure: Figure, plot: PlotMap) {
         for (x in xStart..xEnd step step) {
             if (x == 0) continue
             val pos = plot.toScreen(x.toDouble(), 0.0)
-            drawLabel(x.toString(), Offset(pos.x, pos.y + 26f), Muted, halo = true, clamp = true)
+            drawLabel(x.toString(), Offset(pos.x, pos.y + 26f), Muted, clamp = true)
         }
     }
     if (originX) {
         for (y in yStart..yEnd step step) {
             if (y == 0) continue
             val pos = plot.toScreen(0.0, y.toDouble())
-            drawLabel(y.toString(), Offset(pos.x - 14f, pos.y + 5f), Muted, align = Paint.Align.RIGHT, halo = true, clamp = true)
+            drawLabel(y.toString(), Offset(pos.x - 14f, pos.y + 5f), Muted, align = Paint.Align.RIGHT, clamp = true)
         }
     }
     if (originX && originY) {
         val origin = plot.toScreen(0.0, 0.0)
-        drawLabel("0", Offset(origin.x - 14f, origin.y + 24f), Muted, align = Paint.Align.RIGHT, halo = true, clamp = true)
+        drawLabel("0", Offset(origin.x - 14f, origin.y + 24f), Muted, align = Paint.Align.RIGHT, clamp = true)
     }
-    drawLabel(figure.xLabel ?: "x", plot.toScreen(figure.xMax, 0.0).let { Offset(it.x - 4f, it.y - 16f) }, Ink, halo = true, clamp = true)
-    drawLabel(figure.yLabel ?: "y", plot.toScreen(0.0, figure.yMax).let { Offset(it.x + 16f, it.y + 14f) }, Ink, halo = true, clamp = true)
+    drawLabel(figure.xLabel ?: "x", plot.toScreen(figure.xMax, 0.0).let { Offset(it.x - 4f, it.y - 16f) }, Ink, clamp = true)
+    drawLabel(figure.yLabel ?: "y", plot.toScreen(0.0, figure.yMax).let { Offset(it.x + 16f, it.y + 14f) }, Ink, clamp = true)
 }
 
 private fun DrawScope.drawLineSpec(line: FigureLine, figure: Figure, plot: PlotMap) {
@@ -477,7 +474,7 @@ private fun DrawScope.drawLineSpecLabels(line: FigureLine, figure: Figure, plot:
     if (line.x != null) {
         line.label?.let {
             val pos = plot.toScreen(line.x, figure.yMax)
-            drawLabel(it, Offset(pos.x + 12f, pos.y + 20f), color, align = Paint.Align.LEFT, halo = true, clamp = true)
+            drawLabel(it, Offset(pos.x + 12f, pos.y + 20f), color, align = Paint.Align.LEFT, clamp = true)
         }
         return
     }
@@ -488,7 +485,7 @@ private fun DrawScope.drawLineSpecLabels(line: FigureLine, figure: Figure, plot:
         val midX = (clipped.first.first + clipped.second.first) / 2.0
         val midY = (clipped.first.second + clipped.second.second) / 2.0
         val pos = plot.toScreen(midX, midY)
-        drawLabel(label, Offset(pos.x + 14f, pos.y - 16f), color, align = Paint.Align.LEFT, halo = true, clamp = true)
+        drawLabel(label, Offset(pos.x + 14f, pos.y - 16f), color, align = Paint.Align.LEFT, clamp = true)
     }
 }
 
@@ -595,7 +592,6 @@ internal fun DrawScope.drawLabel(
     color: Color,
     align: Paint.Align = Paint.Align.CENTER,
     textSize: Float = 26f,
-    halo: Boolean = false,
     clamp: Boolean = false,
 ) {
     val shown = plainFigureLabel(text)
@@ -603,20 +599,6 @@ internal fun DrawScope.drawLabel(
         clampFigureLabelAt(shown, at, align, textSize, size.width, size.height)
     } else {
         at
-    }
-    if (halo) {
-        val box = measureFigureLabel(shown, placed, align, textSize)
-        val haloPadX = 5f
-        val haloPadY = 3.5f
-        drawRoundRect(
-            color = Card,
-            topLeft = Offset(box.left - haloPadX, box.top - haloPadY),
-            size = Size(
-                max(8f, box.right - box.left + haloPadX * 2f),
-                max(8f, box.bottom - box.top + haloPadY * 2f),
-            ),
-            cornerRadius = CornerRadius(6f, 6f),
-        )
     }
     val paint = figureLabelPaint(color, align, textSize)
     drawContext.canvas.nativeCanvas.drawText(shown, placed.x, placed.y, paint)

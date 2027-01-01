@@ -197,7 +197,7 @@ private fun DrawScope.flushGeoLabels(scene: GeoScene) {
     val placed = mutableListOf<FigureLabelBox>()
     scene.labels.forEach { label ->
         val chosen = placeGeoLabel(label, scene.strokes, placed)
-        drawLabel(label.text, chosen, label.color, label.align, GEO_LABEL_SIZE, halo = false, clamp = true)
+        drawLabel(label.text, chosen, label.color, label.align, GEO_LABEL_SIZE, clamp = true)
         placed += measureFigureLabel(label.text, chosen, label.align, GEO_LABEL_SIZE)
     }
 }
@@ -599,7 +599,7 @@ private fun DrawScope.drawGeoLabel(
     if (scene != null) {
         scene.labels += PendingGeoLabel(text, at, color, align, prefer, stayOnPrefer, sideA, sideB, segmentMid)
     } else {
-        drawLabel(text, at, color, align, 32f, halo = false, clamp = true)
+        drawLabel(text, at, color, align, 32f, clamp = true)
     }
 }
 

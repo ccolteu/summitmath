@@ -38,7 +38,7 @@ internal fun GeometryCanvas(figure: Figure) {
     Canvas(
         modifier = Modifier
             .fillMaxWidth()
-            .height(if (tall) 280.dp else 240.dp),
+            .height(if (tall) 300.dp else 260.dp),
     ) {
         if (figure.shapes.isEmpty()) return@Canvas
         val scene = GeoScene()
@@ -75,6 +75,7 @@ private data class PendingGeoLabel(
     val color: Color,
     val align: Paint.Align,
     val prefer: Offset,
+    val stayOnPrefer: Boolean = false,
 )
 
 private class GeoScene {
@@ -182,34 +183,53 @@ private fun DrawScope.placeGeoLabel(
     strokes: List<GeoStroke>,
     placed: List<FigureLabelBox>,
 ): Offset {
+    val originBox = measureFigureLabel(label.text, label.at, label.align, 32f)
+    val reach = max(originBox.right - originBox.left, originBox.bottom - originBox.top) + 36f
     val candidates = mutableListOf(label.at)
     val preferLen = hypot(label.prefer.x, label.prefer.y)
     if (preferLen > 0.1f) {
         val ux = label.prefer.x / preferLen
         val uy = label.prefer.y / preferLen
-        for (dist in listOf(10f, 18f, 26f, 34f, 44f)) {
+        var dist = 8f
+        val maxPrefer = if (label.stayOnPrefer) reach + 24f else reach + 56f
+        while (dist <= maxPrefer) {
             candidates += Offset(label.at.x + ux * dist, label.at.y + uy * dist)
+            dist += 8f
         }
     }
-    for (dist in listOf(12f, 20f, 28f, 36f, 46f)) {
-        for (step in 0 until 8) {
-            val ang = step * (PI / 4.0)
-            candidates += Offset(
-                label.at.x + (dist * cos(ang)).toFloat(),
-                label.at.y + (dist * sin(ang)).toFloat(),
-            )
+    if (!label.stayOnPrefer) {
+        var dist = 10f
+        while (dist <= reach + 40f) {
+            for (step in 0 until 16) {
+                val ang = step * (PI / 8.0)
+                candidates += Offset(
+                    label.at.x + (dist * cos(ang)).toFloat(),
+                    label.at.y + (dist * sin(ang)).toFloat(),
+                )
+            }
+            dist += 10f
         }
     }
     val origin = clampFigureLabelAt(label.text, label.at, label.align, 32f, size.width, size.height)
+    var best = origin
+    var bestHits = Int.MAX_VALUE
+    var bestMove = Float.MAX_VALUE
     candidates.forEach { candidate ->
         val clamped = clampFigureLabelAt(label.text, candidate, label.align, 32f, size.width, size.height)
         val box = measureFigureLabel(label.text, clamped, label.align, 32f)
-        val hitsStroke = strokes.any { segmentHitsBox(it.a, it.b, box, 5f) }
-        val hitsLabel = placed.any { box.overlaps(it, 4f) }
+        val strokeHits = strokes.count { segmentHitsBox(it.a, it.b, box, 8f) }
+        val labelHits = placed.count { box.overlaps(it, 4f) }
         val crossedStroke = strokes.any { segmentCrossesSegment(origin, clamped, it.a, it.b) }
-        if (!hitsStroke && !hitsLabel && !crossedStroke) return clamped
+        if (strokeHits == 0 && labelHits == 0 && !crossedStroke) return clamped
+        val hits = strokeHits + labelHits + if (crossedStroke) 1 else 0
+        val move = hypot(clamped.x - origin.x, clamped.y - origin.y)
+        if (hits < bestHits || (hits == bestHits && move < bestMove)) {
+            best = clamped
+            bestHits = hits
+            bestMove = move
+        }
     }
-    return origin
+    return best
 }
 
 private fun segmentCrossesSegment(a: Offset, b: Offset, c: Offset, d: Offset): Boolean {
@@ -292,10 +312,10 @@ private fun DrawScope.geometryMap(shapes: List<GeometryShape>): GeoMap {
     xMax += padX
     yMin -= padY
     yMax += padY
-    val padLeft = 28f
-    val padRight = 28f
-    val padTop = 24f
-    val padBottom = 24f
+    val padLeft = 48f
+    val padRight = 48f
+    val padTop = 40f
+    val padBottom = 44f
     val availW = size.width - padLeft - padRight
     val availH = size.height - padTop - padBottom
     val xSpan = (xMax - xMin).coerceAtLeast(1.0)
@@ -378,11 +398,33 @@ private fun DrawScope.drawAngleShape(shape: GeometryShape, map: GeoMap, color: C
     }
     val bis = bisector(v, p1, p2)
     val labelColor = colorNamed(shape.color, Coral)
-    shape.measure?.let { drawGeoLabel(it, Offset(v.x + bis.x * 58f, v.y + bis.y * 58f + 8f), Coral, prefer = bis) }
+    shape.measure?.let { drawGeoLabel(it, Offset(v.x + bis.x * 58f, v.y + bis.y * 58f + 8f), Coral, prefer = bis, stayOnPrefer = true) }
     shape.label?.let {
-        val dist = if (shape.measure != null) 86f else 82f
-        drawGeoLabel(it, Offset(v.x + bis.x * dist, v.y + bis.y * dist + 8f), labelColor, prefer = bis)
+        val minDist = if (shape.measure != null) 86f else 82f
+        val dist = angleLabelDistance(v, p1, p2, it, minDist)
+        drawGeoLabel(it, Offset(v.x + bis.x * dist, v.y + bis.y * dist + 8f), labelColor, prefer = bis, stayOnPrefer = true)
     }
+}
+
+private fun DrawScope.angleLabelDistance(
+    v: Offset,
+    p1: Offset,
+    p2: Offset,
+    text: String,
+    minDist: Float,
+): Float {
+    val bis = bisector(v, p1, p2)
+    val ray1 = extendPoint(v, p1, 480f)
+    val ray2 = extendPoint(v, p2, 480f)
+    var dist = minDist
+    repeat(18) {
+        val at = Offset(v.x + bis.x * dist, v.y + bis.y * dist + 8f)
+        val box = measureFigureLabel(text, at, Paint.Align.CENTER, 32f)
+        val hitsSide = segmentHitsBox(v, ray1, box, 10f) || segmentHitsBox(v, ray2, box, 10f)
+        if (!hitsSide) return dist + 8f
+        dist += 14f
+    }
+    return dist
 }
 
 private fun DrawScope.drawGeoLabel(
@@ -391,10 +433,11 @@ private fun DrawScope.drawGeoLabel(
     color: Color,
     align: Paint.Align = Paint.Align.CENTER,
     prefer: Offset = Offset.Zero,
+    stayOnPrefer: Boolean = false,
 ) {
     val scene = activeGeoScene
     if (scene != null) {
-        scene.labels += PendingGeoLabel(text, at, color, align, prefer)
+        scene.labels += PendingGeoLabel(text, at, color, align, prefer, stayOnPrefer)
     } else {
         drawLabel(text, at, color, align, 32f, halo = true, clamp = true)
     }
@@ -435,7 +478,9 @@ private fun DrawScope.drawPolygonShape(shape: GeometryShape, map: GeoMap, color:
         val b = pts[(index + 1) % pts.size]
         val mid = Offset((a.x + b.x) / 2f, (a.y + b.y) / 2f)
         val n = outwardNormal(a, b, centroid)
-        drawGeoLabel(label, Offset(mid.x + n.x * 26f, mid.y + n.y * 26f + 6f), Teal, prefer = n)
+        val box = measureFigureLabel(label, Offset.Zero, Paint.Align.CENTER, 32f)
+        val dist = max(box.right - box.left, box.bottom - box.top) * 0.55f + 18f
+        drawGeoLabel(label, Offset(mid.x + n.x * dist, mid.y + n.y * dist + 6f), Teal, prefer = n)
     }
 }
 
@@ -564,11 +609,13 @@ private fun DrawScope.drawCrossingLines(shape: GeometryShape) {
     inkLine(Navy, a1, a2, 4f, StrokeCap.Round)
     inkLine(Teal, b1, b2, 4f, StrokeCap.Round)
     val labels = if (shape.labels.size >= 4) shape.labels else listOf("1", "2", "1", "2")
+    // Two slanted lines make top, right, bottom, and left angles. Place each
+    // label on the bisector of that opening so it sits inside the angle.
     val spots = listOf(
-        Offset(c.x + 78f, c.y - 42f),
-        Offset(c.x - 78f, c.y - 42f),
-        Offset(c.x - 78f, c.y + 54f),
-        Offset(c.x + 78f, c.y + 54f),
+        Offset(c.x, c.y - 72f),
+        Offset(c.x + 88f, c.y + 10f),
+        Offset(c.x, c.y + 84f),
+        Offset(c.x - 88f, c.y + 10f),
     )
     labels.take(4).forEachIndexed { index, label ->
         val text = if (shape.givenIndex == index + 1 && !shape.given.isNullOrBlank()) shape.given else label
@@ -579,9 +626,9 @@ private fun DrawScope.drawCrossingLines(shape: GeometryShape) {
 private fun DrawScope.drawRightTrianglePreset(shape: GeometryShape) {
     val legA = (shape.width ?: 3.0).toFloat()
     val legB = (shape.height ?: 4.0).toFloat()
-    val scale = min((size.width - 80f) / max(legA, 1f), (size.height - 70f) / max(legB, 1f))
+    val scale = min((size.width - 120f) / max(legA, 1f), (size.height - 110f) / max(legB, 1f))
     val ox = (size.width - legA * scale) / 2f
-    val oy = (size.height + legB * scale) / 2f
+    val oy = (size.height + legB * scale) / 2f - 8f
     val a = Offset(ox, oy)
     val b = Offset(ox + legA * scale, oy)
     val c = Offset(ox, oy - legB * scale)
@@ -596,9 +643,17 @@ private fun DrawScope.drawRightTrianglePreset(shape: GeometryShape) {
     activeGeoScene?.addPolyline(listOf(a, b, c), closed = true)
     drawRightAngleMark(a, b, c, Coral)
     val labels = shape.sideLabels.ifEmpty { shape.labels }
-    labels.getOrNull(0)?.let { drawGeoLabel(it, Offset((a.x + b.x) / 2f, a.y + 30f), Teal, prefer = Offset(0f, 1f)) }
-    labels.getOrNull(1)?.let { drawGeoLabel(it, Offset(a.x - 30f, (a.y + c.y) / 2f), Teal, prefer = Offset(-1f, 0f)) }
-    labels.getOrNull(2)?.let { drawGeoLabel(it, Offset((b.x + c.x) / 2f + 26f, (b.y + c.y) / 2f - 8f), Coral, prefer = Offset(1f, -1f)) }
+    val centroid = Offset((a.x + b.x + c.x) / 3f, (a.y + b.y + c.y) / 3f)
+    fun placeSide(label: String, p: Offset, q: Offset, color: Color) {
+        val mid = Offset((p.x + q.x) / 2f, (p.y + q.y) / 2f)
+        val n = outwardNormal(p, q, centroid)
+        val box = measureFigureLabel(label, Offset.Zero, Paint.Align.CENTER, 32f)
+        val dist = max(box.right - box.left, box.bottom - box.top) * 0.55f + 18f
+        drawGeoLabel(label, Offset(mid.x + n.x * dist, mid.y + n.y * dist + 6f), color, prefer = n)
+    }
+    labels.getOrNull(0)?.let { placeSide(it, a, b, Teal) }
+    labels.getOrNull(1)?.let { placeSide(it, a, c, Teal) }
+    labels.getOrNull(2)?.let { placeSide(it, b, c, Coral) }
     shape.label?.let { drawGeoLabel(it, Offset(size.width / 2f, 22f), Ink) }
 }
 

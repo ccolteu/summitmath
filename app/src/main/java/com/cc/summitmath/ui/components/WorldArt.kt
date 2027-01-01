@@ -6,12 +6,13 @@ import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.ExperimentalLayoutApi
-import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -29,12 +30,13 @@ import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.StrokeJoin
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import kotlin.math.max
 import com.cc.summitmath.ui.theme.Card
-import com.cc.summitmath.ui.theme.Ink
 import com.cc.summitmath.ui.theme.Line
 import com.cc.summitmath.ui.theme.Muted
 
@@ -234,47 +236,113 @@ fun WorldPathJoin(color: Color) {
     }
 }
 
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun SkillPath(
     worlds: List<SkillWorld>,
     onOpenLesson: (String) -> Unit,
 ) {
     Column(
-        modifier = Modifier
-            .fillMaxWidth()
-            .clip(RoundedCornerShape(20.dp))
-            .background(Card)
-            .border(1.dp, Line, RoundedCornerShape(20.dp))
-            .padding(16.dp),
+        modifier = Modifier.fillMaxWidth(),
         verticalArrangement = Arrangement.spacedBy(14.dp),
     ) {
-        Text("Skill path", style = MaterialTheme.typography.titleLarge, color = Ink)
         worlds.forEach { world ->
             val look = unitLook(world.unitId)
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 Text(world.title, color = look.color, style = MaterialTheme.typography.titleMedium)
-                FlowRow(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp),
-                    verticalArrangement = Arrangement.spacedBy(8.dp),
-                ) {
-                    world.lessons.forEach { lesson ->
-                        Box(
-                            modifier = Modifier
-                                .size(34.dp)
-                                .clip(CircleShape)
-                                .background(if (lesson.done) look.color else look.soft)
-                                .clickable { onOpenLesson(lesson.id) },
-                            contentAlignment = Alignment.Center,
-                        ) {
-                            Text(
-                                lesson.number.toString(),
-                                color = if (lesson.done) Color.White else look.color,
-                                style = MaterialTheme.typography.labelLarge,
-                            )
+                SkillWorldTrail(
+                    lessons = world.lessons,
+                    look = look,
+                    onOpenLesson = onOpenLesson,
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun SkillWorldTrail(
+    lessons: List<SkillLesson>,
+    look: UnitLook,
+    onOpenLesson: (String) -> Unit,
+) {
+    val readyId = lessons.firstOrNull { !it.done }?.id
+    val node = 36.dp
+    val gapX = 18.dp
+    val gapY = 20.dp
+    val pad = 7.dp
+    BoxWithConstraints(Modifier.fillMaxWidth()) {
+        val cols = max(1, ((maxWidth - pad * 2 + gapX) / (node + gapX)).toInt())
+        val rows = if (lessons.isEmpty()) 0 else (lessons.size + cols - 1) / cols
+        val trailHeight = if (rows == 0) 0.dp else pad * 2 + node * rows + gapY * (rows - 1)
+        Box(
+            Modifier
+                .fillMaxWidth()
+                .height(trailHeight),
+        ) {
+            Canvas(Modifier.fillMaxSize()) {
+                val nodePx = node.toPx()
+                val gapXPx = gapX.toPx()
+                val gapYPx = gapY.toPx()
+                val padPx = pad.toPx()
+                fun center(index: Int): Offset {
+                    val col = index % cols
+                    val row = index / cols
+                    return Offset(
+                        padPx + col * (nodePx + gapXPx) + nodePx / 2f,
+                        padPx + row * (nodePx + gapYPx) + nodePx / 2f,
+                    )
+                }
+                for (index in 0 until lessons.lastIndex) {
+                    val from = center(index)
+                    val to = center(index + 1)
+                    val lit = lessons[index].done
+                    val color = if (lit) look.color else look.color.copy(alpha = 0.28f)
+                    val stroke = Stroke(width = 4.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round)
+                    if (index / cols == (index + 1) / cols) {
+                        drawLine(color, from, to, strokeWidth = stroke.width, cap = StrokeCap.Round)
+                    } else {
+                        val midY = (from.y + to.y) / 2f
+                        val path = Path().apply {
+                            moveTo(from.x, from.y)
+                            lineTo(from.x, midY)
+                            lineTo(to.x, midY)
+                            lineTo(to.x, to.y)
                         }
+                        drawPath(path, color, style = stroke)
                     }
+                }
+                lessons.forEachIndexed { index, lesson ->
+                    if (lesson.id == readyId) {
+                        val c = center(index)
+                        drawCircle(look.color.copy(alpha = 0.20f), radius = nodePx / 2f + 6.dp.toPx(), center = c)
+                        drawCircle(
+                            look.color.copy(alpha = 0.55f),
+                            radius = nodePx / 2f + 3.dp.toPx(),
+                            center = c,
+                            style = Stroke(width = 2.dp.toPx()),
+                        )
+                    }
+                }
+            }
+            lessons.forEachIndexed { index, lesson ->
+                val col = index % cols
+                val row = index / cols
+                val ready = lesson.id == readyId
+                Box(
+                    modifier = Modifier
+                        .offset(x = pad + (node + gapX) * col, y = pad + (node + gapY) * row)
+                        .size(node)
+                        .clip(CircleShape)
+                        .background(if (lesson.done) look.color else look.soft)
+                        .then(if (ready) Modifier.border(2.dp, look.color, CircleShape) else Modifier)
+                        .clickable { onOpenLesson(lesson.id) },
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Text(
+                        lesson.number.toString(),
+                        color = if (lesson.done) Color.White else look.color,
+                        style = MaterialTheme.typography.labelLarge,
+                    )
                 }
             }
         }

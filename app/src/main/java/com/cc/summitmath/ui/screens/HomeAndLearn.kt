@@ -133,7 +133,7 @@ fun HomeScreen(
             ) {
                 StudentAvatar(progress.avatarId)
                 Column {
-                    Text("Summit - Math", style = MaterialTheme.typography.headlineLarge)
+                    Text("Summit Math", style = MaterialTheme.typography.headlineLarge)
                     Text(
                         if (progress.studentName.isNotBlank()) "Hi, ${progress.studentName}" else "Add your name",
                         color = Muted,

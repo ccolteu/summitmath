@@ -1,0 +1,120 @@
+package com.cc.summitmath.ui.screens
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.outlined.ArrowBack
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.TopAppBarDefaults
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import com.cc.summitmath.ui.SummitViewModel
+import com.cc.summitmath.ui.components.SpacerH
+import com.cc.summitmath.ui.components.StudentAvatar
+import com.cc.summitmath.ui.components.SummitButton
+import com.cc.summitmath.ui.components.studentAvatars
+import com.cc.summitmath.ui.theme.Cream
+import com.cc.summitmath.ui.theme.Muted
+
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
+@Composable
+fun ProfileScreen(
+    viewModel: SummitViewModel,
+    firstRun: Boolean,
+    onDone: () -> Unit,
+) {
+    val progress by viewModel.progress.collectAsState()
+    var name by remember(progress.studentName) { mutableStateOf(progress.studentName) }
+    var avatarId by remember(progress.avatarId) { mutableStateOf(progress.avatarId.ifBlank { "star" }) }
+    val cleaned = name.trim()
+
+    Column(Modifier.fillMaxSize().background(Cream)) {
+        TopAppBar(
+            title = { Text(if (firstRun) "Welcome" else "Your name") },
+            navigationIcon = {
+                if (!firstRun) {
+                    IconButton(onClick = onDone) {
+                        Icon(Icons.AutoMirrored.Outlined.ArrowBack, contentDescription = "Back")
+                    }
+                }
+            },
+            colors = TopAppBarDefaults.topAppBarColors(containerColor = Cream),
+        )
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .verticalScroll(rememberScrollState())
+                .padding(20.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
+            Text(
+                if (firstRun) "What should we call you?" else "Change your name or avatar",
+                style = MaterialTheme.typography.titleLarge,
+            )
+            Text("This stays on this phone.", color = Muted)
+            OutlinedTextField(
+                value = name,
+                onValueChange = { name = it.take(20) },
+                modifier = Modifier.fillMaxWidth(),
+                label = { Text("First name") },
+                singleLine = true,
+            )
+            SpacerH(4)
+            Text("Pick an avatar", style = MaterialTheme.typography.titleMedium)
+            FlowRow(
+                horizontalArrangement = Arrangement.spacedBy(12.dp),
+                verticalArrangement = Arrangement.spacedBy(12.dp),
+            ) {
+                studentAvatars.forEach { option ->
+                    Box(Modifier.clickable { avatarId = option.id }) {
+                        StudentAvatar(option.id, size = 64, selected = avatarId == option.id)
+                    }
+                }
+            }
+            SpacerH(8)
+            SummitButton(
+                text = "Save",
+                onClick = {
+                    viewModel.saveProfile(cleaned, avatarId)
+                    onDone()
+                },
+                enabled = cleaned.isNotEmpty(),
+                modifier = Modifier.fillMaxWidth(),
+            )
+            if (firstRun) {
+                TextButton(
+                    onClick = {
+                        viewModel.skipProfile()
+                        onDone()
+                    },
+                    modifier = Modifier.fillMaxWidth(),
+                ) {
+                    Text("Skip")
+                }
+            }
+        }
+    }
+}

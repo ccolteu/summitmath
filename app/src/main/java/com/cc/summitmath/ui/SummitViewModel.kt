@@ -1,0 +1,128 @@
+package com.cc.summitmath.ui
+
+import android.app.Application
+import androidx.lifecycle.AndroidViewModel
+import androidx.lifecycle.viewModelScope
+import com.cc.summitmath.content.Catalog
+import com.cc.summitmath.content.ContentRepository
+import com.cc.summitmath.content.Course
+import com.cc.summitmath.content.Lesson
+import com.cc.summitmath.content.PracticeItem
+import com.cc.summitmath.progress.CourseProgress
+import com.cc.summitmath.progress.ProgressStore
+import com.cc.summitmath.ui.components.difficultyRank
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.launch
+
+class SummitViewModel(application: Application) : AndroidViewModel(application) {
+    private val repository = ContentRepository(application)
+    private val progressStore = ProgressStore(application)
+
+    val catalog = MutableStateFlow<Catalog?>(null)
+    val course = MutableStateFlow<Course?>(null)
+    val error = MutableStateFlow<String?>(null)
+    val loading = MutableStateFlow(true)
+
+    val progress: StateFlow<CourseProgress> = progressStore
+        .courseProgress("math")
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), CourseProgress())
+
+    val progressLoaded = MutableStateFlow(false)
+
+    init {
+        refresh()
+        viewModelScope.launch {
+            progressStore.courseProgress("math").collect {
+                progressLoaded.value = true
+            }
+        }
+    }
+
+    fun refresh() {
+        viewModelScope.launch {
+            loading.value = true
+            error.value = null
+            try {
+                repository.clearCache()
+                val loadedCatalog = repository.loadCatalog()
+                catalog.value = loadedCatalog
+                course.value = repository.loadCourse(loadedCatalog.defaultCourseId)
+            } catch (ex: Exception) {
+                error.value = ex.message ?: "Could not load course content."
+            } finally {
+                loading.value = false
+            }
+        }
+    }
+
+    suspend fun lesson(lessonId: String): Lesson {
+        val courseId = course.value?.id ?: "math"
+        return repository.loadLesson(courseId, lessonId)
+    }
+
+    suspend fun allLessons(): List<Lesson> {
+        val courseId = course.value?.id ?: "math"
+        return repository.loadAllLessons(courseId)
+    }
+
+    suspend fun practiceItems(): List<PracticeItem> {
+        val courseId = course.value?.id ?: "math"
+        return repository.loadPracticeItems(courseId)
+    }
+
+    fun markVisit(lessonId: String) {
+        viewModelScope.launch { progressStore.markVisit(courseId(), lessonId) }
+    }
+
+    fun markTheoryRead(lessonId: String) {
+        viewModelScope.launch { progressStore.markTheoryRead(courseId(), lessonId) }
+    }
+
+    fun markExamplesViewed(lessonId: String) {
+        viewModelScope.launch { progressStore.markExamplesViewed(courseId(), lessonId) }
+    }
+
+    fun recordAnswer(lessonId: String, exerciseId: String, correct: Boolean) {
+        viewModelScope.launch { progressStore.recordAnswer(courseId(), lessonId, exerciseId, correct) }
+    }
+
+    fun recordPractice(lessonId: String, score: Int, total: Int) {
+        viewModelScope.launch { progressStore.recordPractice(courseId(), lessonId, score, total) }
+    }
+
+    suspend fun warmupItems(): List<PracticeItem> {
+        val all = practiceItems()
+        val missed = progress.value.missed
+        val fromMisses = missed.mapNotNull { miss ->
+            all.firstOrNull { it.lessonId == miss.lessonId && it.exercise.id == miss.exerciseId }
+        }.distinctBy { it.lessonId to it.exercise.id }
+        if (fromMisses.isNotEmpty()) {
+            return fromMisses.sortedBy { difficultyRank(it.exercise.difficulty) }.take(5)
+        }
+        val lessonId = progress.value.lastLessonId ?: course.value?.lessons?.firstOrNull()?.id
+        val fromLesson = all.filter { lessonId == null || it.lessonId == lessonId }
+        return fromLesson.shuffled().take(5).sortedBy { difficultyRank(it.exercise.difficulty) }
+            .ifEmpty { all.shuffled().take(5).sortedBy { difficultyRank(it.exercise.difficulty) } }
+    }
+
+    fun recordTest(score: Int, total: Int, seconds: Int) {
+        viewModelScope.launch { progressStore.recordTest(courseId(), score, total, seconds) }
+    }
+
+    fun setParentPin(pin: String) {
+        viewModelScope.launch { progressStore.setParentPin(courseId(), pin) }
+    }
+
+    fun saveProfile(name: String, avatarId: String) {
+        viewModelScope.launch { progressStore.saveProfile(courseId(), name, avatarId) }
+    }
+
+    fun skipProfile() {
+        viewModelScope.launch { progressStore.skipProfile(courseId()) }
+    }
+
+    private fun courseId(): String = course.value?.id ?: "math"
+}

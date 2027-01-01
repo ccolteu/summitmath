@@ -1,0 +1,397 @@
+package com.cc.summitmath.ui.screens
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.outlined.ArrowBack
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.TopAppBarDefaults
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableLongStateOf
+import androidx.compose.runtime.key
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import com.cc.summitmath.content.PracticeItem
+import com.cc.summitmath.ui.SummitViewModel
+import com.cc.summitmath.ui.components.DifficultyChip
+import com.cc.summitmath.ui.components.PRACTICE_SET_LABEL
+import com.cc.summitmath.ui.components.SpacerH
+import com.cc.summitmath.ui.components.SummitButton
+import com.cc.summitmath.ui.components.SummitCard
+import com.cc.summitmath.ui.components.balancedPracticeSet
+import com.cc.summitmath.ui.components.setResultLine
+import com.cc.summitmath.ui.math.LessonFigure
+import com.cc.summitmath.ui.math.MathText
+import com.cc.summitmath.ui.theme.Bad
+import com.cc.summitmath.ui.theme.Cream
+import com.cc.summitmath.ui.theme.Good
+import com.cc.summitmath.ui.theme.Muted
+import com.cc.summitmath.ui.theme.Navy
+import kotlinx.coroutines.delay
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun PracticeHubScreen(
+    viewModel: SummitViewModel,
+    onStart: (String?) -> Unit,
+) {
+    val course by viewModel.course.collectAsState()
+    val loaded = course ?: return
+    Column(Modifier.fillMaxSize()) {
+        TopAppBar(
+            title = { Text("Quiz") },
+            colors = TopAppBarDefaults.topAppBarColors(containerColor = Cream),
+        )
+        LazyColumn(
+            contentPadding = PaddingValues(20.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
+            item {
+                Text("Each quiz set has 12 questions: 4 easy, 4 medium, and 4 hard. After the set, you can review every solution.", color = Muted)
+            }
+            item {
+                SummitCard(onClick = { onStart(null) }) {
+                    Text("Mixed quiz", style = MaterialTheme.typography.titleLarge)
+                    Text("From every unit, easier ones first", color = Muted)
+                }
+            }
+            items(loaded.units) { unit ->
+                SummitCard(onClick = { onStart(unit.id) }) {
+                    Text(unit.title, style = MaterialTheme.typography.titleMedium)
+                    Text(unit.description, color = Muted)
+                }
+            }
+        }
+    }
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun PracticeSessionScreen(
+    viewModel: SummitViewModel,
+    unitId: String,
+    onBack: () -> Unit,
+) {
+    var items by remember { mutableStateOf<List<PracticeItem>?>(null) }
+    var error by remember { mutableStateOf<String?>(null) }
+    val course by viewModel.course.collectAsState()
+    val resultTitle = when (unitId) {
+        "warmup" -> "Warm-up"
+        "all" -> "Mixed quiz"
+        else -> course?.units?.firstOrNull { it.id == unitId }?.title ?: "Quiz set"
+    }
+
+    LaunchedEffect(unitId) {
+        try {
+            items = if (unitId == "warmup") {
+                viewModel.warmupItems()
+            } else {
+                val all = viewModel.practiceItems()
+                val filtered = if (unitId == "all") all else all.filter { it.unitId == unitId }
+                balancedPracticeSet(filtered)
+            }
+        } catch (ex: Exception) {
+            error = ex.message
+        }
+    }
+
+    Column(Modifier.fillMaxSize()) {
+        TopAppBar(
+            title = { Text(if (unitId == "warmup") "Warm-up" else "Quiz set") },
+            navigationIcon = {
+                IconButton(onClick = onBack) {
+                    Icon(Icons.AutoMirrored.Outlined.ArrowBack, contentDescription = "Back")
+                }
+            },
+            colors = TopAppBarDefaults.topAppBarColors(containerColor = Cream),
+        )
+        when {
+            error != null -> CenterMessage { Text(error!!) }
+            items == null -> CenterMessage { CircularProgressIndicator() }
+            items!!.isEmpty() -> CenterMessage { Text("No practice questions are available yet.") }
+            else -> QuestionSession(
+                items = items!!,
+                timedSeconds = null,
+                setLabel = if (unitId == "warmup") "${items!!.size} questions" else PRACTICE_SET_LABEL,
+                onAnswer = { item, correct ->
+                    viewModel.recordAnswer(item.lessonId, item.exercise.id, correct)
+                },
+                resultTitle = resultTitle,
+                saveMissesForWarmup = unitId != "warmup",
+                onFinished = { _, _, _ -> },
+            )
+        }
+    }
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun TestScreen(
+    viewModel: SummitViewModel,
+    onStart: () -> Unit,
+) {
+    val course by viewModel.course.collectAsState()
+    val progress by viewModel.progress.collectAsState()
+    val minutes = course?.testInfo?.minutes ?: 45
+    val questionCount = course?.testInfo?.questions ?: 34
+
+    Column(Modifier.fillMaxSize()) {
+        TopAppBar(
+            title = { Text("Timed test") },
+            colors = TopAppBarDefaults.topAppBarColors(containerColor = Cream),
+        )
+        LazyColumn(contentPadding = PaddingValues(20.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            item {
+                SummitCard {
+                    Text("Timed practice", style = MaterialTheme.typography.titleLarge)
+                    SpacerH(8)
+                    Text("$questionCount questions · $minutes minutes · 4 choices each", color = Muted)
+                    SpacerH(8)
+                    Text("Work at a steady pace. There is no penalty for guessing, so answer every question.")
+                    SpacerH(16)
+                    SummitButton(
+                        text = "Start test",
+                        onClick = onStart,
+                        modifier = Modifier.fillMaxWidth(),
+                    )
+                }
+            }
+            if (progress.tests.isNotEmpty()) {
+                item { Text("Recent scores", style = MaterialTheme.typography.titleMedium) }
+                items(progress.tests) { attempt ->
+                    SummitCard {
+                        Text("${attempt.score} / ${attempt.total}", style = MaterialTheme.typography.titleLarge)
+                        Text(formatDate(attempt.date), color = Muted)
+                    }
+                }
+            }
+        }
+    }
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun TestRunScreen(
+    viewModel: SummitViewModel,
+    onFinished: () -> Unit,
+) {
+    val course by viewModel.course.collectAsState()
+    var items by remember { mutableStateOf<List<PracticeItem>?>(null) }
+    val minutes = course?.testInfo?.minutes ?: 45
+    val questionCount = course?.testInfo?.questions ?: 34
+
+    LaunchedEffect(Unit) {
+        val all = viewModel.practiceItems().shuffled()
+        items = all.take(questionCount).ifEmpty { all }
+    }
+
+    Column(Modifier.fillMaxSize()) {
+        TopAppBar(
+            title = { Text("Timed test") },
+            colors = TopAppBarDefaults.topAppBarColors(containerColor = Cream),
+        )
+        val loaded = items
+        when {
+            loaded == null -> CenterMessage { CircularProgressIndicator() }
+            loaded.isEmpty() -> CenterMessage { Text("Add lesson practice questions before taking a test.") }
+            else -> QuestionSession(
+                items = loaded,
+                timedSeconds = minutes * 60,
+                onAnswer = { item, correct ->
+                    viewModel.recordAnswer(item.lessonId, item.exercise.id, correct)
+                },
+                resultTitle = "Timed test",
+                onFinished = { score, total, seconds ->
+                    viewModel.recordTest(score, total, seconds)
+                },
+            )
+        }
+    }
+}
+
+@Composable
+private fun QuestionSession(
+    items: List<PracticeItem>,
+    timedSeconds: Int?,
+    setLabel: String? = null,
+    resultTitle: String = "This set",
+    saveMissesForWarmup: Boolean = true,
+    onAnswer: (PracticeItem, Boolean) -> Unit = { _, _ -> },
+    onFinished: (score: Int, total: Int, seconds: Int) -> Unit,
+) {
+    var index by remember { mutableIntStateOf(0) }
+    var selected by remember { mutableStateOf<String?>(null) }
+    var answers by remember { mutableStateOf(mapOf<Int, String>()) }
+    var finished by remember { mutableStateOf(false) }
+    var remaining by remember { mutableIntStateOf(timedSeconds ?: 0) }
+    val startedAt by remember { mutableLongStateOf(System.currentTimeMillis()) }
+    val resultsScroll = rememberScrollState()
+    var resultsSaved by remember { mutableStateOf(false) }
+    val reviewing = timedSeconds == null
+
+    LaunchedEffect(timedSeconds) {
+        if (timedSeconds != null) {
+            while (remaining > 0 && !finished) {
+                delay(1000)
+                remaining -= 1
+            }
+            if (!finished) finished = true
+        }
+    }
+
+    if (finished) {
+        val score = items.indices.count { answers[it] == items[it].exercise.answerId }
+        val seconds = ((System.currentTimeMillis() - startedAt) / 1000).toInt()
+        LaunchedEffect(Unit) {
+            if (!resultsSaved) {
+                resultsSaved = true
+                onFinished(score, items.size, seconds)
+            }
+        }
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .verticalScroll(resultsScroll)
+                .padding(20.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
+            val misses = items.size - score
+            SummitCard {
+                Text("Results", style = MaterialTheme.typography.titleLarge)
+                SpacerH(8)
+                Text(
+                    if (saveMissesForWarmup) {
+                        setResultLine(resultTitle, score, items.size, misses)
+                    } else {
+                        "$resultTitle: $score of ${items.size}."
+                    },
+                )
+            }
+            items.forEachIndexed { i, item ->
+                key(item.lessonId, item.exercise.id) {
+                    val chosen = answers[i]
+                    val correct = chosen == item.exercise.answerId
+                    SummitCard {
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.SpaceBetween,
+                            verticalAlignment = Alignment.CenterVertically,
+                        ) {
+                            Text(item.lessonTitle, color = Muted, modifier = Modifier.weight(1f))
+                            DifficultyChip(item.exercise.difficulty)
+                        }
+                        SpacerH(6)
+                        MathText(item.exercise.prompt)
+                        item.exercise.figure?.let { figure ->
+                            SpacerH(8)
+                            LessonFigure(figure)
+                        }
+                        SpacerH(6)
+                        Text(
+                            if (correct) "Correct" else "Your answer: ${chosen?.uppercase() ?: "blank"} · Correct: ${item.exercise.answerId.uppercase()}",
+                            color = if (correct) Good else Bad,
+                        )
+                        SpacerH(6)
+                        MathText(item.exercise.explanation)
+                    }
+                }
+            }
+        }
+        return
+    }
+
+    val item = items[index]
+    LazyColumn(contentPadding = PaddingValues(20.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        item {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Text("Question ${index + 1} of ${items.size}", color = Muted)
+                DifficultyChip(item.exercise.difficulty)
+            }
+            if (!setLabel.isNullOrBlank()) {
+                Text(setLabel, color = Navy)
+            }
+            if (timedSeconds != null) {
+                Text(formatTime(remaining), style = MaterialTheme.typography.titleMedium)
+            }
+            SpacerH(8)
+            MathText(item.exercise.prompt, textSizeSp = 18)
+            item.exercise.figure?.let { figure ->
+                SpacerH(10)
+                LessonFigure(figure)
+            }
+        }
+        itemsIndexed(item.exercise.choices) { _, choice ->
+            ChoiceRow(
+                letter = choice.id.uppercase(),
+                text = choice.text,
+                selected = selected == choice.id,
+                checked = false,
+                correct = false,
+                onClick = { selected = choice.id },
+            )
+        }
+        item {
+            SummitButton(
+                text = if (index == items.lastIndex) "Finish" else "Next",
+                onClick = {
+                    if (selected != null) {
+                        answers = answers + (index to selected!!)
+                        onAnswer(item, selected == item.exercise.answerId)
+                    }
+                    if (index == items.lastIndex) {
+                        finished = true
+                    } else {
+                        index += 1
+                        selected = answers[index]
+                    }
+                },
+                enabled = selected != null || timedSeconds != null,
+                modifier = Modifier.fillMaxWidth(),
+            )
+            if (reviewing) {
+                // Practice sessions still move one question at a time, then review at the end.
+            }
+        }
+    }
+}
+
+private fun formatTime(totalSeconds: Int): String {
+    val minutes = totalSeconds / 60
+    val seconds = totalSeconds % 60
+    return "%d:%02d".format(minutes, seconds)
+}
+
+private fun formatDate(time: Long): String {
+    return SimpleDateFormat("MMM d, h:mm a", Locale.getDefault()).format(Date(time))
+}

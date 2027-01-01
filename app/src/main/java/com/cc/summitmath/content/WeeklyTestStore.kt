@@ -5,6 +5,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
+import com.cc.summitmath.progress.thisWeekDays
 import java.io.File
 import java.net.HttpURLConnection
 import java.net.URL
@@ -52,11 +53,11 @@ class WeeklyTestStore(context: Context) {
         if (!cacheFile.exists()) return null
         return runCatching {
             json.decodeFromString<WeeklyTest>(cacheFile.readText()).also { validate(it) }
-        }.getOrNull()
+        }.getOrNull()?.takeIf { it.weekId == currentWeekId() }
     }
 
     private fun download(): WeeklyTest {
-        val connection = (URL(CURRENT_URL).openConnection() as HttpURLConnection).apply {
+        val connection = (URL(urlForCurrentWeek()).openConnection() as HttpURLConnection).apply {
             connectTimeout = 8_000
             readTimeout = 8_000
             instanceFollowRedirects = true
@@ -67,7 +68,10 @@ class WeeklyTestStore(context: Context) {
                 error("Weekly test download failed: ${connection.responseCode}")
             }
             val text = connection.inputStream.bufferedReader().use { it.readText() }
-            return json.decodeFromString<WeeklyTest>(text).also { validate(it) }
+            return json.decodeFromString<WeeklyTest>(text).also {
+                validate(it)
+                require(it.weekId == currentWeekId()) { "Weekly test is for a different week." }
+            }
         } finally {
             connection.disconnect()
         }
@@ -89,7 +93,11 @@ class WeeklyTestStore(context: Context) {
     }
 
     companion object {
-        const val CURRENT_URL = "https://ccolteu.github.io/summitmath/tests/current.json"
+        const val BASE_URL = "https://ccolteu.github.io/summitmath/tests"
+
+        fun currentWeekId(): String = thisWeekDays().first().first
+
+        fun urlForCurrentWeek(): String = "$BASE_URL/${currentWeekId()}.json"
     }
 }
 

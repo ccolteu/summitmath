@@ -1,0 +1,960 @@
+{
+  "weekId": "2028-10-08",
+  "week": 42,
+  "year": 2028,
+  "minutes": 45,
+  "questions": [
+    {
+      "id": "graphs-q9",
+      "lessonId": "graphs",
+      "lessonTitle": "Graphs",
+      "unitId": "data-probability",
+      "difficulty": "easy",
+      "prompt": "Which graph shows change over time by connecting points?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "bar graph"
+        },
+        {
+          "id": "b",
+          "text": "circle graph"
+        },
+        {
+          "id": "c",
+          "text": "line graph"
+        },
+        {
+          "id": "d",
+          "text": "histogram"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "A line graph connects points to show change over time. A bar graph compares categories. A circle graph shows a whole cut into parts. A histogram shows grouped numerical data with touching bars."
+    },
+    {
+      "id": "functions-q1",
+      "lessonId": "functions",
+      "lessonTitle": "Functions",
+      "unitId": "algebra",
+      "difficulty": "easy",
+      "prompt": "A function assigns which of the following?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Exactly one output to each allowed input"
+        },
+        {
+          "id": "b",
+          "text": "Two outputs to every input"
+        },
+        {
+          "id": "c",
+          "text": "The same output only when the input is $0$"
+        },
+        {
+          "id": "d",
+          "text": "An input to each output, with no rule"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "A function is a rule that assigns exactly one output to each allowed input. If one input produced two different outputs, the rule would not be a function."
+    },
+    {
+      "id": "integers-q9",
+      "lessonId": "integers",
+      "lessonTitle": "Integers",
+      "unitId": "integers",
+      "difficulty": "hard",
+      "prompt": "Which list is in order from greatest to least?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$-7, -2, 0, 4$"
+        },
+        {
+          "id": "b",
+          "text": "$4, 0, -2, -7$"
+        },
+        {
+          "id": "c",
+          "text": "$4, 0, -7, -2$"
+        },
+        {
+          "id": "d",
+          "text": "$0, 4, -2, -7$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "On the number line, numbers increase to the right, so the greatest integer is farthest right. From greatest to least: $4$, then $0$, then $-2$, then $-7$. The list $-7, -2, 0, 4$ is least to greatest. The list $4, 0, -7, -2$ puts $-7$ before $-2$, but $-7$ is less than $-2$."
+    },
+    {
+      "id": "four-operations-q12",
+      "lessonId": "four-operations",
+      "lessonTitle": "The Four Operations and Their Names",
+      "unitId": "number-sense",
+      "difficulty": "hard",
+      "prompt": "A baker has $50$ muffins and packs $6$ muffins in each box. How many full boxes can be packed, and how many muffins are left over?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$8$ full boxes and $2$ muffins left over"
+        },
+        {
+          "id": "b",
+          "text": "$8$ full boxes and $6$ muffins left over"
+        },
+        {
+          "id": "c",
+          "text": "$7$ full boxes and $8$ muffins left over"
+        },
+        {
+          "id": "d",
+          "text": "$9$ full boxes and $4$ muffins left over"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "Divide $50$ by $6$. $6 \\times 8 = 48$, and $50 - 48 = 2$. So there are $8$ full boxes and $2$ muffins left over. The remainder must be smaller than the divisor $6$, so $8$ leftover muffins is not possible. $6 \\times 9 = 54$, which is more muffins than the baker has."
+    },
+    {
+      "id": "decimals-q6",
+      "lessonId": "decimals",
+      "lessonTitle": "Decimals",
+      "unitId": "fractions-decimals",
+      "difficulty": "medium",
+      "prompt": "Which fraction becomes a terminating decimal?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{5}{6}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{2}{7}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{3}{8}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{4}{9}$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "A fraction in lowest terms becomes a terminating decimal when the only prime factors of the denominator are 2 and 5. $\\frac{3}{8}$ is already in lowest terms, and $8 = 2 \\times 2 \\times 2$, so the decimal terminates: $\\frac{3}{8} = 0.375$. The denominators 6, 7, and 9 have prime factors other than 2 and 5, so those decimals repeat."
+    },
+    {
+      "id": "coordinate-plane-q11",
+      "lessonId": "coordinate-plane",
+      "lessonTitle": "The coordinate plane, slope, and lines",
+      "unitId": "algebra",
+      "difficulty": "hard",
+      "prompt": "A line has slope $-3$ and passes through $(0, 4)$. What is its equation?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$y = -3x + 4$"
+        },
+        {
+          "id": "b",
+          "text": "$y = 4x - 3$"
+        },
+        {
+          "id": "c",
+          "text": "$y = -3x - 4$"
+        },
+        {
+          "id": "d",
+          "text": "$y = 3x + 4$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "The point $(0, 4)$ is the $y$-intercept, so $b = 4$. Slope-intercept form is $y = mx + b$, so $y = -3x + 4$. The equation $y = 4x - 3$ swaps the slope and the intercept. A positive slope $3$ would rise, not fall."
+    },
+    {
+      "id": "units-conversions-q10",
+      "lessonId": "units-conversions",
+      "lessonTitle": "Units of measure and conversions",
+      "unitId": "ratios-percent",
+      "difficulty": "hard",
+      "prompt": "A tank holds $3$ gallons. How many pints does it hold?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$6$ pints"
+        },
+        {
+          "id": "b",
+          "text": "$12$ pints"
+        },
+        {
+          "id": "c",
+          "text": "$24$ pints"
+        },
+        {
+          "id": "d",
+          "text": "$48$ pints"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Go by way of quarts. $1$ gallon $= 4$ quarts, so $3$ gallons $= 12$ quarts. $1$ quart $= 2$ pints, so $12$ quarts $= 24$ pints. The choice $12$ pints stops after converting gallons to quarts and then treats quarts as pints."
+    },
+    {
+      "id": "mean-median-mode-q5",
+      "lessonId": "mean-median-mode",
+      "lessonTitle": "Mean, Median, Mode, and Range",
+      "unitId": "data-probability",
+      "difficulty": "medium",
+      "prompt": "A list is 2, 9, 4, 7, and 11. Which statement is true?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "The mode is 2."
+        },
+        {
+          "id": "b",
+          "text": "The list has two modes, 2 and 11."
+        },
+        {
+          "id": "c",
+          "text": "The list has no mode."
+        },
+        {
+          "id": "d",
+          "text": "The mode is 7, the median."
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Each number appears once. A list has no mode if no number repeats. The choice that names 2 treats the first number as the mode. The choice that names 2 and 11 treats the smallest and largest as modes. The median of the ordered list 2, 4, 7, 9, 11 is 7, but the median is not automatically the mode."
+    },
+    {
+      "id": "fractions-q1",
+      "lessonId": "fractions",
+      "lessonTitle": "Fractions",
+      "unitId": "fractions-decimals",
+      "difficulty": "easy",
+      "prompt": "In the fraction $\\frac{5}{8}$, what is the denominator?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$5$"
+        },
+        {
+          "id": "b",
+          "text": "$8$"
+        },
+        {
+          "id": "c",
+          "text": "$13$"
+        },
+        {
+          "id": "d",
+          "text": "$3$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The number above the bar is the numerator. The number below the bar is the denominator. In $\\frac{5}{8}$, the numerator is $5$ and the denominator is $8$. The denominator tells how many equal pieces make one whole. Choice $c$ adds $5 + 8$. Choice $d$ subtracts $8 - 5$."
+    },
+    {
+      "id": "congruence-similarity-q4",
+      "lessonId": "congruence-similarity",
+      "lessonTitle": "Congruence, Similarity, and Moving a Figure",
+      "unitId": "geometry",
+      "difficulty": "medium",
+      "prompt": "Two similar triangles have side ratio 3:4. The smaller has area 18. What is the larger area?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$24$"
+        },
+        {
+          "id": "b",
+          "text": "$32$"
+        },
+        {
+          "id": "c",
+          "text": "$72$"
+        },
+        {
+          "id": "d",
+          "text": "$42.67$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The scale factor from smaller to larger is $\\frac{4}{3}$. Areas scale by $k^2 = \\left(\\frac{4}{3}\\right)^2 = \\frac{16}{9}$. The larger area is $18 \\times \\frac{16}{9} = 2 \\times 16 = 32$. The choice $24$ scales the area by $\\frac{4}{3}$ instead of by $\\frac{16}{9}$: $18 \\times \\frac{4}{3} = 24$. The choice $72$ multiplies by 4. The choice $42.67$ is about $18 \\times \\frac{4}{3} \\times \\frac{16}{9}$ wait, actually $18 \\times \\frac{64}{27}$ is not needed; $32$ is exact. A common extra mistake is $18 \\times \\frac{4}{3} \\times 2$."
+    },
+    {
+      "id": "order-of-operations-q6",
+      "lessonId": "order-of-operations",
+      "lessonTitle": "The Order of Operations",
+      "unitId": "number-sense",
+      "difficulty": "medium",
+      "prompt": "Compute $30 - \\frac{18}{3} + 4 \\times 2$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$32$"
+        },
+        {
+          "id": "b",
+          "text": "$20$"
+        },
+        {
+          "id": "c",
+          "text": "$28$"
+        },
+        {
+          "id": "d",
+          "text": "$16$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "Do multiplication and division from left to right. First $\\frac{18}{3} = 6$, so the expression is $30 - 6 + 4 \\times 2$. Next $4 \\times 2 = 8$, so the expression is $30 - 6 + 8$. Then addition and subtraction from left to right: $30 - 6 = 24$, then $24 + 8 = 32$. Choice $b$ does $6 + 8$ first and then $30 - 10$. Choice $c$ computes $30 - 6 + 4$ and forgets to multiply $4 \\times 2$. Choice $d$ does $30 - 6 - 8$."
+    },
+    {
+      "id": "factors-primes-q8",
+      "lessonId": "factors-primes",
+      "lessonTitle": "Factors, Multiples, and Prime Numbers",
+      "unitId": "number-sense",
+      "difficulty": "hard",
+      "prompt": "Which statement is true?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$1$ is prime, because its only factor is itself."
+        },
+        {
+          "id": "b",
+          "text": "$0$ is odd, because it is not a counting number."
+        },
+        {
+          "id": "c",
+          "text": "$2$ is the only even prime, and $9$ is composite."
+        },
+        {
+          "id": "d",
+          "text": "Every odd number is prime."
+        }
+      ],
+      "answerId": "c",
+      "explanation": "The number $2$ is prime, and it is even. Every other even number greater than $2$ has $2$ as an extra factor, so it is composite. The number $9$ has factors $1$, $3$, and $9$, so $9$ is composite. Choice $a$ is false: $1$ is not prime, because a prime must have exactly two different factors. Choice $b$ is false: $0$ is even, because $2$ is a factor of $0$ and $0 = 2 \\times 0$. Choice $d$ is false: $9$ and $15$ are odd and composite."
+    },
+    {
+      "id": "multiply-divide-integers-q9",
+      "lessonId": "multiply-divide-integers",
+      "lessonTitle": "Multiplying and dividing integers",
+      "unitId": "integers",
+      "difficulty": "easy",
+      "prompt": "Compute $(-5) \\times (-6)$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$-30$"
+        },
+        {
+          "id": "b",
+          "text": "$-11$"
+        },
+        {
+          "id": "c",
+          "text": "$11$"
+        },
+        {
+          "id": "d",
+          "text": "$30$"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "A negative times a negative is positive. $5 \\times 6 = 30$, so $(-5) \\times (-6) = 30$. The choice $-30$ uses the rule for a negative times a positive."
+    },
+    {
+      "id": "circles-q11",
+      "lessonId": "circles",
+      "lessonTitle": "Circles",
+      "unitId": "geometry",
+      "difficulty": "hard",
+      "prompt": "A circle has area $49\\pi$. What is the circumference?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$7\\pi$"
+        },
+        {
+          "id": "b",
+          "text": "$14\\pi$"
+        },
+        {
+          "id": "c",
+          "text": "$49\\pi$"
+        },
+        {
+          "id": "d",
+          "text": "$98\\pi$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Area is $\\pi r^2 = 49\\pi$, so $r^2 = 49$ and $r = 7$. Circumference is $2\\pi r = 2\\pi \\times 7 = 14\\pi$. The choice $7\\pi$ is only half the circumference, or $\\pi r$."
+    },
+    {
+      "id": "scientific-notation-q1",
+      "lessonId": "scientific-notation",
+      "lessonTitle": "Scientific notation",
+      "unitId": "exponents",
+      "difficulty": "easy",
+      "prompt": "Which number is written in scientific notation?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$45 \\times 10^3$"
+        },
+        {
+          "id": "b",
+          "text": "$4.5 \\times 10^3$"
+        },
+        {
+          "id": "c",
+          "text": "$0.45 \\times 10^4$"
+        },
+        {
+          "id": "d",
+          "text": "$45 \\times 10^2$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Scientific notation requires $a \\times 10^n$ with $1 \\le a < 10$ and $n$ an integer. In $4.5 \\times 10^3$, the coefficient $4.5$ is at least $1$ and less than $10$. In $45 \\times 10^3$ and $45 \\times 10^2$ the coefficient is too large. In $0.45 \\times 10^4$ the coefficient is less than $1$."
+    },
+    {
+      "id": "place-value-q9",
+      "lessonId": "place-value",
+      "lessonTitle": "Digits, Place Value, and the Equals Sign",
+      "unitId": "number-sense",
+      "difficulty": "easy",
+      "prompt": "Which of the following is a whole number?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{1}{2}$"
+        },
+        {
+          "id": "b",
+          "text": "$0$"
+        },
+        {
+          "id": "c",
+          "text": "$-3$"
+        },
+        {
+          "id": "d",
+          "text": "$2.5$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "A whole number is a number you can write with digits and no fraction and no sign in front: $0$, $1$, $2$, $3$, and so on. So $0$ is a whole number. $\\frac{1}{2}$ is a fraction, $-3$ has a sign in front, and $2.5$ has a decimal point."
+    },
+    {
+      "id": "gcf-lcm-q6",
+      "lessonId": "gcf-lcm",
+      "lessonTitle": "Greatest Common Factor and Least Common Multiple",
+      "unitId": "number-sense",
+      "difficulty": "medium",
+      "prompt": "Two buses leave the same station. One returns every $8$ minutes. The other returns every $12$ minutes. After how many minutes will they next leave together?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$4$ minutes"
+        },
+        {
+          "id": "b",
+          "text": "$20$ minutes"
+        },
+        {
+          "id": "c",
+          "text": "$24$ minutes"
+        },
+        {
+          "id": "d",
+          "text": "$96$ minutes"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "The next time they leave together is the least common multiple of $8$ and $12$. As in the previous method, $\\mathrm{LCM}(8, 12) = 24$. Check: $24$ is a multiple of both $8$ and $12$, and no smaller positive number is. Choice $a$ is the GCF, which answers a sharing question, not a “when do they meet again” question. Choice $b$ is $8 + 12$. Choice $d$ is $8 \\times 12$."
+    },
+    {
+      "id": "probability-q9",
+      "lessonId": "probability",
+      "lessonTitle": "Probability",
+      "unitId": "data-probability",
+      "difficulty": "easy",
+      "prompt": "A fair number cube has faces $1$ through $6$. What is the probability of rolling a number greater than $4$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{1}{6}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{1}{3}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{1}{2}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{2}{3}$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The faces greater than $4$ are $5$ and $6$. That is $2$ outcomes out of $6$, so the probability is $\\frac{2}{6} = \\frac{1}{3}$. The choice $\\frac{1}{2}$ counts three faces, such as $4, 5, 6$, but $4$ is not greater than $4$."
+    },
+    {
+      "id": "exponents-roots-q12",
+      "lessonId": "exponents-roots",
+      "lessonTitle": "Exponents and square roots",
+      "unitId": "exponents",
+      "difficulty": "hard",
+      "prompt": "Simplify $(2^3)^2 \\times 2^{-4}$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$2^2$"
+        },
+        {
+          "id": "b",
+          "text": "$2^{10}$"
+        },
+        {
+          "id": "c",
+          "text": "$2^{-2}$"
+        },
+        {
+          "id": "d",
+          "text": "$4^1$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "A power of a power multiplies the exponents: $(2^3)^2 = 2^{6}$. Then multiply powers with the same base by adding exponents: $2^6 \\times 2^{-4} = 2^{6 + (-4)} = 2^2$. Adding $3 + 2$ instead of multiplying would give the wrong first exponent. $2^2 = 4$, but the simplified power is written $2^2$."
+    },
+    {
+      "id": "perimeter-area-q3",
+      "lessonId": "perimeter-area",
+      "lessonTitle": "Perimeter and Area",
+      "unitId": "geometry",
+      "difficulty": "easy",
+      "prompt": "A parallelogram has base 12 ft and perpendicular height 5 ft. The slanted side is 7 ft. What is the area?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$60$ ft$^2$"
+        },
+        {
+          "id": "b",
+          "text": "$84$ ft$^2$"
+        },
+        {
+          "id": "c",
+          "text": "$34$ ft$^2$"
+        },
+        {
+          "id": "d",
+          "text": "$30$ ft$^2$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "Area of a parallelogram $=$ base $\\times$ height $= 12 \\times 5 = 60$ ft$^2$. The height is the perpendicular distance, 5 ft, not the slanted side. The choice $84$ ft$^2$ wrongly uses the slanted side: $12 \\times 7 = 84$. The choice $34$ ft$^2$ adds the given lengths. The choice $30$ ft$^2$ takes half of the correct area, which would be the triangle formula."
+    },
+    {
+      "id": "polygons-q8",
+      "lessonId": "polygons",
+      "lessonTitle": "Polygons and Quadrilaterals",
+      "unitId": "geometry",
+      "difficulty": "hard",
+      "prompt": "A convex polygon has interior angle sum $1620^\\circ$. How many triangles are formed when you draw every diagonal from one vertex?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "The interior sum is $(n - 2) \\times 180^\\circ = 1620^\\circ$. Divide: $n - 2 = \\frac{1620}{180} = 9$, so $n = 11$. From one vertex, the diagonals cut the polygon into $n - 2$ triangles, which is 9 triangles. The question asks for the number of triangles, which is $n - 2 = 9$, not the number of sides. The choice 11 is the number of sides. The choice 8 forgets that a triangle already counts as one piece after the last diagonal. The choice 7 uses $n - 4$."
+    },
+    {
+      "id": "mixed-numbers-q5",
+      "lessonId": "mixed-numbers",
+      "lessonTitle": "Mixed numbers",
+      "unitId": "fractions-decimals",
+      "difficulty": "medium",
+      "prompt": "A recipe uses $2\\frac{1}{3}$ cups of oats and $1\\frac{1}{6}$ cups of raisins. How many cups is that altogether?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$3\\frac{1}{2}$"
+        },
+        {
+          "id": "b",
+          "text": "$3\\frac{2}{9}$"
+        },
+        {
+          "id": "c",
+          "text": "$3\\frac{1}{3}$"
+        },
+        {
+          "id": "d",
+          "text": "$4\\frac{1}{6}$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "$2\\frac{1}{3} = \\frac{7}{3}$ and $1\\frac{1}{6} = \\frac{7}{6}$. The LCD is $6$, so $\\frac{7}{3} = \\frac{14}{6}$. Then $\\frac{14}{6} + \\frac{7}{6} = \\frac{21}{6} = \\frac{7}{2} = 3\\frac{1}{2}$. Choice $b$ adds denominators. Choice $c$ adds only the wholes and one of the fractions. Choice $d$ is too large."
+    },
+    {
+      "id": "add-subtract-fractions-q9",
+      "lessonId": "add-subtract-fractions",
+      "lessonTitle": "Adding and Subtracting Fractions",
+      "unitId": "fractions-decimals",
+      "difficulty": "easy",
+      "prompt": "Compute $\\frac{3}{8} + \\frac{1}{8}$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{4}{16}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{4}{8}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{3}{8}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{2}{8}$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The fractions already have the same denominator, so add the numerators and keep the denominator: $\\frac{3}{8} + \\frac{1}{8} = \\frac{4}{8}$. Adding the denominators as well would give $\\frac{4}{16}$, which changes the size of each piece."
+    },
+    {
+      "id": "simplifying-expressions-q12",
+      "lessonId": "simplifying-expressions",
+      "lessonTitle": "Simplifying expressions",
+      "unitId": "algebra",
+      "difficulty": "hard",
+      "prompt": "A student claims that $4(2x - 3) - (x - 5)$ simplifies to $7x - 17$. Which statement is correct?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "The student is right, because $8x - 12 - x - 5 = 7x - 17$."
+        },
+        {
+          "id": "b",
+          "text": "The student is wrong. The correct simplification is $7x - 7$, because $-(x - 5) = -x + 5$."
+        },
+        {
+          "id": "c",
+          "text": "The student is wrong. The correct simplification is $9x - 8$."
+        },
+        {
+          "id": "d",
+          "text": "The student is right, because both expressions equal $7x - 17$ at $x = 0$."
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Distribute: $4(2x - 3) = 8x - 12$. Subtract $(x - 5)$ by changing both signs: $-x + 5$. Then $8x - 12 - x + 5 = 7x - 7$. The student wrote $-5$ instead of $+5$, which is the common sign error. Checking only $x = 0$ is not enough if both expressions happen to match at one point; here at $x = 0$ the original is $4(-3) - (-5) = -12 + 5 = -7$, while $7(0) - 17 = -17$."
+    },
+    {
+      "id": "points-lines-angles-q10",
+      "lessonId": "points-lines-angles",
+      "lessonTitle": "Points, lines, and angles",
+      "unitId": "geometry",
+      "difficulty": "medium",
+      "prompt": "Two angles are supplementary. One measures $64^\\circ$. What is the measure of the other?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$26^\\circ$"
+        },
+        {
+          "id": "b",
+          "text": "$116^\\circ$"
+        },
+        {
+          "id": "c",
+          "text": "$64^\\circ$"
+        },
+        {
+          "id": "d",
+          "text": "$154^\\circ$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Supplementary angles add to $180^\\circ$. The other angle measures $180^\\circ - 64^\\circ = 116^\\circ$. Complementary angles add to $90^\\circ$, which would give $26^\\circ$, but the question says supplementary."
+    },
+    {
+      "id": "surface-volume-q7",
+      "lessonId": "surface-volume",
+      "lessonTitle": "Surface Area and Volume",
+      "unitId": "geometry",
+      "difficulty": "medium",
+      "prompt": "A sphere has radius 3. What is the volume?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$36\\pi$"
+        },
+        {
+          "id": "b",
+          "text": "$12\\pi$"
+        },
+        {
+          "id": "c",
+          "text": "$27\\pi$"
+        },
+        {
+          "id": "d",
+          "text": "$108\\pi$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "Volume of a sphere $= \\frac{4}{3}\\pi r^3$. Here $r^3 = 27$, so the volume is $\\frac{4}{3}\\pi \\times 27 = 4\\pi \\times 9 = 36\\pi$. The choice $12\\pi$ uses $\\frac{4}{3}\\pi r^2$ and squares instead of cubing. The choice $27\\pi$ is $r^3 \\pi$ without the $\\frac{4}{3}$. The choice $108\\pi$ is $4\\pi r^3$ without dividing by 3. The surface area would be $4\\pi r^2 = 36\\pi$ as well for this radius, but the question asks for volume, and the volume computation also gives $36\\pi$."
+    },
+    {
+      "id": "properties-q5",
+      "lessonId": "properties",
+      "lessonTitle": "Properties of Addition and Multiplication",
+      "unitId": "number-sense",
+      "difficulty": "medium",
+      "prompt": "Use the distributive property to rewrite $6 \\times (20 + 3)$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$6 \\times 20 + 3$"
+        },
+        {
+          "id": "b",
+          "text": "$6 \\times 20 + 6 \\times 3$"
+        },
+        {
+          "id": "c",
+          "text": "$6 + 20 \\times 6 + 3$"
+        },
+        {
+          "id": "d",
+          "text": "$6 \\times 20 \\times 6 \\times 3$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The distributive property says $a(b + c) = ab + ac$. So $6 \\times (20 + 3) = 6 \\times 20 + 6 \\times 3$. Choice $a$ multiplies only the first addend by $6$. Choice $c$ adds $6$ instead of multiplying the sum. Choice $d$ multiplies the two products instead of adding them."
+    },
+    {
+      "id": "equations-q12",
+      "lessonId": "equations",
+      "lessonTitle": "Equations",
+      "unitId": "algebra",
+      "difficulty": "hard",
+      "prompt": "Solve $\\frac{x}{3} + 4 = 10$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$x = 2$"
+        },
+        {
+          "id": "b",
+          "text": "$x = 18$"
+        },
+        {
+          "id": "c",
+          "text": "$x = 42$"
+        },
+        {
+          "id": "d",
+          "text": "$x = 6$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Subtract $4$ from both sides: $\\frac{x}{3} = 6$. Multiply both sides by $3$: $x = 18$. Check: $\\frac{18}{3} + 4 = 6 + 4 = 10$. The choice $x = 2$ divides $6$ by $3$ instead of multiplying. The choice $x = 42$ multiplies $10 + 4$ by $3$ and forgets to undo the addition first."
+    },
+    {
+      "id": "systems-q10",
+      "lessonId": "systems",
+      "lessonTitle": "Two equations at once",
+      "unitId": "algebra",
+      "difficulty": "medium",
+      "prompt": "Solve the system $y = x + 2$ and $y = 3x - 4$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$(3, 5)$"
+        },
+        {
+          "id": "b",
+          "text": "$(3, 1)$"
+        },
+        {
+          "id": "c",
+          "text": "$(1, 3)$"
+        },
+        {
+          "id": "d",
+          "text": "$(2, 4)$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "Set the right-hand sides equal: $x + 2 = 3x - 4$. Subtract $x$: $2 = 2x - 4$. Add $4$: $6 = 2x$. Divide by $2$: $x = 3$. Then $y = 3 + 2 = 5$. Check the second equation: $3 \\times 3 - 4 = 5$. The pair is $(3, 5)$."
+    },
+    {
+      "id": "ratios-proportions-q5",
+      "lessonId": "ratios-proportions",
+      "lessonTitle": "Ratios, rates, and proportions",
+      "unitId": "ratios-percent",
+      "difficulty": "medium",
+      "prompt": "A team wins $8$ games and loses $4$ games. Every game was a win or a loss. What fraction of the games were wins?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{8}{4}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{2}{1}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{1}{3}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{2}{3}$"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "The team played $8 + 4 = 12$ games. Wins are $8$ of $12$ games: $\\frac{8}{12} = \\frac{2}{3}$. The ratio of wins to losses is $\\frac{8}{4} = \\frac{2}{1}$, but that bottom is losses, not games."
+    },
+    {
+      "id": "inequalities-q6",
+      "lessonId": "inequalities",
+      "lessonTitle": "Inequalities",
+      "unitId": "algebra",
+      "difficulty": "medium",
+      "prompt": "A student needs at least $70$ points to pass. The student already has $46$ points and can earn $4$ points on each remaining quiz. If $q$ is the number of remaining quizzes, which inequality describes passing?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$46 + 4q \\geq 70$"
+        },
+        {
+          "id": "b",
+          "text": "$46 + 4q > 70$"
+        },
+        {
+          "id": "c",
+          "text": "$46 + 4q \\leq 70$"
+        },
+        {
+          "id": "d",
+          "text": "$4q \\geq 70$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "“At least $70$” means $70$ or more, so the total score must satisfy $46 + 4q \\geq 70$. The strict inequality $>$ would not allow a score of exactly $70$. The inequality $\\leq$ would describe scoring $70$ or less. The inequality $4q \\geq 70$ ignores the $46$ points already earned."
+    },
+    {
+      "id": "parallel-lines-q4",
+      "lessonId": "parallel-lines",
+      "lessonTitle": "Parallel lines",
+      "unitId": "geometry",
+      "difficulty": "medium",
+      "prompt": "Two parallel lines are cut by a transversal. One angle measures $73^\\circ$. What is the measure of its alternate interior angle?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$17^\\circ$"
+        },
+        {
+          "id": "b",
+          "text": "$107^\\circ$"
+        },
+        {
+          "id": "c",
+          "text": "$117^\\circ$"
+        },
+        {
+          "id": "d",
+          "text": "$73^\\circ$"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "When a transversal crosses two parallel lines, alternate interior angles are equal. So the alternate interior angle also measures $73^\\circ$. The measure $107^\\circ$ is the supplement, $180 - 73$, which would be a same-side interior angle, not an alternate interior angle."
+    },
+    {
+      "id": "add-subtract-integers-q2",
+      "lessonId": "add-subtract-integers",
+      "lessonTitle": "Adding and subtracting integers",
+      "unitId": "integers",
+      "difficulty": "easy",
+      "prompt": "Compute $9 + (-5)$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$-14$"
+        },
+        {
+          "id": "b",
+          "text": "$-4$"
+        },
+        {
+          "id": "c",
+          "text": "$4$"
+        },
+        {
+          "id": "d",
+          "text": "$14$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "The signs are different. Subtract the smaller absolute value from the larger: $9 - 5 = 4$. The larger absolute value belongs to $9$, so the sum is positive. $9 + (-5) = 4$."
+    },
+    {
+      "id": "percent-q2",
+      "lessonId": "percent",
+      "lessonTitle": "Percent",
+      "unitId": "ratios-percent",
+      "difficulty": "easy",
+      "prompt": "Find $20\\%$ of $80$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$4$"
+        },
+        {
+          "id": "b",
+          "text": "$20$"
+        },
+        {
+          "id": "c",
+          "text": "$16$"
+        },
+        {
+          "id": "d",
+          "text": "$100$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "$20\\%$ of $80$ means $\\frac{20}{100} \\times 80$. And $\\frac{20}{100} = 0.20$, so $0.20 \\times 80 = 16$. Also, $20\\% = \\frac{1}{5}$, and $\\frac{1}{5}$ of $80$ is $16$."
+    }
+  ]
+}

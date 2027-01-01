@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build this week's timed test from the lesson exercise bank."""
+"""Build weekly timed tests from the lesson exercise bank."""
 
 from __future__ import annotations
 
@@ -12,7 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 COURSE_PATH = ROOT / "content" / "math" / "course.json"
-CURRENT_PATH = ROOT / "docs" / "tests" / "current.json"
+TESTS_DIR = ROOT / "docs" / "tests"
 INDEX_PATH = ROOT / "docs" / "index.html"
 QUESTION_COUNT = 34
 MINUTES = 45
@@ -22,19 +22,19 @@ def sunday_on_or_before(day: date) -> date:
     return day - timedelta(days=(day.weekday() + 1) % 7)
 
 
-def week1_start(year: int) -> date:
-    return sunday_on_or_before(date(year, 1, 1))
+def week_file_id(day: date) -> str:
+    return sunday_on_or_before(day).isoformat()
 
 
-def app_week(day: date) -> tuple[int, int, str]:
-    """Match the Android app: Sunday-start weeks, Calendar.YEAR and WEEK_OF_YEAR."""
-    year = day.year
-    this_week_start = sunday_on_or_before(day)
-    if this_week_start >= week1_start(year + 1):
-        week = 1
-    else:
-        week = (this_week_start - week1_start(year)).days // 7 + 1
-    return week, year, f"{year}-{week}"
+def display_week(day: date) -> tuple[int, int, str]:
+    """Label a Sunday-start week. The week that contains January 1 is Week 1 of that year."""
+    start = sunday_on_or_before(day)
+    end = start + timedelta(days=6)
+    year = end.year
+    jan1 = date(year, 1, 1)
+    week1_start = sunday_on_or_before(jan1)
+    week = (start - week1_start).days // 7 + 1
+    return week, year, week_file_id(day)
 
 
 def load_json(path: Path) -> dict:
@@ -121,54 +121,86 @@ def validate(test: dict) -> None:
             raise SystemExit(f"Question {question_id} has an answer that is not one of the choices.")
 
 
-def write_index(week: int, year: int) -> None:
+def write_index() -> None:
+    files = sorted(path.stem for path in TESTS_DIR.glob("????-??-??.json"))
+    items = "\n".join(
+        f'<li><a href="tests/{week_id}.json">{week_id}</a></li>' for week_id in files
+    )
     INDEX_PATH.write_text(
         "<!DOCTYPE html>\n"
         '<html lang="en">\n'
         "<head><meta charset=\"utf-8\"><title>Summit Math tests</title></head>\n"
         "<body>\n"
         "<h1>Summit Math weekly tests</h1>\n"
-        f'<p>Current test: Week {week}, {year} · <a href="tests/current.json">tests/current.json</a></p>\n'
+        "<p>Each file is named for the Sunday that starts that week.</p>\n"
+        f"<ul>\n{items}\n</ul>\n"
         "</body>\n"
         "</html>\n"
     )
 
 
-def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--date", help="Override today as YYYY-MM-DD.")
-    parser.add_argument("--out", type=Path, default=CURRENT_PATH, help="Output JSON path.")
-    parser.add_argument("--force", action="store_true", help="Rewrite the file even if this week is already published.")
-    return parser.parse_args()
-
-
-def main() -> int:
-    args = parse_args()
-    day = date.fromisoformat(args.date) if args.date else datetime.now().date()
-    week, year, week_id = app_week(day)
-
-    if (
-        not args.force
-        and args.out == CURRENT_PATH
-        and CURRENT_PATH.exists()
-        and load_json(CURRENT_PATH).get("weekId") == week_id
-    ):
-        print(f"Week {week}, {year} is already published.")
-        return 0
-
+def build_test(day: date, questions: list[dict]) -> dict:
+    week, year, week_id = display_week(day)
     test = {
         "weekId": week_id,
         "week": week,
         "year": year,
         "minutes": MINUTES,
-        "questions": pick_questions(collect_questions(), week_id),
+        "questions": pick_questions(questions, week_id),
     }
     validate(test)
-    args.out.parent.mkdir(parents=True, exist_ok=True)
-    args.out.write_text(json.dumps(test, indent=2, ensure_ascii=False) + "\n")
-    if args.out == CURRENT_PATH:
-        write_index(week, year)
-    print(f"Wrote {args.out} for Week {week}, {year} ({len(test['questions'])} questions).")
+    return test
+
+
+def write_test(test: dict, path: Path) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(test, indent=2, ensure_ascii=False) + "\n")
+
+
+def sundays_between(start: date, end: date) -> list[date]:
+    day = sunday_on_or_before(start)
+    last = sunday_on_or_before(end)
+    weeks: list[date] = []
+    while day <= last:
+        weeks.append(day)
+        day += timedelta(days=7)
+    return weeks
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--date", help="Generate the week that contains YYYY-MM-DD.")
+    parser.add_argument("--from-date", dest="from_date", help="First date in a range, YYYY-MM-DD.")
+    parser.add_argument("--to-date", dest="to_date", help="Last date in a range, YYYY-MM-DD.")
+    parser.add_argument("--force", action="store_true", help="Rewrite files that already exist.")
+    return parser.parse_args()
+
+
+def main() -> int:
+    args = parse_args()
+    if args.from_date or args.to_date:
+        if not args.from_date or not args.to_date:
+            raise SystemExit("Use both --from-date and --to-date to generate a range.")
+        days = sundays_between(date.fromisoformat(args.from_date), date.fromisoformat(args.to_date))
+    else:
+        day = date.fromisoformat(args.date) if args.date else datetime.now().date()
+        days = [sunday_on_or_before(day)]
+
+    questions = collect_questions()
+    written = 0
+    skipped = 0
+    for sunday in days:
+        path = TESTS_DIR / f"{sunday.isoformat()}.json"
+        if path.exists() and not args.force:
+            skipped += 1
+            continue
+        test = build_test(sunday, questions)
+        write_test(test, path)
+        written += 1
+        print(f"Wrote {path.name} for Week {test['week']}, {test['year']}.")
+
+    write_index()
+    print(f"Wrote {written} file(s), skipped {skipped} existing file(s).")
     return 0
 
 

@@ -1,0 +1,960 @@
+{
+  "weekId": "2028-11-26",
+  "week": 49,
+  "year": 2028,
+  "minutes": 45,
+  "questions": [
+    {
+      "id": "functions-q9",
+      "lessonId": "functions",
+      "lessonTitle": "Functions",
+      "unitId": "algebra",
+      "difficulty": "easy",
+      "prompt": "Let $f(x) = 2x$. What is $f(4)$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$2$"
+        },
+        {
+          "id": "b",
+          "text": "$6$"
+        },
+        {
+          "id": "c",
+          "text": "$8$"
+        },
+        {
+          "id": "d",
+          "text": "$24$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "$f(4)$ means replace $x$ by $4$ and compute: $2 \\times 4 = 8$. The choice $6$ adds $2 + 4$. The notation $f(4)$ does not mean $f$ times $4$ in the sense of multiplying a mystery value of $f$."
+    },
+    {
+      "id": "systems-q12",
+      "lessonId": "systems",
+      "lessonTitle": "Two equations at once",
+      "unitId": "algebra",
+      "difficulty": "hard",
+      "prompt": "The system $y = 4x - 1$ and $2y = 8x - 2$ has how many solutions?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Exactly one"
+        },
+        {
+          "id": "b",
+          "text": "Exactly two"
+        },
+        {
+          "id": "c",
+          "text": "None"
+        },
+        {
+          "id": "d",
+          "text": "Infinitely many"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "Divide the second equation by $2$: $y = 4x - 1$. That is the same line as the first equation, written twice. Every point on the line is a solution, so there are infinitely many solutions. Parallel lines with different intercepts would have no solution, but these two equations describe one line."
+    },
+    {
+      "id": "place-value-q10",
+      "lessonId": "place-value",
+      "lessonTitle": "Digits, Place Value, and the Equals Sign",
+      "unitId": "number-sense",
+      "difficulty": "medium",
+      "prompt": "In the numeral $46{,}208$, what is the value of the digit $6$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$6$"
+        },
+        {
+          "id": "b",
+          "text": "$60$"
+        },
+        {
+          "id": "c",
+          "text": "$600$"
+        },
+        {
+          "id": "d",
+          "text": "$6{,}000$"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "In $46{,}208$, the digit $6$ is in the thousands place. The thousands place is worth $1{,}000$, so the value of the $6$ is $6 \\times 1{,}000 = 6{,}000$. The choice $600$ treats the $6$ as if it were in the hundreds place."
+    },
+    {
+      "id": "triangles-q6",
+      "lessonId": "triangles",
+      "lessonTitle": "Triangles and the Pythagorean theorem",
+      "unitId": "geometry",
+      "difficulty": "medium",
+      "prompt": "A $45$-$45$-$90$ triangle has legs of length $7$. What is the hypotenuse?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$7$"
+        },
+        {
+          "id": "b",
+          "text": "$7\\sqrt{2}$"
+        },
+        {
+          "id": "c",
+          "text": "$7\\sqrt{3}$"
+        },
+        {
+          "id": "d",
+          "text": "$14$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "In a $45$-$45$-$90$ triangle the sides are in the ratio $1 : 1 : \\sqrt{2}$. If each leg is $7$, the hypotenuse is $7\\sqrt{2}$. Choice $a$ uses a leg length. Choice $c$ uses the $30$-$60$-$90$ ratio. Choice $d$ doubles the leg, which would be the hypotenuse only if the ratio were $1 : 1 : 2$."
+    },
+    {
+      "id": "coordinate-plane-q9",
+      "lessonId": "coordinate-plane",
+      "lessonTitle": "The coordinate plane, slope, and lines",
+      "unitId": "algebra",
+      "difficulty": "easy",
+      "prompt": "Which point is $2$ units right of the origin and $5$ units down?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$(2, 5)$"
+        },
+        {
+          "id": "b",
+          "text": "$(-2, 5)$"
+        },
+        {
+          "id": "c",
+          "text": "$(2, -5)$"
+        },
+        {
+          "id": "d",
+          "text": "$(-2, -5)$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Right is positive $x$, so $x = 2$. Down is negative $y$, so $y = -5$. The point is $(2, -5)$. The point $(2, 5)$ is $5$ units up, not down."
+    },
+    {
+      "id": "gcf-lcm-q4",
+      "lessonId": "gcf-lcm",
+      "lessonTitle": "Greatest Common Factor and Least Common Multiple",
+      "unitId": "number-sense",
+      "difficulty": "medium",
+      "prompt": "Find $\\mathrm{GCF}(18, 30)$ from the prime factorizations $18 = 2 \\times 3 \\times 3$ and $30 = 2 \\times 3 \\times 5$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$2$"
+        },
+        {
+          "id": "b",
+          "text": "$3$"
+        },
+        {
+          "id": "c",
+          "text": "$6$"
+        },
+        {
+          "id": "d",
+          "text": "$90$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "The shared primes are $2$ and $3$. Each appears once in both lists, so the GCF is $2 \\times 3 = 6$. Check: $\\frac{18}{6} = 3$ and $\\frac{30}{6} = 5$, and $3$ and $5$ share no prime. Choice $a$ keeps only the $2$. Choice $b$ keeps only the $3$. Choice $d$ is the LCM: $2 \\times 3 \\times 3 \\times 5 = 90$."
+    },
+    {
+      "id": "scientific-notation-q8",
+      "lessonId": "scientific-notation",
+      "lessonTitle": "Scientific notation",
+      "unitId": "exponents",
+      "difficulty": "hard",
+      "prompt": "Compute $(5 \\times 10^3)(4 \\times 10^4)$. Write the product in scientific notation.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$20 \\times 10^7$"
+        },
+        {
+          "id": "b",
+          "text": "$9 \\times 10^7$"
+        },
+        {
+          "id": "c",
+          "text": "$2 \\times 10^8$"
+        },
+        {
+          "id": "d",
+          "text": "$2 \\times 10^7$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Multiply the coefficients: $5 \\times 4 = 20$. Add the exponents: $10^3 \\times 10^4 = 10^7$. The product is $20 \\times 10^7$. That is not yet scientific notation, because $20$ is not less than $10$. Rewrite $20 = 2 \\times 10^1$, so $20 \\times 10^7 = 2 \\times 10^1 \\times 10^7 = 2 \\times 10^8$. Check: $5,000 \\times 40,000 = 200,000,000 = 2 \\times 10^8$."
+    },
+    {
+      "id": "exponents-roots-q9",
+      "lessonId": "exponents-roots",
+      "lessonTitle": "Exponents and square roots",
+      "unitId": "exponents",
+      "difficulty": "easy",
+      "prompt": "What is $2^5$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$10$"
+        },
+        {
+          "id": "b",
+          "text": "$25$"
+        },
+        {
+          "id": "c",
+          "text": "$32$"
+        },
+        {
+          "id": "d",
+          "text": "$7$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "$2^5$ means $5$ factors of $2$: $2 \\times 2 \\times 2 \\times 2 \\times 2$. $2 \\times 2 = 4$, then $4 \\times 2 = 8$, then $8 \\times 2 = 16$, then $16 \\times 2 = 32$. Multiplying $2 \\times 5$ would give $10$, which is not a power."
+    },
+    {
+      "id": "add-subtract-integers-q3",
+      "lessonId": "add-subtract-integers",
+      "lessonTitle": "Adding and subtracting integers",
+      "unitId": "integers",
+      "difficulty": "easy",
+      "prompt": "Which addition is equal to $7 - 3$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$7 + 3$"
+        },
+        {
+          "id": "b",
+          "text": "$7 + (-3)$"
+        },
+        {
+          "id": "c",
+          "text": "$-7 + 3$"
+        },
+        {
+          "id": "d",
+          "text": "$-7 + (-3)$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Subtracting a number is adding its opposite: $a - b = a + (-b)$. So $7 - 3 = 7 + (-3)$. The opposite of $3$ is $-3$, not $3$."
+    },
+    {
+      "id": "ratios-proportions-q11",
+      "lessonId": "ratios-proportions",
+      "lessonTitle": "Ratios, rates, and proportions",
+      "unitId": "ratios-percent",
+      "difficulty": "hard",
+      "prompt": "A recipe uses $3$ cups of flour for every $2$ cups of milk. How many cups of flour are needed for $8$ cups of milk?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$5\\frac{1}{3}$ cups"
+        },
+        {
+          "id": "b",
+          "text": "$12$ cups"
+        },
+        {
+          "id": "c",
+          "text": "$10$ cups"
+        },
+        {
+          "id": "d",
+          "text": "$16$ cups"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The ratio of flour to milk is $\\frac{3}{2}$. For $8$ cups of milk, $\\frac{3}{2} = \\frac{x}{8}$. Cross products: $3 \\times 8 = 2x$, so $24 = 2x$ and $x = 12$. Check: $8$ cups of milk is $4$ groups of $2$ cups, and $4 \\times 3 = 12$ cups of flour. The choice $5\\frac{1}{3}$ uses $\\frac{2}{3} \\times 8$ and swaps the ratio."
+    },
+    {
+      "id": "expressions-q2",
+      "lessonId": "expressions",
+      "lessonTitle": "Expressions",
+      "unitId": "algebra",
+      "difficulty": "easy",
+      "prompt": "What is the coefficient of $y$ in the term $-y$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$1$"
+        },
+        {
+          "id": "b",
+          "text": "$0$"
+        },
+        {
+          "id": "c",
+          "text": "$-1$"
+        },
+        {
+          "id": "d",
+          "text": "$-y$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "The coefficient is the number multiplied by the variable part. The term $-y$ means $(-1) \\times y$, so the coefficient is $-1$. A coefficient of $1$ would belong to the term $y$, not $-y$."
+    },
+    {
+      "id": "perimeter-area-q11",
+      "lessonId": "perimeter-area",
+      "lessonTitle": "Perimeter and Area",
+      "unitId": "geometry",
+      "difficulty": "hard",
+      "prompt": "A triangle has area $40$ square inches and base $10$ inches. What is the height?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$4$ inches"
+        },
+        {
+          "id": "b",
+          "text": "$8$ inches"
+        },
+        {
+          "id": "c",
+          "text": "$20$ inches"
+        },
+        {
+          "id": "d",
+          "text": "$30$ inches"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Area is $\\frac{1}{2} \\times \\text{base} \\times \\text{height}$, so $40 = \\frac{1}{2} \\times 10 \\times h = 5h$. Then $h = \\frac{40}{5} = 8$ inches. Dividing $40$ by $10$ without using the $\\frac{1}{2}$ would give $4$ inches, which is the height of a parallelogram, not a triangle."
+    },
+    {
+      "id": "inequalities-q2",
+      "lessonId": "inequalities",
+      "lessonTitle": "Inequalities",
+      "unitId": "algebra",
+      "difficulty": "easy",
+      "prompt": "Which number is a solution of $x < 2$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$2$"
+        },
+        {
+          "id": "b",
+          "text": "$3$"
+        },
+        {
+          "id": "c",
+          "text": "$5$"
+        },
+        {
+          "id": "d",
+          "text": "$1$"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "A solution makes the inequality true. The number $1$ is less than $2$, so $1 < 2$ is true. The number $2$ is not less than $2$. The numbers $3$ and $5$ are greater than $2$."
+    },
+    {
+      "id": "graphs-q9",
+      "lessonId": "graphs",
+      "lessonTitle": "Graphs",
+      "unitId": "data-probability",
+      "difficulty": "easy",
+      "prompt": "Which graph shows change over time by connecting points?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "bar graph"
+        },
+        {
+          "id": "b",
+          "text": "circle graph"
+        },
+        {
+          "id": "c",
+          "text": "line graph"
+        },
+        {
+          "id": "d",
+          "text": "histogram"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "A line graph connects points to show change over time. A bar graph compares categories. A circle graph shows a whole cut into parts. A histogram shows grouped numerical data with touching bars."
+    },
+    {
+      "id": "congruence-similarity-q10",
+      "lessonId": "congruence-similarity",
+      "lessonTitle": "Congruence, Similarity, and Moving a Figure",
+      "unitId": "geometry",
+      "difficulty": "medium",
+      "prompt": "The point $(-4, 1)$ is reflected across the $x$-axis. What is the image?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$(-4, -1)$"
+        },
+        {
+          "id": "b",
+          "text": "$(4, 1)$"
+        },
+        {
+          "id": "c",
+          "text": "$(4, -1)$"
+        },
+        {
+          "id": "d",
+          "text": "$(-1, -4)$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "A reflection across the $x$-axis keeps the $x$-coordinate and changes the sign of the $y$-coordinate. The image of $(-4, 1)$ is $(-4, -1)$. Changing the sign of $x$ would be a reflection across the $y$-axis."
+    },
+    {
+      "id": "units-conversions-q5",
+      "lessonId": "units-conversions",
+      "lessonTitle": "Units of measure and conversions",
+      "unitId": "ratios-percent",
+      "difficulty": "medium",
+      "prompt": "A ribbon is $3$ feet long. A second ribbon is $10$ inches long. What is the total length?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$13$ inches"
+        },
+        {
+          "id": "b",
+          "text": "$46$ inches"
+        },
+        {
+          "id": "c",
+          "text": "$36$ inches"
+        },
+        {
+          "id": "d",
+          "text": "$40$ inches"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Measurements add only in the same unit. Convert $3$ feet to inches: $3 \\times 12 = 36$ inches. Then $36 + 10 = 46$ inches. Adding $3 + 10$ does not name a length."
+    },
+    {
+      "id": "four-operations-q1",
+      "lessonId": "four-operations",
+      "lessonTitle": "The Four Operations and Their Names",
+      "unitId": "number-sense",
+      "difficulty": "easy",
+      "prompt": "In $9 + 6 = 15$, what is $15$ called?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "the difference"
+        },
+        {
+          "id": "b",
+          "text": "the product"
+        },
+        {
+          "id": "c",
+          "text": "the sum"
+        },
+        {
+          "id": "d",
+          "text": "the quotient"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Addition puts amounts together, and the result is the sum. In $9 + 6 = 15$, the sum is $15$. A difference is the result of subtraction. A product is the result of multiplication. A quotient is the result of division."
+    },
+    {
+      "id": "order-of-operations-q1",
+      "lessonId": "order-of-operations",
+      "lessonTitle": "The Order of Operations",
+      "unitId": "number-sense",
+      "difficulty": "easy",
+      "prompt": "What should you do first in $6 + 3 \\times 4$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Add $6 + 3$, because addition is written first."
+        },
+        {
+          "id": "b",
+          "text": "Multiply $3 \\times 4$, because multiplication is done before addition."
+        },
+        {
+          "id": "c",
+          "text": "Add $3 + 4$, because those digits are next to each other."
+        },
+        {
+          "id": "d",
+          "text": "Multiply $6 \\times 3$, because the first two numbers should be combined."
+        }
+      ],
+      "answerId": "b",
+      "explanation": "There are no grouping symbols and no exponents. Multiplication is done before addition, so first compute $3 \\times 4 = 12$. Then $6 + 12 = 18$. Choice $a$ adds before multiplying. Choice $c$ invents an addition that is not in the expression. Choice $d$ multiplies the wrong pair."
+    },
+    {
+      "id": "properties-q2",
+      "lessonId": "properties",
+      "lessonTitle": "Properties of Addition and Multiplication",
+      "unitId": "number-sense",
+      "difficulty": "easy",
+      "prompt": "What is $14 \\times 0$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$14$"
+        },
+        {
+          "id": "b",
+          "text": "$1$"
+        },
+        {
+          "id": "c",
+          "text": "$0$"
+        },
+        {
+          "id": "d",
+          "text": "$140$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "The zero product property says $a \\times 0 = 0$. A number of empty groups is empty, so $14 \\times 0 = 0$. Choice $a$ uses the identity property as if the factor were $1$. Choice $b$ confuses the product with the multiplicative identity. Choice $d$ treats the $0$ as if it were a placeholder that does not change the $14$."
+    },
+    {
+      "id": "parallel-lines-q4",
+      "lessonId": "parallel-lines",
+      "lessonTitle": "Parallel lines",
+      "unitId": "geometry",
+      "difficulty": "medium",
+      "prompt": "Two parallel lines are cut by a transversal. One angle measures $73^\\circ$. What is the measure of its alternate interior angle?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$17^\\circ$"
+        },
+        {
+          "id": "b",
+          "text": "$107^\\circ$"
+        },
+        {
+          "id": "c",
+          "text": "$117^\\circ$"
+        },
+        {
+          "id": "d",
+          "text": "$73^\\circ$"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "When a transversal crosses two parallel lines, alternate interior angles are equal. So the alternate interior angle also measures $73^\\circ$. The measure $107^\\circ$ is the supplement, $180 - 73$, which would be a same-side interior angle, not an alternate interior angle."
+    },
+    {
+      "id": "mean-median-mode-q12",
+      "lessonId": "mean-median-mode",
+      "lessonTitle": "Mean, Median, Mode, and Range",
+      "unitId": "data-probability",
+      "difficulty": "hard",
+      "prompt": "The list $2$, $2$, $3$, $4$, and $19$ has which pair of measures?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "mean $6$ and median $3$"
+        },
+        {
+          "id": "b",
+          "text": "mean $3$ and median $6$"
+        },
+        {
+          "id": "c",
+          "text": "mean $6$ and median $6$"
+        },
+        {
+          "id": "d",
+          "text": "mean $3$ and median $3$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "The sum is $2 + 2 + 3 + 4 + 19 = 30$, and $30 \\div 5 = 6$, so the mean is $6$. The list is already ordered, and the middle number is $3$, so the median is $3$. The outlier $19$ pulls the mean up, but it does not change the middle position."
+    },
+    {
+      "id": "equations-q3",
+      "lessonId": "equations",
+      "lessonTitle": "Equations",
+      "unitId": "algebra",
+      "difficulty": "easy",
+      "prompt": "Is $x = 4$ a solution of $3x - 2 = 10$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Yes, because $3 \\times 4 - 2 = 10$."
+        },
+        {
+          "id": "b",
+          "text": "No, because $3 \\times 4 - 2 = 14$."
+        },
+        {
+          "id": "c",
+          "text": "Yes, because $4$ is a whole number."
+        },
+        {
+          "id": "d",
+          "text": "No, because $3 + 4 - 2 = 5$."
+        }
+      ],
+      "answerId": "a",
+      "explanation": "A solution makes the equation true when it replaces the variable. Substitute $x = 4$: $3 \\times 4 - 2 = 12 - 2 = 10$. Both sides equal $10$, so $4$ is a solution. The value $14$ comes from computing $3 \\times 4 + 2$."
+    },
+    {
+      "id": "multiply-divide-integers-q3",
+      "lessonId": "multiply-divide-integers",
+      "lessonTitle": "Multiplying and dividing integers",
+      "unitId": "integers",
+      "difficulty": "easy",
+      "prompt": "Compute $\\frac{24}{-6}$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$4$"
+        },
+        {
+          "id": "b",
+          "text": "$-4$"
+        },
+        {
+          "id": "c",
+          "text": "$18$"
+        },
+        {
+          "id": "d",
+          "text": "$-18$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The dividend is positive and the divisor is negative. Different signs give a negative quotient. Divide the absolute values: $\\frac{24}{6} = 4$. The quotient is $-4$. Check: $(-4) \\times (-6) = 24$."
+    },
+    {
+      "id": "simplifying-expressions-q1",
+      "lessonId": "simplifying-expressions",
+      "lessonTitle": "Simplifying expressions",
+      "unitId": "algebra",
+      "difficulty": "easy",
+      "prompt": "Simplify $4x + 9x$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$13x$"
+        },
+        {
+          "id": "b",
+          "text": "$13x^2$"
+        },
+        {
+          "id": "c",
+          "text": "$36x$"
+        },
+        {
+          "id": "d",
+          "text": "$4x + 9x$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "The terms $4x$ and $9x$ are like terms. Add the coefficients: $4 + 9 = 13$, so $4x + 9x = 13x$. The exponents stay $1$; they are not added. Multiplying $4 \\times 9$ would give $36x$, which is not combining like terms."
+    },
+    {
+      "id": "circles-q1",
+      "lessonId": "circles",
+      "lessonTitle": "Circles",
+      "unitId": "geometry",
+      "difficulty": "easy",
+      "prompt": "A circle has radius 7. What is the diameter?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$3.5$"
+        },
+        {
+          "id": "b",
+          "text": "$7$"
+        },
+        {
+          "id": "c",
+          "text": "$14$"
+        },
+        {
+          "id": "d",
+          "text": "$49$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "A diameter is twice the radius, so the diameter is $2 \\times 7 = 14$. The choice $3.5$ halves the radius. The choice $7$ repeats the radius. The choice $49$ squares the radius, which belongs in an area computation."
+    },
+    {
+      "id": "surface-volume-q1",
+      "lessonId": "surface-volume",
+      "lessonTitle": "Surface Area and Volume",
+      "unitId": "geometry",
+      "difficulty": "easy",
+      "prompt": "A rectangular box has edges 5, 3, and 2. What is the volume?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$10$"
+        },
+        {
+          "id": "b",
+          "text": "$30$"
+        },
+        {
+          "id": "c",
+          "text": "$31$"
+        },
+        {
+          "id": "d",
+          "text": "$62$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Volume of a rectangular box is $\\ell w h = 5 \\times 3 \\times 2 = 30$. The choice $10$ multiplies only two edges. The choice $31$ is half of the surface area plus a leftover. The surface area is $2(5 \\times 3 + 5 \\times 2 + 3 \\times 2) = 2(15 + 10 + 6) = 62$, which is choice $62$."
+    },
+    {
+      "id": "probability-q9",
+      "lessonId": "probability",
+      "lessonTitle": "Probability",
+      "unitId": "data-probability",
+      "difficulty": "easy",
+      "prompt": "A fair number cube has faces $1$ through $6$. What is the probability of rolling a number greater than $4$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{1}{6}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{1}{3}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{1}{2}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{2}{3}$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The faces greater than $4$ are $5$ and $6$. That is $2$ outcomes out of $6$, so the probability is $\\frac{2}{6} = \\frac{1}{3}$. The choice $\\frac{1}{2}$ counts three faces, such as $4, 5, 6$, but $4$ is not greater than $4$."
+    },
+    {
+      "id": "decimals-q5",
+      "lessonId": "decimals",
+      "lessonTitle": "Decimals",
+      "unitId": "fractions-decimals",
+      "difficulty": "medium",
+      "prompt": "Compute $\\frac{7.2}{0.9}$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$0.8$"
+        },
+        {
+          "id": "b",
+          "text": "$8$"
+        },
+        {
+          "id": "c",
+          "text": "$80$"
+        },
+        {
+          "id": "d",
+          "text": "$6.3$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The divisor $0.9$ is not a whole number. Multiply the dividend and the divisor by 10. That multiplies by $\\frac{10}{10} = 1$, so the quotient stays the same. Then $7.2 \\times 10 = 72$ and $0.9 \\times 10 = 9$, so the problem is $\\frac{72}{9} = 8$. Check: $0.9 \\times 8 = 7.2$."
+    },
+    {
+      "id": "percent-q11",
+      "lessonId": "percent",
+      "lessonTitle": "Percent",
+      "unitId": "ratios-percent",
+      "difficulty": "hard",
+      "prompt": "A $\\$80$ jacket is discounted $20\\%$, then $5\\%$ tax is charged on the sale price. What is the total?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\$64.00$"
+        },
+        {
+          "id": "b",
+          "text": "$\\$67.20$"
+        },
+        {
+          "id": "c",
+          "text": "$\\$68.00$"
+        },
+        {
+          "id": "d",
+          "text": "$\\$84.00$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The discount is $20\\%$ of $80$: $0.20 \\times 80 = 16$. The sale price is $80 - 16 = 64$. Tax is $5\\%$ of the sale price: $0.05 \\times 64 = 3.20$. The total is $64 + 3.20 = 67.20$. The choice $\\$64$ stops before tax. Charging tax on the original $\\$80$ would be a different, incorrect total."
+    },
+    {
+      "id": "multiply-divide-fractions-q6",
+      "lessonId": "multiply-divide-fractions",
+      "lessonTitle": "Multiplying and Dividing Fractions",
+      "unitId": "fractions-decimals",
+      "difficulty": "medium",
+      "prompt": "A recipe uses $\\frac{2}{3}$ cup of flour for one batch. How much flour is needed for $\\frac{3}{4}$ of a batch?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{5}{7}$ cup"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{8}{9}$ cup"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{1}{2}$ cup"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{2}{4}$ cup"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Taking $\\frac{3}{4}$ of a batch means multiply: $\\frac{2}{3} \\times \\frac{3}{4} = \\frac{6}{12} = \\frac{1}{2}$. Cancel first: the $3$ on the top and the $3$ on the bottom cut, leaving $\\frac{2}{1} \\times \\frac{1}{4} = \\frac{2}{4} = \\frac{1}{2}$. Choice $a$ adds. Choice $b$ divides $\\frac{2}{3}$ by $\\frac{3}{4}$. Choice $d$ is $\\frac{2}{4}$ before simplifying, and the question asks for the amount of flour; $\\frac{2}{4}$ equals $\\frac{1}{2}$, but the simplified amount is $\\frac{1}{2}$ cup. Among the choices, $\\frac{1}{2}$ is the simplified correct amount."
+    },
+    {
+      "id": "add-subtract-fractions-q4",
+      "lessonId": "add-subtract-fractions",
+      "lessonTitle": "Adding and Subtracting Fractions",
+      "unitId": "fractions-decimals",
+      "difficulty": "medium",
+      "prompt": "Compute $\\frac{1}{2} + \\frac{1}{3}$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{2}{5}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{2}{6}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{5}{6}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{1}{6}$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "The least common denominator of $2$ and $3$ is $6$. Rewrite: $\\frac{1}{2} = \\frac{3}{6}$ and $\\frac{1}{3} = \\frac{2}{6}$. Add: $\\frac{3}{6} + \\frac{2}{6} = \\frac{5}{6}$. Choice $a$ adds the numerators and adds the denominators. Choice $b$ multiplies the denominators but adds the original numerators without rewriting. Choice $d$ multiplies the fractions instead of adding."
+    },
+    {
+      "id": "factors-primes-q8",
+      "lessonId": "factors-primes",
+      "lessonTitle": "Factors, Multiples, and Prime Numbers",
+      "unitId": "number-sense",
+      "difficulty": "hard",
+      "prompt": "Which statement is true?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$1$ is prime, because its only factor is itself."
+        },
+        {
+          "id": "b",
+          "text": "$0$ is odd, because it is not a counting number."
+        },
+        {
+          "id": "c",
+          "text": "$2$ is the only even prime, and $9$ is composite."
+        },
+        {
+          "id": "d",
+          "text": "Every odd number is prime."
+        }
+      ],
+      "answerId": "c",
+      "explanation": "The number $2$ is prime, and it is even. Every other even number greater than $2$ has $2$ as an extra factor, so it is composite. The number $9$ has factors $1$, $3$, and $9$, so $9$ is composite. Choice $a$ is false: $1$ is not prime, because a prime must have exactly two different factors. Choice $b$ is false: $0$ is even, because $2$ is a factor of $0$ and $0 = 2 \\times 0$. Choice $d$ is false: $9$ and $15$ are odd and composite."
+    },
+    {
+      "id": "polygons-q6",
+      "lessonId": "polygons",
+      "lessonTitle": "Polygons and Quadrilaterals",
+      "unitId": "geometry",
+      "difficulty": "medium",
+      "prompt": "Which figure must have perpendicular diagonals?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "every rectangle"
+        },
+        {
+          "id": "b",
+          "text": "every rhombus"
+        },
+        {
+          "id": "c",
+          "text": "every parallelogram"
+        },
+        {
+          "id": "d",
+          "text": "every trapezoid"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "A rhombus is a parallelogram with all sides equal. Its diagonals are perpendicular. A rectangle has equal diagonals, but those diagonals are perpendicular only when the rectangle is a square. A parallelogram that is not a rhombus does not have to have perpendicular diagonals. A trapezoid has exactly one pair of parallel sides, and its diagonals are not required to be perpendicular."
+    },
+    {
+      "id": "integers-q7",
+      "lessonId": "integers",
+      "lessonTitle": "Integers",
+      "unitId": "integers",
+      "difficulty": "easy",
+      "prompt": "At 6 a.m. the temperature is $-4^\\circ$F. At noon the temperature is $3^\\circ$F. Which statement is true?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "The noon temperature is less than the morning temperature."
+        },
+        {
+          "id": "b",
+          "text": "The morning temperature is greater than $0$."
+        },
+        {
+          "id": "c",
+          "text": "The noon temperature is greater than the morning temperature."
+        },
+        {
+          "id": "d",
+          "text": "The two temperatures have the same absolute value."
+        }
+      ],
+      "answerId": "c",
+      "explanation": "On a number line, numbers increase to the right. $3$ is to the right of $-4$, so $3 > -4$. The noon temperature is greater than the morning temperature. The morning temperature $-4$ is less than $0$, not greater. $|-4| = 4$ and $|3| = 3$, so the absolute values are different."
+    }
+  ]
+}

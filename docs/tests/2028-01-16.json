@@ -1,0 +1,960 @@
+{
+  "weekId": "2028-01-16",
+  "week": 4,
+  "year": 2028,
+  "minutes": 45,
+  "questions": [
+    {
+      "id": "exponents-roots-q4",
+      "lessonId": "exponents-roots",
+      "lessonTitle": "Exponents and square roots",
+      "unitId": "exponents",
+      "difficulty": "medium",
+      "prompt": "Simplify $2^3 \\times 2^4$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$2^{12}$"
+        },
+        {
+          "id": "b",
+          "text": "$4^7$"
+        },
+        {
+          "id": "c",
+          "text": "$2^7$"
+        },
+        {
+          "id": "d",
+          "text": "$2^1$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "The bases are the same, so add the exponents: $2^3 \\times 2^4 = 2^{3+4} = 2^7$. Multiplying the exponents would be the power-of-a-power rule, which is a different situation. $2^7 = 128$, and $8 \\times 16 = 128$."
+    },
+    {
+      "id": "inequalities-q4",
+      "lessonId": "inequalities",
+      "lessonTitle": "Inequalities",
+      "unitId": "algebra",
+      "difficulty": "medium",
+      "prompt": "Solve $-3x \\leq 12$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$x \\leq -4$"
+        },
+        {
+          "id": "b",
+          "text": "$x \\geq -4$"
+        },
+        {
+          "id": "c",
+          "text": "$x \\leq 4$"
+        },
+        {
+          "id": "d",
+          "text": "$x \\geq 4$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Divide both sides by $-3$ and reverse the inequality sign: $x \\geq -4$. Check $x = 0$: $-3(0) = 0 \\leq 12$. Check the boundary $x = -4$: $-3(-4) = 12$, and $12 \\leq 12$. Forgetting to reverse the sign gives $x \\leq -4$, which fails for $x = 0$."
+    },
+    {
+      "id": "triangles-q6",
+      "lessonId": "triangles",
+      "lessonTitle": "Triangles and the Pythagorean theorem",
+      "unitId": "geometry",
+      "difficulty": "medium",
+      "prompt": "A $45$-$45$-$90$ triangle has legs of length $7$. What is the hypotenuse?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$7$"
+        },
+        {
+          "id": "b",
+          "text": "$7\\sqrt{2}$"
+        },
+        {
+          "id": "c",
+          "text": "$7\\sqrt{3}$"
+        },
+        {
+          "id": "d",
+          "text": "$14$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "In a $45$-$45$-$90$ triangle the sides are in the ratio $1 : 1 : \\sqrt{2}$. If each leg is $7$, the hypotenuse is $7\\sqrt{2}$. Choice $a$ uses a leg length. Choice $c$ uses the $30$-$60$-$90$ ratio. Choice $d$ doubles the leg, which would be the hypotenuse only if the ratio were $1 : 1 : 2$."
+    },
+    {
+      "id": "multiply-divide-fractions-q11",
+      "lessonId": "multiply-divide-fractions",
+      "lessonTitle": "Multiplying and Dividing Fractions",
+      "unitId": "fractions-decimals",
+      "difficulty": "hard",
+      "prompt": "A ribbon is $\\frac{7}{8}$ yard long. It is cut into pieces that are each $\\frac{1}{8}$ yard long. How many pieces are there?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{7}{64}$"
+        },
+        {
+          "id": "b",
+          "text": "$7$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{1}{7}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{8}{7}$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Ask how many $\\frac{1}{8}$ fit into $\\frac{7}{8}$: $\\frac{7}{8} \\div \\frac{1}{8} = \\frac{7}{8} \\times \\frac{8}{1} = 7$. There are $7$ pieces. Multiplying $\\frac{7}{8} \\times \\frac{1}{8} = \\frac{7}{64}$ finds a product of lengths, not a count of pieces."
+    },
+    {
+      "id": "mean-median-mode-q5",
+      "lessonId": "mean-median-mode",
+      "lessonTitle": "Mean, Median, Mode, and Range",
+      "unitId": "data-probability",
+      "difficulty": "medium",
+      "prompt": "A list is 2, 9, 4, 7, and 11. Which statement is true?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "The mode is 2."
+        },
+        {
+          "id": "b",
+          "text": "The list has two modes, 2 and 11."
+        },
+        {
+          "id": "c",
+          "text": "The list has no mode."
+        },
+        {
+          "id": "d",
+          "text": "The mode is 7, the median."
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Each number appears once. A list has no mode if no number repeats. The choice that names 2 treats the first number as the mode. The choice that names 2 and 11 treats the smallest and largest as modes. The median of the ordered list 2, 4, 7, 9, 11 is 7, but the median is not automatically the mode."
+    },
+    {
+      "id": "polygons-q12",
+      "lessonId": "polygons",
+      "lessonTitle": "Polygons and Quadrilaterals",
+      "unitId": "geometry",
+      "difficulty": "hard",
+      "prompt": "A convex polygon has $11$ sides. How many triangles are formed when you draw every diagonal from one vertex?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$8$"
+        },
+        {
+          "id": "b",
+          "text": "$9$"
+        },
+        {
+          "id": "c",
+          "text": "$10$"
+        },
+        {
+          "id": "d",
+          "text": "$11$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "From one vertex of an $n$-gon you can draw diagonals to $n - 3$ other vertices, and those diagonals cut the polygon into $n - 2$ triangles. For $n = 11$, the number of triangles is $11 - 2 = 9$. The interior angle sum is $9 \\times 180^\\circ$, which matches those $9$ triangles."
+    },
+    {
+      "id": "order-of-operations-q9",
+      "lessonId": "order-of-operations",
+      "lessonTitle": "The Order of Operations",
+      "unitId": "number-sense",
+      "difficulty": "easy",
+      "prompt": "What should you do first in $8 + 2 \\times 5$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Add $8 + 2$, because addition is written first."
+        },
+        {
+          "id": "b",
+          "text": "Multiply $2 \\times 5$, because multiplication is done before addition."
+        },
+        {
+          "id": "c",
+          "text": "Add $2 + 5$, because those digits are next to each other."
+        },
+        {
+          "id": "d",
+          "text": "Multiply $8 \\times 2$, because the first two numbers should be combined."
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Multiplication is done before addition, unless grouping symbols change the order. So first compute $2 \\times 5 = 10$, then $8 + 10 = 18$. Adding $8 + 2$ first would ignore the order of operations and give $10 \\times 5 = 50$."
+    },
+    {
+      "id": "scientific-notation-q6",
+      "lessonId": "scientific-notation",
+      "lessonTitle": "Scientific notation",
+      "unitId": "exponents",
+      "difficulty": "medium",
+      "prompt": "The number $6.02 \\times 10^4$ equals which ordinary number?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$602$"
+        },
+        {
+          "id": "b",
+          "text": "$6,020$"
+        },
+        {
+          "id": "c",
+          "text": "$60,200$"
+        },
+        {
+          "id": "d",
+          "text": "$602,000$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "$10^4 = 10,000$. Then $6.02 \\times 10,000 = 60,200$. Moving the decimal point in $6.02$ four places to the right gives $60,200$."
+    },
+    {
+      "id": "congruence-similarity-q10",
+      "lessonId": "congruence-similarity",
+      "lessonTitle": "Congruence, Similarity, and Moving a Figure",
+      "unitId": "geometry",
+      "difficulty": "medium",
+      "prompt": "The point $(-4, 1)$ is reflected across the $x$-axis. What is the image?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$(-4, -1)$"
+        },
+        {
+          "id": "b",
+          "text": "$(4, 1)$"
+        },
+        {
+          "id": "c",
+          "text": "$(4, -1)$"
+        },
+        {
+          "id": "d",
+          "text": "$(-1, -4)$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "A reflection across the $x$-axis keeps the $x$-coordinate and changes the sign of the $y$-coordinate. The image of $(-4, 1)$ is $(-4, -1)$. Changing the sign of $x$ would be a reflection across the $y$-axis."
+    },
+    {
+      "id": "units-conversions-q5",
+      "lessonId": "units-conversions",
+      "lessonTitle": "Units of measure and conversions",
+      "unitId": "ratios-percent",
+      "difficulty": "medium",
+      "prompt": "A ribbon is $3$ feet long. A second ribbon is $10$ inches long. What is the total length?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$13$ inches"
+        },
+        {
+          "id": "b",
+          "text": "$46$ inches"
+        },
+        {
+          "id": "c",
+          "text": "$36$ inches"
+        },
+        {
+          "id": "d",
+          "text": "$40$ inches"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Measurements add only in the same unit. Convert $3$ feet to inches: $3 \\times 12 = 36$ inches. Then $36 + 10 = 46$ inches. Adding $3 + 10$ does not name a length."
+    },
+    {
+      "id": "decimals-q1",
+      "lessonId": "decimals",
+      "lessonTitle": "Decimals",
+      "unitId": "fractions-decimals",
+      "difficulty": "easy",
+      "prompt": "What is the value of the digit 6 in $4.067$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$6$ tenths"
+        },
+        {
+          "id": "b",
+          "text": "$6$ hundredths"
+        },
+        {
+          "id": "c",
+          "text": "$6$ thousandths"
+        },
+        {
+          "id": "d",
+          "text": "$6$ ones"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "To the right of the decimal point, the places are tenths, hundredths, then thousandths. In $4.067$, the 0 is in the tenths place, the 6 is in the hundredths place, and the 7 is in the thousandths place. So the 6 is worth $6$ hundredths, or $\\frac{6}{100}$."
+    },
+    {
+      "id": "functions-q8",
+      "lessonId": "functions",
+      "lessonTitle": "Functions",
+      "unitId": "algebra",
+      "difficulty": "hard",
+      "prompt": "A graph contains the points $(1, 2)$, $(1, 5)$, and $(3, 4)$. Which statement is true?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "The graph is a function of $x$, because each listed $y$-value appears once."
+        },
+        {
+          "id": "b",
+          "text": "The graph is a function of $x$, because it includes three points."
+        },
+        {
+          "id": "c",
+          "text": "The graph is not a function of $x$, because the input $1$ is paired with two outputs, $2$ and $5$."
+        },
+        {
+          "id": "d",
+          "text": "The graph is not a function of $x$, because the output $4$ appears only once."
+        }
+      ],
+      "answerId": "c",
+      "explanation": "A function assigns exactly one output to each allowed input. The input $1$ is paired with both $2$ and $5$, so a vertical line at $x = 1$ hits the graph twice. That fails the vertical line test. Repeating a $y$-value would be allowed; repeating an $x$-value with different $y$-values is not."
+    },
+    {
+      "id": "factors-primes-q7",
+      "lessonId": "factors-primes",
+      "lessonTitle": "Factors, Multiples, and Prime Numbers",
+      "unitId": "number-sense",
+      "difficulty": "hard",
+      "prompt": "A four-digit code is $7{,}2d4$, where $d$ is a digit. The code must be divisible by $9$. Which digit can $d$ be?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$2$"
+        },
+        {
+          "id": "b",
+          "text": "$4$"
+        },
+        {
+          "id": "c",
+          "text": "$5$"
+        },
+        {
+          "id": "d",
+          "text": "$8$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "A number is divisible by $9$ if the sum of its digits is divisible by $9$. The known digits add to $7 + 2 + 4 = 13$. Then $13 + d$ must be a multiple of $9$. The next multiple of $9$ after $13$ is $18$, so $d = 5$, and $13 + 5 = 18$. Check: $7{,}254$ has digit sum $18$, and $\\frac{18}{9} = 2$. For $d = 2$, the sum is $15$. For $d = 4$, the sum is $17$. For $d = 8$, the sum is $21$. None of $15$, $17$, or $21$ is divisible by $9$."
+    },
+    {
+      "id": "systems-q2",
+      "lessonId": "systems",
+      "lessonTitle": "Two equations at once",
+      "unitId": "algebra",
+      "difficulty": "easy",
+      "prompt": "On a graph, the solution of a system of two lines is which of the following?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "An intersection point of the two lines"
+        },
+        {
+          "id": "b",
+          "text": "The origin, always"
+        },
+        {
+          "id": "c",
+          "text": "The steeper of the two lines"
+        },
+        {
+          "id": "d",
+          "text": "Any point on the first line"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "A solution makes both equations true, so on the graph it is a point that lies on both lines. That is an intersection point. A point on only one line does not solve the system."
+    },
+    {
+      "id": "expressions-q8",
+      "lessonId": "expressions",
+      "lessonTitle": "Expressions",
+      "unitId": "algebra",
+      "difficulty": "hard",
+      "prompt": "In the expression $7m^2 - m + 4mn$, which statement is true?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "The terms are $7m^2$, $-m$, and $4mn$, and $7m^2$ is like $-m$."
+        },
+        {
+          "id": "b",
+          "text": "The coefficient of $-m$ is $1$, and $4mn$ is a constant term."
+        },
+        {
+          "id": "c",
+          "text": "There are two terms, because $7m^2 - m$ can be combined."
+        },
+        {
+          "id": "d",
+          "text": "The terms are $7m^2$, $-m$, and $4mn$. The coefficients are $7$, $-1$, and $4$."
+        }
+      ],
+      "answerId": "d",
+      "explanation": "A term is a piece that is added or subtracted, so the terms are $7m^2$, $-m$, and $4mn$. The coefficient of $7m^2$ is $7$. The term $-m$ is $(-1) \\times m$, so its coefficient is $-1$. The coefficient of $4mn$ is $4$. The terms $7m^2$ and $-m$ are not like terms, because the exponents on $m$ are $2$ and $1$. The term $4mn$ has variables, so it is not a constant term."
+    },
+    {
+      "id": "properties-q5",
+      "lessonId": "properties",
+      "lessonTitle": "Properties of Addition and Multiplication",
+      "unitId": "number-sense",
+      "difficulty": "medium",
+      "prompt": "Use the distributive property to rewrite $6 \\times (20 + 3)$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$6 \\times 20 + 3$"
+        },
+        {
+          "id": "b",
+          "text": "$6 \\times 20 + 6 \\times 3$"
+        },
+        {
+          "id": "c",
+          "text": "$6 + 20 \\times 6 + 3$"
+        },
+        {
+          "id": "d",
+          "text": "$6 \\times 20 \\times 6 \\times 3$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The distributive property says $a(b + c) = ab + ac$. So $6 \\times (20 + 3) = 6 \\times 20 + 6 \\times 3$. Choice $a$ multiplies only the first addend by $6$. Choice $c$ adds $6$ instead of multiplying the sum. Choice $d$ multiplies the two products instead of adding them."
+    },
+    {
+      "id": "ratios-proportions-q9",
+      "lessonId": "ratios-proportions",
+      "lessonTitle": "Ratios, rates, and proportions",
+      "unitId": "ratios-percent",
+      "difficulty": "easy",
+      "prompt": "Write the ratio $8$ to $12$ in simplest form.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{2}{3}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{8}{12}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{3}{2}$"
+        },
+        {
+          "id": "d",
+          "text": "$4:6$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "Write the ratio as $\\frac{8}{12}$. Factor: $8 = 2 \\times 2 \\times 2$ and $12 = 2 \\times 2 \\times 3$. Cut the shared $2 \\times 2 = 4$. Left: $\\frac{2}{3}$. The ratio $\\frac{8}{12}$ is not yet simplest, and $\\frac{3}{2}$ swaps the parts."
+    },
+    {
+      "id": "simplifying-expressions-q10",
+      "lessonId": "simplifying-expressions",
+      "lessonTitle": "Simplifying expressions",
+      "unitId": "algebra",
+      "difficulty": "medium",
+      "prompt": "Simplify $3(2x - 4) + 5$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$6x - 7$"
+        },
+        {
+          "id": "b",
+          "text": "$6x - 12$"
+        },
+        {
+          "id": "c",
+          "text": "$6x + 1$"
+        },
+        {
+          "id": "d",
+          "text": "$5x - 7$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "Distribute: $3(2x - 4) = 6x - 12$. Then add $5$: $6x - 12 + 5 = 6x - 7$. The choice $6x - 12$ forgets to add $5$. Distributing $3$ only to $2x$ would give $6x - 4$."
+    },
+    {
+      "id": "fractions-q10",
+      "lessonId": "fractions",
+      "lessonTitle": "Fractions",
+      "unitId": "fractions-decimals",
+      "difficulty": "medium",
+      "prompt": "Which fraction is equivalent to $\\frac{3}{4}$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{6}{7}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{9}{12}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{3}{8}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{4}{3}$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Multiply the numerator and the denominator by the same nonzero number. $3 \\times 3 = 9$ and $4 \\times 3 = 12$, so $\\frac{3}{4} = \\frac{9}{12}$. The fraction $\\frac{6}{7}$ adds $3$ to both parts, which does not keep the same amount. $\\frac{4}{3}$ swaps the numerator and the denominator."
+    },
+    {
+      "id": "graphs-q9",
+      "lessonId": "graphs",
+      "lessonTitle": "Graphs",
+      "unitId": "data-probability",
+      "difficulty": "easy",
+      "prompt": "Which graph shows change over time by connecting points?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "bar graph"
+        },
+        {
+          "id": "b",
+          "text": "circle graph"
+        },
+        {
+          "id": "c",
+          "text": "line graph"
+        },
+        {
+          "id": "d",
+          "text": "histogram"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "A line graph connects points to show change over time. A bar graph compares categories. A circle graph shows a whole cut into parts. A histogram shows grouped numerical data with touching bars."
+    },
+    {
+      "id": "coordinate-plane-q1",
+      "lessonId": "coordinate-plane",
+      "lessonTitle": "The coordinate plane, slope, and lines",
+      "unitId": "algebra",
+      "difficulty": "easy",
+      "prompt": "Which point is $3$ units left of the origin and $4$ units up?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$(3, 4)$"
+        },
+        {
+          "id": "b",
+          "text": "$(-3, 4)$"
+        },
+        {
+          "id": "c",
+          "text": "$(4, -3)$"
+        },
+        {
+          "id": "d",
+          "text": "$(-3, -4)$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The $x$-coordinate tells left or right, and left is negative, so $x = -3$. The $y$-coordinate tells up or down, and up is positive, so $y = 4$. The point is $(-3, 4)$. The pair $(3, 4)$ is $3$ units right, not left."
+    },
+    {
+      "id": "mixed-numbers-q10",
+      "lessonId": "mixed-numbers",
+      "lessonTitle": "Mixed numbers",
+      "unitId": "fractions-decimals",
+      "difficulty": "medium",
+      "prompt": "Compute $3\\frac{1}{3} + 1\\frac{1}{6}$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$4\\frac{2}{9}$"
+        },
+        {
+          "id": "b",
+          "text": "$4\\frac{1}{2}$"
+        },
+        {
+          "id": "c",
+          "text": "$4\\frac{1}{3}$"
+        },
+        {
+          "id": "d",
+          "text": "$5\\frac{1}{6}$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Add the whole numbers: $3 + 1 = 4$. Add the fractions: $\\frac{1}{3} + \\frac{1}{6} = \\frac{2}{6} + \\frac{1}{6} = \\frac{3}{6} = \\frac{1}{2}$. The sum is $4\\frac{1}{2}$. Adding the denominators as well would give $4\\frac{2}{9}$."
+    },
+    {
+      "id": "four-operations-q4",
+      "lessonId": "four-operations",
+      "lessonTitle": "The Four Operations and Their Names",
+      "unitId": "number-sense",
+      "difficulty": "medium",
+      "prompt": "A teacher packs $17$ pencils into boxes that hold $5$ pencils each. How many full boxes can be packed, and how many pencils are left over?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$3$ full boxes and $2$ pencils left over"
+        },
+        {
+          "id": "b",
+          "text": "$2$ full boxes and $7$ pencils left over"
+        },
+        {
+          "id": "c",
+          "text": "$3$ full boxes and $5$ pencils left over"
+        },
+        {
+          "id": "d",
+          "text": "$4$ full boxes and $3$ pencils left over"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "Divide $17$ by $5$. $5 \\times 3 = 15$, and $17 - 15 = 2$. So $\\frac{17}{5}$ is $3$ with remainder $2$. The remainder $2$ is smaller than the divisor $5$, as required. Choice $b$ stops too soon and leaves a remainder larger than the divisor. Choice $c$ uses the divisor as the remainder. Choice $d$ tries $4$ boxes, but $5 \\times 4 = 20$, which is more pencils than the teacher has."
+    },
+    {
+      "id": "multiply-divide-integers-q6",
+      "lessonId": "multiply-divide-integers",
+      "lessonTitle": "Multiplying and dividing integers",
+      "unitId": "integers",
+      "difficulty": "medium",
+      "prompt": "Which statement is true?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "A negative times a negative is negative."
+        },
+        {
+          "id": "b",
+          "text": "A positive times a negative is positive."
+        },
+        {
+          "id": "c",
+          "text": "A negative divided by a negative is positive."
+        },
+        {
+          "id": "d",
+          "text": "Division by zero is allowed when the dividend is negative."
+        }
+      ],
+      "answerId": "c",
+      "explanation": "The same sign rules hold for division. A negative divided by a negative is positive, just as a negative times a negative is positive. Division by zero is still not allowed, even if the dividend is negative."
+    },
+    {
+      "id": "place-value-q3",
+      "lessonId": "place-value",
+      "lessonTitle": "Digits, Place Value, and the Equals Sign",
+      "unitId": "number-sense",
+      "difficulty": "easy",
+      "prompt": "Which statement is a true equation?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$6 + 2 = 9$"
+        },
+        {
+          "id": "b",
+          "text": "$9 - 4 = 6$"
+        },
+        {
+          "id": "c",
+          "text": "$3 \\times 4 = 12$"
+        },
+        {
+          "id": "d",
+          "text": "$8 + 1 = 10$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "An equation is true when the amount on the left equals the amount on the right. $3 \\times 4 = 12$ is true because both sides name $12$. The other statements are false: $6 + 2 = 8$, $9 - 4 = 5$, and $8 + 1 = 9$."
+    },
+    {
+      "id": "add-subtract-fractions-q5",
+      "lessonId": "add-subtract-fractions",
+      "lessonTitle": "Adding and Subtracting Fractions",
+      "unitId": "fractions-decimals",
+      "difficulty": "medium",
+      "prompt": "Compute $\\frac{5}{8} - \\frac{1}{6}$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{4}{2}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{11}{24}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{4}{24}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{7}{24}$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Factor the denominators: $8 = 2 \\times 2 \\times 2$ and $6 = 2 \\times 3$. The LCM is $2 \\times 2 \\times 2 \\times 3 = 24$. Rewrite: $\\frac{5}{8} = \\frac{15}{24}$ and $\\frac{1}{6} = \\frac{4}{24}$. Subtract: $\\frac{15}{24} - \\frac{4}{24} = \\frac{11}{24}$. The number $11$ is prime and $24 = 2 \\times 2 \\times 2 \\times 3$, so $\\frac{11}{24}$ is already in lowest terms. Choice $a$ subtracts numerators and subtracts denominators. Choice $c$ rewrites only $\\frac{1}{6}$ and then subtracts $5 - 1$. Choice $d$ uses $15 - 8$ by a rewriting error."
+    },
+    {
+      "id": "perimeter-area-q6",
+      "lessonId": "perimeter-area",
+      "lessonTitle": "Perimeter and Area",
+      "unitId": "geometry",
+      "difficulty": "medium",
+      "prompt": "An obtuse triangle has base 9 cm. The height to the line containing that base is 4 cm, and that height falls outside the triangle. A slanted side is 5 cm. What is the area?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$22.5$ cm$^2$"
+        },
+        {
+          "id": "b",
+          "text": "$18$ cm$^2$"
+        },
+        {
+          "id": "c",
+          "text": "$36$ cm$^2$"
+        },
+        {
+          "id": "d",
+          "text": "$20$ cm$^2$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The height may fall outside the triangle if an angle is obtuse. You still use the perpendicular height, 4 cm. Area $= \\frac{1}{2} \\times 9 \\times 4 = 18$ cm$^2$. The choice $22.5$ cm$^2$ wrongly uses the slanted side 5: $\\frac{1}{2} \\times 9 \\times 5 = 22.5$. The choice $36$ cm$^2$ forgets the $\\frac{1}{2}$. The choice $20$ cm$^2$ adds 9, 4, and a leftover 7."
+    },
+    {
+      "id": "percent-q11",
+      "lessonId": "percent",
+      "lessonTitle": "Percent",
+      "unitId": "ratios-percent",
+      "difficulty": "hard",
+      "prompt": "A $\\$80$ jacket is discounted $20\\%$, then $5\\%$ tax is charged on the sale price. What is the total?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\$64.00$"
+        },
+        {
+          "id": "b",
+          "text": "$\\$67.20$"
+        },
+        {
+          "id": "c",
+          "text": "$\\$68.00$"
+        },
+        {
+          "id": "d",
+          "text": "$\\$84.00$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The discount is $20\\%$ of $80$: $0.20 \\times 80 = 16$. The sale price is $80 - 16 = 64$. Tax is $5\\%$ of the sale price: $0.05 \\times 64 = 3.20$. The total is $64 + 3.20 = 67.20$. The choice $\\$64$ stops before tax. Charging tax on the original $\\$80$ would be a different, incorrect total."
+    },
+    {
+      "id": "equations-q1",
+      "lessonId": "equations",
+      "lessonTitle": "Equations",
+      "unitId": "algebra",
+      "difficulty": "easy",
+      "prompt": "Which operation undoes adding $6$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Adding $6$"
+        },
+        {
+          "id": "b",
+          "text": "Multiplying by $6$"
+        },
+        {
+          "id": "c",
+          "text": "Subtracting $6$"
+        },
+        {
+          "id": "d",
+          "text": "Dividing by $6$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "An inverse operation undoes another operation. Addition and subtraction undo each other, so subtracting $6$ undoes adding $6$. Multiplying and dividing by $6$ undo each other, but they do not undo addition."
+    },
+    {
+      "id": "gcf-lcm-q11",
+      "lessonId": "gcf-lcm",
+      "lessonTitle": "Greatest Common Factor and Least Common Multiple",
+      "unitId": "number-sense",
+      "difficulty": "hard",
+      "prompt": "Find $\\mathrm{LCM}(18, 24)$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$6$"
+        },
+        {
+          "id": "b",
+          "text": "$36$"
+        },
+        {
+          "id": "c",
+          "text": "$72$"
+        },
+        {
+          "id": "d",
+          "text": "$432$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Factor: $18 = 2 \\times 3 \\times 3$ and $24 = 2 \\times 2 \\times 2 \\times 3$. The LCM takes each prime the greater number of times: three $2$s and two $3$s. So $\\mathrm{LCM}(18, 24) = 2 \\times 2 \\times 2 \\times 3 \\times 3 = 72$. Check: $72 \\div 18 = 4$ and $72 \\div 24 = 3$. The choice $6$ is the GCF, and $432 = 18 \\times 24$ is a common multiple but not the least."
+    },
+    {
+      "id": "circles-q3",
+      "lessonId": "circles",
+      "lessonTitle": "Circles",
+      "unitId": "geometry",
+      "difficulty": "easy",
+      "prompt": "A circle has radius 4. What is the area?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$8\\pi$"
+        },
+        {
+          "id": "b",
+          "text": "$4\\pi$"
+        },
+        {
+          "id": "c",
+          "text": "$16$"
+        },
+        {
+          "id": "d",
+          "text": "$16\\pi$"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "Area is $A = \\pi r^2$. Here $r = 4$, so $r^2 = 16$ and $A = 16\\pi$. The choice $8\\pi$ is the circumference, $2\\pi r = 8\\pi$. The choice $4\\pi$ multiplies $\\pi$ by the radius without squaring. The choice $16$ forgets $\\pi$."
+    },
+    {
+      "id": "parallel-lines-q9",
+      "lessonId": "parallel-lines",
+      "lessonTitle": "Parallel lines",
+      "unitId": "geometry",
+      "difficulty": "easy",
+      "prompt": "When a transversal crosses two parallel lines, alternate interior angles are which of the following?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Always supplementary"
+        },
+        {
+          "id": "b",
+          "text": "Always complementary"
+        },
+        {
+          "id": "c",
+          "text": "Equal"
+        },
+        {
+          "id": "d",
+          "text": "Always $90^\\circ$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "When a transversal crosses two parallel lines, alternate interior angles are equal. Same-side interior angles are supplementary, not alternate interior angles. The angles are not always $90^\\circ$."
+    },
+    {
+      "id": "integers-q8",
+      "lessonId": "integers",
+      "lessonTitle": "Integers",
+      "unitId": "integers",
+      "difficulty": "medium",
+      "prompt": "A submarine is $18$ meters below sea level. A drone is $7$ meters above sea level. Sea level is $0$. Which statement correctly compares their positions?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$-18 > 7$, because $18 > 7$"
+        },
+        {
+          "id": "b",
+          "text": "$-18 < 7$, and $|-18| > |7|$"
+        },
+        {
+          "id": "c",
+          "text": "$-18 = 7$, because both distances are positive"
+        },
+        {
+          "id": "d",
+          "text": "$|-18| < |7|$, so the submarine is closer to sea level"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Below sea level is negative, so the submarine is at $-18$. Above sea level is positive, so the drone is at $7$. On the number line, $-18$ is to the left of $7$, so $-18 < 7$. Absolute values are distances from $0$: $|-18| = 18$ and $|7| = 7$, so the submarine is farther from sea level."
+    },
+    {
+      "id": "surface-volume-q1",
+      "lessonId": "surface-volume",
+      "lessonTitle": "Surface Area and Volume",
+      "unitId": "geometry",
+      "difficulty": "easy",
+      "prompt": "A rectangular box has edges 5, 3, and 2. What is the volume?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$10$"
+        },
+        {
+          "id": "b",
+          "text": "$30$"
+        },
+        {
+          "id": "c",
+          "text": "$31$"
+        },
+        {
+          "id": "d",
+          "text": "$62$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Volume of a rectangular box is $\\ell w h = 5 \\times 3 \\times 2 = 30$. The choice $10$ multiplies only two edges. The choice $31$ is half of the surface area plus a leftover. The surface area is $2(5 \\times 3 + 5 \\times 2 + 3 \\times 2) = 2(15 + 10 + 6) = 62$, which is choice $62$."
+    }
+  ]
+}

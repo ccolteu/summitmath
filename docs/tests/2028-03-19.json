@@ -1,0 +1,960 @@
+{
+  "weekId": "2028-03-19",
+  "week": 13,
+  "year": 2028,
+  "minutes": 45,
+  "questions": [
+    {
+      "id": "inequalities-q9",
+      "lessonId": "inequalities",
+      "lessonTitle": "Inequalities",
+      "unitId": "algebra",
+      "difficulty": "easy",
+      "prompt": "Which number is a solution of $x \\geq 4$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$3$"
+        },
+        {
+          "id": "b",
+          "text": "$0$"
+        },
+        {
+          "id": "c",
+          "text": "$4$"
+        },
+        {
+          "id": "d",
+          "text": "$-1$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "The inequality $x \\geq 4$ means $x$ is greater than or equal to $4$. The number $4$ is equal to $4$, so it is a solution. The numbers $3$, $0$, and $-1$ are all less than $4$, so they are not solutions."
+    },
+    {
+      "id": "expressions-q5",
+      "lessonId": "expressions",
+      "lessonTitle": "Expressions",
+      "unitId": "algebra",
+      "difficulty": "medium",
+      "prompt": "Evaluate $3x + 4$ when $x = 5$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$19$"
+        },
+        {
+          "id": "b",
+          "text": "$12$"
+        },
+        {
+          "id": "c",
+          "text": "$15$"
+        },
+        {
+          "id": "d",
+          "text": "$35$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "Replace $x$ by $5$: $3 \\times 5 + 4$. Multiply first: $15 + 4 = 19$. The choice $12$ comes from adding $3 + 5 + 4$. The choice $15$ stops after the multiplication. The choice $35$ treats $3x$ as if it were the digits $3$ and $5$ written together."
+    },
+    {
+      "id": "graphs-q3",
+      "lessonId": "graphs",
+      "lessonTitle": "Graphs",
+      "unitId": "data-probability",
+      "difficulty": "easy",
+      "prompt": "A circle graph shows that $\\frac{1}{6}$ of the students chose art. What is that central angle?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$30^\\circ$"
+        },
+        {
+          "id": "b",
+          "text": "$45^\\circ$"
+        },
+        {
+          "id": "c",
+          "text": "$90^\\circ$"
+        },
+        {
+          "id": "d",
+          "text": "$60^\\circ$"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "The central angle is the fraction of $360^\\circ$: $\\frac{1}{6} \\times 360 = 60^\\circ$. The choice $30^\\circ$ uses $\\frac{1}{12}$. The choice $45^\\circ$ uses $\\frac{1}{8}$. The choice $90^\\circ$ uses $\\frac{1}{4}$."
+    },
+    {
+      "id": "properties-q9",
+      "lessonId": "properties",
+      "lessonTitle": "Properties of Addition and Multiplication",
+      "unitId": "number-sense",
+      "difficulty": "easy",
+      "prompt": "Which number is the multiplicative identity?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$0$"
+        },
+        {
+          "id": "b",
+          "text": "$1$"
+        },
+        {
+          "id": "c",
+          "text": "$10$"
+        },
+        {
+          "id": "d",
+          "text": "$-1$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The multiplicative identity is $1$, because any number times $1$ stays the same: $a \\times 1 = a$. The additive identity is $0$, because $a + 0 = a$. Multiplying by $0$ gives $0$, not the original number."
+    },
+    {
+      "id": "gcf-lcm-q12",
+      "lessonId": "gcf-lcm",
+      "lessonTitle": "Greatest Common Factor and Least Common Multiple",
+      "unitId": "number-sense",
+      "difficulty": "hard",
+      "prompt": "If $\\mathrm{GCF}(12, b) = 4$ and $12 \\times b = 96$, what is $\\mathrm{LCM}(12, b)$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$4$"
+        },
+        {
+          "id": "b",
+          "text": "$8$"
+        },
+        {
+          "id": "c",
+          "text": "$24$"
+        },
+        {
+          "id": "d",
+          "text": "$96$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "The property says $\\mathrm{GCF}(a, b) \\times \\mathrm{LCM}(a, b) = a \\times b$. So $4 \\times \\mathrm{LCM}(12, b) = 96$. Divide: $\\mathrm{LCM}(12, b) = \\frac{96}{4} = 24$. Check: $b = \\frac{96}{12} = 8$, and $\\mathrm{LCM}(12, 8) = 24$. The choice $8$ is $b$ itself, not the LCM."
+    },
+    {
+      "id": "fractions-q6",
+      "lessonId": "fractions",
+      "lessonTitle": "Fractions",
+      "unitId": "fractions-decimals",
+      "difficulty": "medium",
+      "prompt": "A pizza is cut into $8$ equal slices. Jordan eats $3$ slices. What fraction of the pizza is left?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{3}{8}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{5}{8}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{3}{5}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{8}{3}$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The whole pizza is $8$ equal pieces, so the denominator is $8$. Jordan eats $3$ pieces, so $8 - 3 = 5$ pieces are left. The fraction left is $\\frac{5}{8}$. Choice $a$ is the fraction eaten. Choice $c$ uses the leftover pieces as the denominator. Choice $d$ swaps numerator and denominator of the eaten fraction."
+    },
+    {
+      "id": "integers-q1",
+      "lessonId": "integers",
+      "lessonTitle": "Integers",
+      "unitId": "integers",
+      "difficulty": "easy",
+      "prompt": "What is the opposite of $-9$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$-9$"
+        },
+        {
+          "id": "b",
+          "text": "$0$"
+        },
+        {
+          "id": "c",
+          "text": "$9$"
+        },
+        {
+          "id": "d",
+          "text": "$|-9|$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "The opposite of a number is the number you add to it to get $0$. $(-9) + 9 = 0$, so the opposite of $-9$ is $9$. The absolute value $|-9|$ is also $9$, but the question asks for the opposite, which is the number that undoes $-9$ by addition."
+    },
+    {
+      "id": "points-lines-angles-q2",
+      "lessonId": "points-lines-angles",
+      "lessonTitle": "Points, lines, and angles",
+      "unitId": "geometry",
+      "difficulty": "easy",
+      "prompt": "An angle that measures $48^\\circ$ is which type?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Right"
+        },
+        {
+          "id": "b",
+          "text": "Obtuse"
+        },
+        {
+          "id": "c",
+          "text": "Straight"
+        },
+        {
+          "id": "d",
+          "text": "Acute"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "An acute angle measures more than $0^\\circ$ and less than $90^\\circ$. Since $48^\\circ$ is between $0^\\circ$ and $90^\\circ$, the angle is acute. A right angle measures $90^\\circ$. An obtuse angle is greater than $90^\\circ$ and less than $180^\\circ$."
+    },
+    {
+      "id": "coordinate-plane-q6",
+      "lessonId": "coordinate-plane",
+      "lessonTitle": "The coordinate plane, slope, and lines",
+      "unitId": "algebra",
+      "difficulty": "medium",
+      "prompt": "Line $\\ell$ has slope $\\frac{2}{3}$. Which slope belongs to a line parallel to $\\ell$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$-\\frac{2}{3}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{3}{2}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{2}{3}$"
+        },
+        {
+          "id": "d",
+          "text": "$-\\frac{3}{2}$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Parallel lines have the same slope, so a line parallel to $\\ell$ has slope $\\frac{2}{3}$. The slope $-\\frac{3}{2}$ is the negative reciprocal, which is perpendicular to $\\ell$, because $\\frac{2}{3} \\times \\left(-\\frac{3}{2}\\right) = -1$."
+    },
+    {
+      "id": "multiply-divide-fractions-q6",
+      "lessonId": "multiply-divide-fractions",
+      "lessonTitle": "Multiplying and Dividing Fractions",
+      "unitId": "fractions-decimals",
+      "difficulty": "medium",
+      "prompt": "A recipe uses $\\frac{2}{3}$ cup of flour for one batch. How much flour is needed for $\\frac{3}{4}$ of a batch?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{5}{7}$ cup"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{8}{9}$ cup"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{1}{2}$ cup"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{2}{4}$ cup"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Taking $\\frac{3}{4}$ of a batch means multiply: $\\frac{2}{3} \\times \\frac{3}{4} = \\frac{6}{12} = \\frac{1}{2}$. Cancel first: the $3$ on the top and the $3$ on the bottom cut, leaving $\\frac{2}{1} \\times \\frac{1}{4} = \\frac{2}{4} = \\frac{1}{2}$. Choice $a$ adds. Choice $b$ divides $\\frac{2}{3}$ by $\\frac{3}{4}$. Choice $d$ is $\\frac{2}{4}$ before simplifying, and the question asks for the amount of flour; $\\frac{2}{4}$ equals $\\frac{1}{2}$, but the simplified amount is $\\frac{1}{2}$ cup. Among the choices, $\\frac{1}{2}$ is the simplified correct amount."
+    },
+    {
+      "id": "decimals-q4",
+      "lessonId": "decimals",
+      "lessonTitle": "Decimals",
+      "unitId": "fractions-decimals",
+      "difficulty": "medium",
+      "prompt": "Compute $3.2 \\times 0.15$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$4.8$"
+        },
+        {
+          "id": "b",
+          "text": "$0.048$"
+        },
+        {
+          "id": "c",
+          "text": "$0.48$"
+        },
+        {
+          "id": "d",
+          "text": "$48$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Multiply as whole numbers: $32 \\times 15 = 480$. Count decimal places: $3.2$ has 1 place and $0.15$ has 2 places, so the product has 3 places. Put the point 3 places from the right of $480$, getting $0.480$, which is $0.48$. Check with fractions: $0.15 = \\frac{15}{100} = \\frac{3}{20}$, and $3.2 \\times \\frac{3}{20} = \\frac{9.6}{20} = 0.48$."
+    },
+    {
+      "id": "multiply-divide-integers-q11",
+      "lessonId": "multiply-divide-integers",
+      "lessonTitle": "Multiplying and dividing integers",
+      "unitId": "integers",
+      "difficulty": "hard",
+      "prompt": "Compute $(-2)^3 \\times (-5)$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$-40$"
+        },
+        {
+          "id": "b",
+          "text": "$40$"
+        },
+        {
+          "id": "c",
+          "text": "$-30$"
+        },
+        {
+          "id": "d",
+          "text": "$30$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "$(-2)^3$ means $(-2) \\times (-2) \\times (-2)$. First $(-2) \\times (-2) = 4$, then $4 \\times (-2) = -8$. Then $(-8) \\times (-5) = 40$. A negative times a negative is positive. The choice $-40$ forgets that $(-2)^3$ is already negative and then mishandles the second sign."
+    },
+    {
+      "id": "scientific-notation-q3",
+      "lessonId": "scientific-notation",
+      "lessonTitle": "Scientific notation",
+      "unitId": "exponents",
+      "difficulty": "easy",
+      "prompt": "Write $0.0045$ in scientific notation.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$4.5 \\times 10^{-3}$"
+        },
+        {
+          "id": "b",
+          "text": "$4.5 \\times 10^{3}$"
+        },
+        {
+          "id": "c",
+          "text": "$4.5 \\times 10^{-4}$"
+        },
+        {
+          "id": "d",
+          "text": "$45 \\times 10^{-4}$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "Start with $4.5$. The point in $0.0045$ moves $3$ places right to sit after the $4$. Moving right means the original number is smaller than $1$, so the exponent is negative: $0.0045 = 4.5 \\times 10^{-3}$. Check: $10^{-3} = 0.001$, and $4.5 \\times 0.001 = 0.0045$."
+    },
+    {
+      "id": "percent-q5",
+      "lessonId": "percent",
+      "lessonTitle": "Percent",
+      "unitId": "ratios-percent",
+      "difficulty": "medium",
+      "prompt": "A meal costs $\\$25$. The tip is $16\\%$ of the bill. What is the total, including the tip?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\$4$"
+        },
+        {
+          "id": "b",
+          "text": "$\\$29$"
+        },
+        {
+          "id": "c",
+          "text": "$\\$41$"
+        },
+        {
+          "id": "d",
+          "text": "$\\$21$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The tip is $16\\%$ of $25$: $0.16 \\times 25 = 4$. The total is $25 + 4 = 29$. Check: $116\\%$ of $25$ is $1.16 \\times 25 = 29$."
+    },
+    {
+      "id": "surface-volume-q8",
+      "lessonId": "surface-volume",
+      "lessonTitle": "Surface Area and Volume",
+      "unitId": "geometry",
+      "difficulty": "hard",
+      "prompt": "A cube has surface area 150. What is the space diagonal?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$5\\sqrt{2}$"
+        },
+        {
+          "id": "b",
+          "text": "$5$"
+        },
+        {
+          "id": "c",
+          "text": "$25\\sqrt{3}$"
+        },
+        {
+          "id": "d",
+          "text": "$5\\sqrt{3}$"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "Surface area of a cube is $6s^2 = 150$, so $s^2 = 25$ and $s = 5$. The space diagonal is $s\\sqrt{3} = 5\\sqrt{3}$. The choice $5\\sqrt{2}$ is the face diagonal. The choice $5$ is the edge. The choice $25\\sqrt{3}$ uses $s^2$ in place of $s$."
+    },
+    {
+      "id": "equations-q3",
+      "lessonId": "equations",
+      "lessonTitle": "Equations",
+      "unitId": "algebra",
+      "difficulty": "easy",
+      "prompt": "Is $x = 4$ a solution of $3x - 2 = 10$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Yes, because $3 \\times 4 - 2 = 10$."
+        },
+        {
+          "id": "b",
+          "text": "No, because $3 \\times 4 - 2 = 14$."
+        },
+        {
+          "id": "c",
+          "text": "Yes, because $4$ is a whole number."
+        },
+        {
+          "id": "d",
+          "text": "No, because $3 + 4 - 2 = 5$."
+        }
+      ],
+      "answerId": "a",
+      "explanation": "A solution makes the equation true when it replaces the variable. Substitute $x = 4$: $3 \\times 4 - 2 = 12 - 2 = 10$. Both sides equal $10$, so $4$ is a solution. The value $14$ comes from computing $3 \\times 4 + 2$."
+    },
+    {
+      "id": "parallel-lines-q2",
+      "lessonId": "parallel-lines",
+      "lessonTitle": "Parallel lines",
+      "unitId": "geometry",
+      "difficulty": "easy",
+      "prompt": "A transversal is which of the following?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "A line that never meets another line"
+        },
+        {
+          "id": "b",
+          "text": "A line that crosses two or more other lines"
+        },
+        {
+          "id": "c",
+          "text": "A ray that forms a right angle"
+        },
+        {
+          "id": "d",
+          "text": "The mark $\\parallel$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "A transversal is a line that crosses two or more other lines. The mark $\\parallel$ means parallel. A line that never meets another line in the same plane is parallel to it, not a transversal of it."
+    },
+    {
+      "id": "polygons-q8",
+      "lessonId": "polygons",
+      "lessonTitle": "Polygons and Quadrilaterals",
+      "unitId": "geometry",
+      "difficulty": "hard",
+      "prompt": "A convex polygon has interior angle sum $1620^\\circ$. How many triangles are formed when you draw every diagonal from one vertex?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "The interior sum is $(n - 2) \\times 180^\\circ = 1620^\\circ$. Divide: $n - 2 = \\frac{1620}{180} = 9$, so $n = 11$. From one vertex, the diagonals cut the polygon into $n - 2$ triangles, which is 9 triangles. The question asks for the number of triangles, which is $n - 2 = 9$, not the number of sides. The choice 11 is the number of sides. The choice 8 forgets that a triangle already counts as one piece after the last diagonal. The choice 7 uses $n - 4$."
+    },
+    {
+      "id": "congruence-similarity-q8",
+      "lessonId": "congruence-similarity",
+      "lessonTitle": "Congruence, Similarity, and Moving a Figure",
+      "unitId": "geometry",
+      "difficulty": "hard",
+      "prompt": "Which information is not enough to prove that two triangles are congruent?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Three pairs of equal sides"
+        },
+        {
+          "id": "b",
+          "text": "Two sides and a non-included angle, with the triangles not known to be right triangles"
+        },
+        {
+          "id": "c",
+          "text": "Two angles and the included side"
+        },
+        {
+          "id": "d",
+          "text": "The hypotenuse and one leg of two right triangles"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "SSA is not a congruence test, except for the right-triangle case HL. Two sides and a non-included angle, without knowing the triangles are right triangles, does not prove congruence. Three pairs of equal sides is SSS. Two angles and the included side is ASA. Hypotenuse and one leg of two right triangles is HL."
+    },
+    {
+      "id": "probability-q8",
+      "lessonId": "probability",
+      "lessonTitle": "Probability",
+      "unitId": "data-probability",
+      "difficulty": "hard",
+      "prompt": "A bag has 5 red marbles and 3 blue marbles. Two marbles are drawn without replacement. What is the probability that the first is red and the second is blue?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{15}{64}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{15}{56}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{5}{8}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{3}{8}$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "There are 8 marbles. The first red probability is $\\frac{5}{8}$. After a red marble stays out, 7 marbles remain and 3 are still blue, so the second probability is $\\frac{3}{7}$. Multiply: $\\frac{5}{8} \\times \\frac{3}{7} = \\frac{15}{56}$. Check by counting: $8 \\times 7 = 56$ ordered pairs, and $5 \\times 3 = 15$ red-then-blue pairs, so $\\frac{15}{56}$. The choice $\\frac{15}{64}$ treats the draws as independent with replacement: $\\frac{5}{8} \\times \\frac{3}{8} = \\frac{15}{64}$. The choice $\\frac{5}{8}$ is only the first draw. The choice $\\frac{3}{8}$ is only a blue draw from the full bag."
+    },
+    {
+      "id": "ratios-proportions-q5",
+      "lessonId": "ratios-proportions",
+      "lessonTitle": "Ratios, rates, and proportions",
+      "unitId": "ratios-percent",
+      "difficulty": "medium",
+      "prompt": "A team wins $8$ games and loses $4$ games. Every game was a win or a loss. What fraction of the games were wins?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{8}{4}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{2}{1}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{1}{3}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{2}{3}$"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "The team played $8 + 4 = 12$ games. Wins are $8$ of $12$ games: $\\frac{8}{12} = \\frac{2}{3}$. The ratio of wins to losses is $\\frac{8}{4} = \\frac{2}{1}$, but that bottom is losses, not games."
+    },
+    {
+      "id": "place-value-q12",
+      "lessonId": "place-value",
+      "lessonTitle": "Digits, Place Value, and the Equals Sign",
+      "unitId": "number-sense",
+      "difficulty": "hard",
+      "prompt": "Which statement is a false equation?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$9 - 4 = 5$"
+        },
+        {
+          "id": "b",
+          "text": "$3 \\times 5 = 15$"
+        },
+        {
+          "id": "c",
+          "text": "$8 + 6 = 15$"
+        },
+        {
+          "id": "d",
+          "text": "$12 \\div 3 = 4$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "An equation is a statement with an equals sign. It is false when the two sides name different amounts. $8 + 6 = 14$, not $15$, so $8 + 6 = 15$ is a false equation. The other three statements are true: $9 - 4 = 5$, $3 \\times 5 = 15$, and $12 \\div 3 = 4$."
+    },
+    {
+      "id": "perimeter-area-q6",
+      "lessonId": "perimeter-area",
+      "lessonTitle": "Perimeter and Area",
+      "unitId": "geometry",
+      "difficulty": "medium",
+      "prompt": "An obtuse triangle has base 9 cm. The height to the line containing that base is 4 cm, and that height falls outside the triangle. A slanted side is 5 cm. What is the area?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$22.5$ cm$^2$"
+        },
+        {
+          "id": "b",
+          "text": "$18$ cm$^2$"
+        },
+        {
+          "id": "c",
+          "text": "$36$ cm$^2$"
+        },
+        {
+          "id": "d",
+          "text": "$20$ cm$^2$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The height may fall outside the triangle if an angle is obtuse. You still use the perpendicular height, 4 cm. Area $= \\frac{1}{2} \\times 9 \\times 4 = 18$ cm$^2$. The choice $22.5$ cm$^2$ wrongly uses the slanted side 5: $\\frac{1}{2} \\times 9 \\times 5 = 22.5$. The choice $36$ cm$^2$ forgets the $\\frac{1}{2}$. The choice $20$ cm$^2$ adds 9, 4, and a leftover 7."
+    },
+    {
+      "id": "units-conversions-q8",
+      "lessonId": "units-conversions",
+      "lessonTitle": "Units of measure and conversions",
+      "unitId": "ratios-percent",
+      "difficulty": "medium",
+      "prompt": "A movie lasts $150$ minutes. How long is the movie in hours and minutes?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$2$ hours and $30$ minutes"
+        },
+        {
+          "id": "b",
+          "text": "$1$ hour and $50$ minutes"
+        },
+        {
+          "id": "c",
+          "text": "$2$ hours and $50$ minutes"
+        },
+        {
+          "id": "d",
+          "text": "$3$ hours and $10$ minutes"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "$150$ minutes $\\times \\frac{1\\text{ hour}}{60\\text{ minutes}} = \\frac{150}{60} = \\frac{5}{2} = 2\\frac{1}{2}$ hours. The whole $2$ is $2$ hours. Half of $60$ minutes is $30$ minutes. So the movie lasts $2$ hours and $30$ minutes."
+    },
+    {
+      "id": "systems-q7",
+      "lessonId": "systems",
+      "lessonTitle": "Two equations at once",
+      "unitId": "algebra",
+      "difficulty": "hard",
+      "prompt": "Solve the system $y = 3x - 4$ and $y = -x + 8$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$(3, 5)$"
+        },
+        {
+          "id": "b",
+          "text": "$(2, 2)$"
+        },
+        {
+          "id": "c",
+          "text": "$(4, 8)$"
+        },
+        {
+          "id": "d",
+          "text": "$(3, 4)$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "Set the right-hand sides equal: $3x - 4 = -x + 8$. Add $x$: $4x - 4 = 8$. Add $4$: $4x = 12$. Divide by $4$: $x = 3$. Then $y = 3(3) - 4 = 5$. Check the second equation: $-3 + 8 = 5$. The pair is $(3, 5)$. The pair $(3, 4)$ forgets to subtract $4$ when finding $y$."
+    },
+    {
+      "id": "mean-median-mode-q4",
+      "lessonId": "mean-median-mode",
+      "lessonTitle": "Mean, Median, Mode, and Range",
+      "unitId": "data-probability",
+      "difficulty": "medium",
+      "prompt": "What is the median of 11, 4, 7, 15, 6, and 9?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$7$"
+        },
+        {
+          "id": "b",
+          "text": "$8$"
+        },
+        {
+          "id": "c",
+          "text": "$9$"
+        },
+        {
+          "id": "d",
+          "text": "$8.5$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Order the list: 4, 6, 7, 9, 11, 15. There are 6 numbers, so the median is the mean of the two middle numbers, 7 and 9. $\\frac{7 + 9}{2} = 8$. The choice $7$ is only the lower middle number. The choice $9$ is only the upper middle number. The choice $8.5$ is close but uses the wrong pair, such as 6 and 11."
+    },
+    {
+      "id": "factors-primes-q2",
+      "lessonId": "factors-primes",
+      "lessonTitle": "Factors, Multiples, and Prime Numbers",
+      "unitId": "number-sense",
+      "difficulty": "easy",
+      "prompt": "Which number is prime?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$1$"
+        },
+        {
+          "id": "b",
+          "text": "$9$"
+        },
+        {
+          "id": "c",
+          "text": "$15$"
+        },
+        {
+          "id": "d",
+          "text": "$17$"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "A prime is a whole number greater than $1$ whose only factors are $1$ and itself. The factors of $17$ are $1$ and $17$, so $17$ is prime. The number $1$ is not prime, because it has only one factor. The number $9$ has factors $1$, $3$, and $9$. The number $15$ has factors $1$, $3$, $5$, and $15$."
+    },
+    {
+      "id": "simplifying-expressions-q10",
+      "lessonId": "simplifying-expressions",
+      "lessonTitle": "Simplifying expressions",
+      "unitId": "algebra",
+      "difficulty": "medium",
+      "prompt": "Simplify $3(2x - 4) + 5$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$6x - 7$"
+        },
+        {
+          "id": "b",
+          "text": "$6x - 12$"
+        },
+        {
+          "id": "c",
+          "text": "$6x + 1$"
+        },
+        {
+          "id": "d",
+          "text": "$5x - 7$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "Distribute: $3(2x - 4) = 6x - 12$. Then add $5$: $6x - 12 + 5 = 6x - 7$. The choice $6x - 12$ forgets to add $5$. Distributing $3$ only to $2x$ would give $6x - 4$."
+    },
+    {
+      "id": "add-subtract-integers-q8",
+      "lessonId": "add-subtract-integers",
+      "lessonTitle": "Adding and subtracting integers",
+      "unitId": "integers",
+      "difficulty": "medium",
+      "prompt": "The temperature is $-6^\\circ$C. It then drops $9^\\circ$C. What is the new temperature?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$3^\\circ$C"
+        },
+        {
+          "id": "b",
+          "text": "$-3^\\circ$C"
+        },
+        {
+          "id": "c",
+          "text": "$15^\\circ$C"
+        },
+        {
+          "id": "d",
+          "text": "$-15^\\circ$C"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "A drop of $9^\\circ$C is subtracting $9$, which is adding the opposite: $-6 - 9 = -6 + (-9)$. Same signs: $6 + 9 = 15$. Keep the negative sign. The new temperature is $-15^\\circ$C. On the number line, start at $-6$ and move $9$ units to the left."
+    },
+    {
+      "id": "add-subtract-fractions-q12",
+      "lessonId": "add-subtract-fractions",
+      "lessonTitle": "Adding and Subtracting Fractions",
+      "unitId": "fractions-decimals",
+      "difficulty": "hard",
+      "prompt": "Noah ran $\\frac{3}{5}$ of a mile, then walked $\\frac{1}{4}$ of a mile. How much farther did he run than walk?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{2}{1}$ of a mile"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{7}{20}$ of a mile"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{17}{20}$ of a mile"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{2}{9}$ of a mile"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The question asks for a difference: $\\frac{3}{5} - \\frac{1}{4}$. The least common denominator is $20$. Rewrite $\\frac{3}{5} = \\frac{12}{20}$ and $\\frac{1}{4} = \\frac{5}{20}$. Then $\\frac{12}{20} - \\frac{5}{20} = \\frac{7}{20}$. The sum $\\frac{17}{20}$ answers how far he went in all, not how much farther he ran. Subtracting numerators and denominators would give $\\frac{2}{1}$."
+    },
+    {
+      "id": "functions-q12",
+      "lessonId": "functions",
+      "lessonTitle": "Functions",
+      "unitId": "algebra",
+      "difficulty": "hard",
+      "prompt": "Let $f(x) = -2x + 5$. A student says $f(3) = 11$. Which statement is correct?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "The student is right, because $-2 + 3 + 5 = 6$ and then a sign is dropped."
+        },
+        {
+          "id": "b",
+          "text": "The student is wrong. $f(3) = -2 \\times 3 + 5 = -6 + 5 = -1$."
+        },
+        {
+          "id": "c",
+          "text": "The student is wrong. $f(3) = 2 \\times 3 + 5 = 11$."
+        },
+        {
+          "id": "d",
+          "text": "The student is right, because $f(3)$ means $f$ times $3$."
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Replace $x$ by $3$: $f(3) = -2 \\times 3 + 5 = -6 + 5 = -1$. The student treated $-2x$ as if it were $+2x$, getting $6 + 5 = 11$. Function notation means evaluate the rule at the input, not multiply a number named $f$ by $3$."
+    },
+    {
+      "id": "order-of-operations-q1",
+      "lessonId": "order-of-operations",
+      "lessonTitle": "The Order of Operations",
+      "unitId": "number-sense",
+      "difficulty": "easy",
+      "prompt": "What should you do first in $6 + 3 \\times 4$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Add $6 + 3$, because addition is written first."
+        },
+        {
+          "id": "b",
+          "text": "Multiply $3 \\times 4$, because multiplication is done before addition."
+        },
+        {
+          "id": "c",
+          "text": "Add $3 + 4$, because those digits are next to each other."
+        },
+        {
+          "id": "d",
+          "text": "Multiply $6 \\times 3$, because the first two numbers should be combined."
+        }
+      ],
+      "answerId": "b",
+      "explanation": "There are no grouping symbols and no exponents. Multiplication is done before addition, so first compute $3 \\times 4 = 12$. Then $6 + 12 = 18$. Choice $a$ adds before multiplying. Choice $c$ invents an addition that is not in the expression. Choice $d$ multiplies the wrong pair."
+    },
+    {
+      "id": "triangles-q4",
+      "lessonId": "triangles",
+      "lessonTitle": "Triangles and the Pythagorean theorem",
+      "unitId": "geometry",
+      "difficulty": "medium",
+      "prompt": "A right triangle has legs $5$ and $12$. What is the hypotenuse?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$13$"
+        },
+        {
+          "id": "b",
+          "text": "$17$"
+        },
+        {
+          "id": "c",
+          "text": "$\\sqrt{17}$"
+        },
+        {
+          "id": "d",
+          "text": "$60$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "The Pythagorean theorem says $5^2 + 12^2 = c^2$. $25 + 144 = 169$, and $\\sqrt{169} = 13$. This is the $5$-$12$-$13$ triple. Choice $b$ adds the legs. Choice $c$ takes a square root too early. Choice $d$ multiplies the legs."
+    },
+    {
+      "id": "exponents-roots-q1",
+      "lessonId": "exponents-roots",
+      "lessonTitle": "Exponents and square roots",
+      "unitId": "exponents",
+      "difficulty": "easy",
+      "prompt": "What is $3^4$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$12$"
+        },
+        {
+          "id": "b",
+          "text": "$64$"
+        },
+        {
+          "id": "c",
+          "text": "$81$"
+        },
+        {
+          "id": "d",
+          "text": "$27$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "$3^4$ means $4$ factors of $3$: $3 \\times 3 \\times 3 \\times 3$. $3 \\times 3 = 9$, then $9 \\times 3 = 27$, then $27 \\times 3 = 81$. Multiplying $3 \\times 4$ would treat the exponent as a factor."
+    }
+  ]
+}

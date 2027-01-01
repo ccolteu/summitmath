@@ -1,0 +1,960 @@
+{
+  "weekId": "2028-08-27",
+  "week": 36,
+  "year": 2028,
+  "minutes": 45,
+  "questions": [
+    {
+      "id": "expressions-q12",
+      "lessonId": "expressions",
+      "lessonTitle": "Expressions",
+      "unitId": "algebra",
+      "difficulty": "hard",
+      "prompt": "Which statement about $2a^2 - 5a + a^2$ is true?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "There are two like terms, $2a^2$ and $a^2$, and they can be combined."
+        },
+        {
+          "id": "b",
+          "text": "$2a^2$ and $-5a$ are like terms."
+        },
+        {
+          "id": "c",
+          "text": "The coefficient of $a^2$ is $1$ only, because $2a^2$ is a different term from $a^2$."
+        },
+        {
+          "id": "d",
+          "text": "The expression has four terms."
+        }
+      ],
+      "answerId": "a",
+      "explanation": "Like terms have the same variables raised to the same powers. $2a^2$ and $a^2$ are like terms, so they can be combined: $2a^2 + a^2 = 3a^2$. The terms $2a^2$ and $-5a$ are not like terms, because the powers of $a$ are different. The expression has three terms: $2a^2$, $-5a$, and $a^2$."
+    },
+    {
+      "id": "polygons-q10",
+      "lessonId": "polygons",
+      "lessonTitle": "Polygons and Quadrilaterals",
+      "unitId": "geometry",
+      "difficulty": "medium",
+      "prompt": "In parallelogram $ABCD$, angle $A$ measures $115^\\circ$. What is the measure of angle $C$, the opposite angle?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$65^\\circ$"
+        },
+        {
+          "id": "b",
+          "text": "$75^\\circ$"
+        },
+        {
+          "id": "c",
+          "text": "$115^\\circ$"
+        },
+        {
+          "id": "d",
+          "text": "$245^\\circ$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Opposite angles of a parallelogram are equal, so angle $C$ measures $115^\\circ$. Consecutive angles are supplementary: $180^\\circ - 115^\\circ = 65^\\circ$, but angle $C$ is opposite angle $A$, not consecutive."
+    },
+    {
+      "id": "equations-q9",
+      "lessonId": "equations",
+      "lessonTitle": "Equations",
+      "unitId": "algebra",
+      "difficulty": "easy",
+      "prompt": "Solve $x - 5 = 9$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$x = 4$"
+        },
+        {
+          "id": "b",
+          "text": "$x = 14$"
+        },
+        {
+          "id": "c",
+          "text": "$x = -4$"
+        },
+        {
+          "id": "d",
+          "text": "$x = 45$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Adding $5$ undoes subtracting $5$. Add $5$ to both sides: $x = 9 + 5 = 14$. Check: $14 - 5 = 9$. The choice $x = 4$ subtracts $5$ again instead of undoing the subtraction."
+    },
+    {
+      "id": "multiply-divide-fractions-q4",
+      "lessonId": "multiply-divide-fractions",
+      "lessonTitle": "Multiplying and Dividing Fractions",
+      "unitId": "fractions-decimals",
+      "difficulty": "medium",
+      "prompt": "Compute $\\frac{3}{8} \\times \\frac{4}{9}$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{12}{72}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{1}{6}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{7}{17}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{27}{32}$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Multiply: $\\frac{3}{8} \\times \\frac{4}{9} = \\frac{12}{72}$. Factor $12 = 2 \\times 2 \\times 3$ and $72 = 2 \\times 2 \\times 2 \\times 3 \\times 3$. Cut two $2$s and one $3$. The top keeps $1$. The bottom keeps $2 \\times 3 = 6$. So the product is $\\frac{1}{6}$. You can also cancel first: cut a $3$ from $3$ and $9$, and cut a $4$ from $4$ and $8$, leaving $\\frac{1}{2} \\times \\frac{1}{3} = \\frac{1}{6}$. Choice $a$ stops before simplifying. Choice $c$ adds. Choice $d$ divides $\\frac{3}{8}$ by $\\frac{4}{9}$."
+    },
+    {
+      "id": "congruence-similarity-q10",
+      "lessonId": "congruence-similarity",
+      "lessonTitle": "Congruence, Similarity, and Moving a Figure",
+      "unitId": "geometry",
+      "difficulty": "medium",
+      "prompt": "The point $(-4, 1)$ is reflected across the $x$-axis. What is the image?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$(-4, -1)$"
+        },
+        {
+          "id": "b",
+          "text": "$(4, 1)$"
+        },
+        {
+          "id": "c",
+          "text": "$(4, -1)$"
+        },
+        {
+          "id": "d",
+          "text": "$(-1, -4)$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "A reflection across the $x$-axis keeps the $x$-coordinate and changes the sign of the $y$-coordinate. The image of $(-4, 1)$ is $(-4, -1)$. Changing the sign of $x$ would be a reflection across the $y$-axis."
+    },
+    {
+      "id": "percent-q1",
+      "lessonId": "percent",
+      "lessonTitle": "Percent",
+      "unitId": "ratios-percent",
+      "difficulty": "easy",
+      "prompt": "What is $30\\%$ written as a decimal?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$3.0$"
+        },
+        {
+          "id": "b",
+          "text": "$0.30$"
+        },
+        {
+          "id": "c",
+          "text": "$0.03$"
+        },
+        {
+          "id": "d",
+          "text": "$30.0$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "To change a percent to a decimal, divide by $100$, which moves the decimal point two places left. $30\\% = \\frac{30}{100} = 0.30$. Moving the point only one place would give $3.0$, which is $300\\%$."
+    },
+    {
+      "id": "place-value-q6",
+      "lessonId": "place-value",
+      "lessonTitle": "Digits, Place Value, and the Equals Sign",
+      "unitId": "number-sense",
+      "difficulty": "medium",
+      "prompt": "A library has $8{,}305$ books. Which sum shows the value of each nonzero digit in $8{,}305$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$8 + 3 + 0 + 5$"
+        },
+        {
+          "id": "b",
+          "text": "$800 + 30 + 5$"
+        },
+        {
+          "id": "c",
+          "text": "$8{,}000 + 300 + 5$"
+        },
+        {
+          "id": "d",
+          "text": "$8{,}000 + 30 + 5$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "In $8{,}305$, the $8$ is in the thousands place, so its value is $8{,}000$. The $3$ is in the hundreds place, so its value is $300$. The $0$ is in the tens place, so its value is $0$. The $5$ is in the ones place, so its value is $5$. The nonzero values add as $8{,}000 + 300 + 5$. Check: $8{,}000 + 300 + 0 + 5 = 8{,}305$. Choice $a$ adds the digits with no place values. Choice $b$ treats $8$ as hundreds and $3$ as tens. Choice $d$ treats the $3$ as tens instead of hundreds."
+    },
+    {
+      "id": "multiply-divide-integers-q8",
+      "lessonId": "multiply-divide-integers",
+      "lessonTitle": "Multiplying and dividing integers",
+      "unitId": "integers",
+      "difficulty": "hard",
+      "prompt": "Compute $(-1)^5 \\times (-4)$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$-4$"
+        },
+        {
+          "id": "b",
+          "text": "$4$"
+        },
+        {
+          "id": "c",
+          "text": "$-5$"
+        },
+        {
+          "id": "d",
+          "text": "$5$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "$(-1)^5$ means five factors of $-1$. An odd count of negative factors is negative, so $(-1)^5 = -1$. Then $(-1) \\times (-4) = 4$, because two negatives give a positive product. The product is $4$."
+    },
+    {
+      "id": "fractions-q8",
+      "lessonId": "fractions",
+      "lessonTitle": "Fractions",
+      "unitId": "fractions-decimals",
+      "difficulty": "hard",
+      "prompt": "Which argument correctly shows that $\\frac{4}{6} = \\frac{2}{3}$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Subtract $2$ from the numerator and the denominator: $\\frac{4 - 2}{6 - 2} = \\frac{2}{4}$, and $\\frac{2}{4}$ is close to $\\frac{2}{3}$."
+        },
+        {
+          "id": "b",
+          "text": "Write $\\frac{4}{6} = \\frac{2 \\times 2}{3 \\times 2}$. Cut the pair $\\frac{2}{2} = 1$. The amount stays the same, so $\\frac{4}{6} = \\frac{2}{3}$."
+        },
+        {
+          "id": "c",
+          "text": "Add the numerator and denominator: $4 + 6 = 10$ and $2 + 3 = 5$, and $10$ is twice $5$."
+        },
+        {
+          "id": "d",
+          "text": "The numerators $4$ and $2$ are both even, so the fractions are equal."
+        }
+      ],
+      "answerId": "b",
+      "explanation": "To simplify, cut a shared prime from the top and the bottom. The pair $\\frac{2}{2}$ equals $1$, so cutting it does not change the amount. That is why $\\frac{4}{6} = \\frac{2}{3}$. Choice $a$ subtracts the same number from the top and the bottom, which does not keep the amount the same: $\\frac{2}{4} = \\frac{1}{2}$, not $\\frac{2}{3}$. Choice $c$ compares sums, not the fractions. Choice $d$ uses even numerators, which does not make two fractions equal."
+    },
+    {
+      "id": "surface-volume-q8",
+      "lessonId": "surface-volume",
+      "lessonTitle": "Surface Area and Volume",
+      "unitId": "geometry",
+      "difficulty": "hard",
+      "prompt": "A cube has surface area 150. What is the space diagonal?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$5\\sqrt{2}$"
+        },
+        {
+          "id": "b",
+          "text": "$5$"
+        },
+        {
+          "id": "c",
+          "text": "$25\\sqrt{3}$"
+        },
+        {
+          "id": "d",
+          "text": "$5\\sqrt{3}$"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "Surface area of a cube is $6s^2 = 150$, so $s^2 = 25$ and $s = 5$. The space diagonal is $s\\sqrt{3} = 5\\sqrt{3}$. The choice $5\\sqrt{2}$ is the face diagonal. The choice $5$ is the edge. The choice $25\\sqrt{3}$ uses $s^2$ in place of $s$."
+    },
+    {
+      "id": "mean-median-mode-q6",
+      "lessonId": "mean-median-mode",
+      "lessonTitle": "Mean, Median, Mode, and Range",
+      "unitId": "data-probability",
+      "difficulty": "medium",
+      "prompt": "Five quiz scores are 8, 10, 7, 9, and 6. What score is the median?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$8$"
+        },
+        {
+          "id": "b",
+          "text": "$10$"
+        },
+        {
+          "id": "c",
+          "text": "$7$"
+        },
+        {
+          "id": "d",
+          "text": "$6$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "Order the scores: 6, 7, 8, 9, 10. There are 5 scores, so the median is the third score, which is 8. The mean is also $\\frac{8 + 10 + 7 + 9 + 6}{5} = \\frac{40}{5} = 8$, but the question asks for the median. The choice 10 is the highest score. The choice 7 is the second score in the ordered list. The choice 6 is the lowest score."
+    },
+    {
+      "id": "coordinate-plane-q6",
+      "lessonId": "coordinate-plane",
+      "lessonTitle": "The coordinate plane, slope, and lines",
+      "unitId": "algebra",
+      "difficulty": "medium",
+      "prompt": "Line $\\ell$ has slope $\\frac{2}{3}$. Which slope belongs to a line parallel to $\\ell$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$-\\frac{2}{3}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{3}{2}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{2}{3}$"
+        },
+        {
+          "id": "d",
+          "text": "$-\\frac{3}{2}$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Parallel lines have the same slope, so a line parallel to $\\ell$ has slope $\\frac{2}{3}$. The slope $-\\frac{3}{2}$ is the negative reciprocal, which is perpendicular to $\\ell$, because $\\frac{2}{3} \\times \\left(-\\frac{3}{2}\\right) = -1$."
+    },
+    {
+      "id": "parallel-lines-q9",
+      "lessonId": "parallel-lines",
+      "lessonTitle": "Parallel lines",
+      "unitId": "geometry",
+      "difficulty": "easy",
+      "prompt": "When a transversal crosses two parallel lines, alternate interior angles are which of the following?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Always supplementary"
+        },
+        {
+          "id": "b",
+          "text": "Always complementary"
+        },
+        {
+          "id": "c",
+          "text": "Equal"
+        },
+        {
+          "id": "d",
+          "text": "Always $90^\\circ$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "When a transversal crosses two parallel lines, alternate interior angles are equal. Same-side interior angles are supplementary, not alternate interior angles. The angles are not always $90^\\circ$."
+    },
+    {
+      "id": "exponents-roots-q9",
+      "lessonId": "exponents-roots",
+      "lessonTitle": "Exponents and square roots",
+      "unitId": "exponents",
+      "difficulty": "easy",
+      "prompt": "What is $2^5$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$10$"
+        },
+        {
+          "id": "b",
+          "text": "$25$"
+        },
+        {
+          "id": "c",
+          "text": "$32$"
+        },
+        {
+          "id": "d",
+          "text": "$7$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "$2^5$ means $5$ factors of $2$: $2 \\times 2 \\times 2 \\times 2 \\times 2$. $2 \\times 2 = 4$, then $4 \\times 2 = 8$, then $8 \\times 2 = 16$, then $16 \\times 2 = 32$. Multiplying $2 \\times 5$ would give $10$, which is not a power."
+    },
+    {
+      "id": "scientific-notation-q12",
+      "lessonId": "scientific-notation",
+      "lessonTitle": "Scientific notation",
+      "unitId": "exponents",
+      "difficulty": "hard",
+      "prompt": "Which comparison is correct?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$3.1 \\times 10^4 < 9.8 \\times 10^3$"
+        },
+        {
+          "id": "b",
+          "text": "$3.1 \\times 10^4 > 9.8 \\times 10^3$"
+        },
+        {
+          "id": "c",
+          "text": "$3.1 \\times 10^4 = 9.8 \\times 10^3$"
+        },
+        {
+          "id": "d",
+          "text": "$3.1 \\times 10^4 < 3.1 \\times 10^3$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Write ordinary numbers: $3.1 \\times 10^4 = 31{,}000$ and $9.8 \\times 10^3 = 9{,}800$. Then $31{,}000 > 9{,}800$. A larger exponent of $10$ can outweigh a larger leading factor. The choice that compares only $3.1$ and $9.8$ ignores the powers of $10$."
+    },
+    {
+      "id": "ratios-proportions-q11",
+      "lessonId": "ratios-proportions",
+      "lessonTitle": "Ratios, rates, and proportions",
+      "unitId": "ratios-percent",
+      "difficulty": "hard",
+      "prompt": "A recipe uses $3$ cups of flour for every $2$ cups of milk. How many cups of flour are needed for $8$ cups of milk?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$5\\frac{1}{3}$ cups"
+        },
+        {
+          "id": "b",
+          "text": "$12$ cups"
+        },
+        {
+          "id": "c",
+          "text": "$10$ cups"
+        },
+        {
+          "id": "d",
+          "text": "$16$ cups"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The ratio of flour to milk is $\\frac{3}{2}$. For $8$ cups of milk, $\\frac{3}{2} = \\frac{x}{8}$. Cross products: $3 \\times 8 = 2x$, so $24 = 2x$ and $x = 12$. Check: $8$ cups of milk is $4$ groups of $2$ cups, and $4 \\times 3 = 12$ cups of flour. The choice $5\\frac{1}{3}$ uses $\\frac{2}{3} \\times 8$ and swaps the ratio."
+    },
+    {
+      "id": "units-conversions-q4",
+      "lessonId": "units-conversions",
+      "lessonTitle": "Units of measure and conversions",
+      "unitId": "ratios-percent",
+      "difficulty": "medium",
+      "prompt": "Convert $4$ yards to inches.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$12$ inches"
+        },
+        {
+          "id": "b",
+          "text": "$48$ inches"
+        },
+        {
+          "id": "c",
+          "text": "$36$ inches"
+        },
+        {
+          "id": "d",
+          "text": "$144$ inches"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "Go by way of feet. First $4\\text{ yards} \\times \\frac{3\\text{ feet}}{1\\text{ yard}} = 12$ feet. Then $12\\text{ feet} \\times \\frac{12\\text{ inches}}{1\\text{ foot}} = 144$ inches. Check: $4 \\times 3 \\times 12 = 144$. Stopping at $12$ feet, or multiplying by $12$ only once, misses the second conversion."
+    },
+    {
+      "id": "order-of-operations-q1",
+      "lessonId": "order-of-operations",
+      "lessonTitle": "The Order of Operations",
+      "unitId": "number-sense",
+      "difficulty": "easy",
+      "prompt": "What should you do first in $6 + 3 \\times 4$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Add $6 + 3$, because addition is written first."
+        },
+        {
+          "id": "b",
+          "text": "Multiply $3 \\times 4$, because multiplication is done before addition."
+        },
+        {
+          "id": "c",
+          "text": "Add $3 + 4$, because those digits are next to each other."
+        },
+        {
+          "id": "d",
+          "text": "Multiply $6 \\times 3$, because the first two numbers should be combined."
+        }
+      ],
+      "answerId": "b",
+      "explanation": "There are no grouping symbols and no exponents. Multiplication is done before addition, so first compute $3 \\times 4 = 12$. Then $6 + 12 = 18$. Choice $a$ adds before multiplying. Choice $c$ invents an addition that is not in the expression. Choice $d$ multiplies the wrong pair."
+    },
+    {
+      "id": "properties-q4",
+      "lessonId": "properties",
+      "lessonTitle": "Properties of Addition and Multiplication",
+      "unitId": "number-sense",
+      "difficulty": "medium",
+      "prompt": "Which equation shows the associative property of multiplication?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$5 \\times 9 = 9 \\times 5$"
+        },
+        {
+          "id": "b",
+          "text": "$5 \\times (9 + 2) = 5 \\times 9 + 5 \\times 2$"
+        },
+        {
+          "id": "c",
+          "text": "$(5 \\times 9) \\times 2 = 5 \\times (9 \\times 2)$"
+        },
+        {
+          "id": "d",
+          "text": "$5 \\times 9 = 45$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "The associative property says the grouping of three factors does not change the product: $(a \\times b) \\times c = a \\times (b \\times c)$. So $(5 \\times 9) \\times 2 = 5 \\times (9 \\times 2)$. Choice $a$ is the commutative property. Choice $b$ is the distributive property. Choice $d$ is just a computed product."
+    },
+    {
+      "id": "four-operations-q11",
+      "lessonId": "four-operations",
+      "lessonTitle": "The Four Operations and Their Names",
+      "unitId": "number-sense",
+      "difficulty": "hard",
+      "prompt": "Compute $\\frac{728}{26}$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$26$"
+        },
+        {
+          "id": "b",
+          "text": "$27$"
+        },
+        {
+          "id": "c",
+          "text": "$28$"
+        },
+        {
+          "id": "d",
+          "text": "$29$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Try $26 \\times 20 = 520$. Subtract: $728 - 520 = 208$. Then $26 \\times 8 = 208$. Add: $20 + 8 = 28$. Check: $26 \\times 28 = 26 \\times 20 + 26 \\times 8 = 520 + 208 = 728$. The choice $27$ would give $26 \\times 27 = 702$, which is $26$ short of $728$."
+    },
+    {
+      "id": "gcf-lcm-q8",
+      "lessonId": "gcf-lcm",
+      "lessonTitle": "Greatest Common Factor and Least Common Multiple",
+      "unitId": "number-sense",
+      "difficulty": "hard",
+      "prompt": "A teacher has $42$ pencils and $56$ erasers. She wants to make identical kits with no items left over, using as many kits as possible. How many kits can she make, and how many pencils are in each kit?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$7$ kits, with $6$ pencils in each kit"
+        },
+        {
+          "id": "b",
+          "text": "$14$ kits, with $3$ pencils in each kit"
+        },
+        {
+          "id": "c",
+          "text": "$14$ kits, with $4$ pencils in each kit"
+        },
+        {
+          "id": "d",
+          "text": "$28$ kits, with $2$ pencils in each kit"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The number of identical kits with nothing left over is a common factor of $42$ and $56$. The greatest such number is the GCF. Factor: $42 = 2 \\times 3 \\times 7$ and $56 = 2 \\times 2 \\times 2 \\times 7$. The GCF is $2 \\times 7 = 14$. So she can make $14$ kits. Each kit gets $\\frac{42}{14} = 3$ pencils and $\\frac{56}{14} = 4$ erasers. Choice $a$ uses a common factor that is not the greatest. Choice $c$ swaps the pencil and eraser counts. Choice $d$ uses $28$, which divides $56$ but not $42$."
+    },
+    {
+      "id": "systems-q1",
+      "lessonId": "systems",
+      "lessonTitle": "Two equations at once",
+      "unitId": "algebra",
+      "difficulty": "easy",
+      "prompt": "A solution of a system of two equations is which of the following?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Any number that makes the first equation true"
+        },
+        {
+          "id": "b",
+          "text": "An ordered pair that makes both equations true"
+        },
+        {
+          "id": "c",
+          "text": "The $y$-intercept of the first line"
+        },
+        {
+          "id": "d",
+          "text": "The slope of either line"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "A system is a pair of equations that must be true at the same time. A solution is an ordered pair that makes both equations true. A number that works in only one equation is not a solution of the system."
+    },
+    {
+      "id": "inequalities-q10",
+      "lessonId": "inequalities",
+      "lessonTitle": "Inequalities",
+      "unitId": "algebra",
+      "difficulty": "medium",
+      "prompt": "Solve $x - 6 < 2$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$x < 8$"
+        },
+        {
+          "id": "b",
+          "text": "$x < -4$"
+        },
+        {
+          "id": "c",
+          "text": "$x > 8$"
+        },
+        {
+          "id": "d",
+          "text": "$x < 4$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "Add $6$ to both sides: $x < 8$. Adding the same number to both sides keeps the inequality true and does not reverse the sign. The choice $x < -4$ subtracts $6$ instead of adding."
+    },
+    {
+      "id": "mixed-numbers-q10",
+      "lessonId": "mixed-numbers",
+      "lessonTitle": "Mixed numbers",
+      "unitId": "fractions-decimals",
+      "difficulty": "medium",
+      "prompt": "Compute $3\\frac{1}{3} + 1\\frac{1}{6}$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$4\\frac{2}{9}$"
+        },
+        {
+          "id": "b",
+          "text": "$4\\frac{1}{2}$"
+        },
+        {
+          "id": "c",
+          "text": "$4\\frac{1}{3}$"
+        },
+        {
+          "id": "d",
+          "text": "$5\\frac{1}{6}$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Add the whole numbers: $3 + 1 = 4$. Add the fractions: $\\frac{1}{3} + \\frac{1}{6} = \\frac{2}{6} + \\frac{1}{6} = \\frac{3}{6} = \\frac{1}{2}$. The sum is $4\\frac{1}{2}$. Adding the denominators as well would give $4\\frac{2}{9}$."
+    },
+    {
+      "id": "probability-q1",
+      "lessonId": "probability",
+      "lessonTitle": "Probability",
+      "unitId": "data-probability",
+      "difficulty": "easy",
+      "prompt": "A fair number cube has faces 1 through 6. What is the probability of rolling an odd number?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{1}{6}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{1}{3}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{1}{2}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{2}{3}$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "The odd faces are 1, 3, and 5. That is 3 outcomes out of 6, so the probability is $\\frac{3}{6} = \\frac{1}{2}$. The choice $\\frac{1}{6}$ counts only one face. The choice $\\frac{1}{3}$ counts two faces. The choice $\\frac{2}{3}$ counts four faces."
+    },
+    {
+      "id": "functions-q2",
+      "lessonId": "functions",
+      "lessonTitle": "Functions",
+      "unitId": "algebra",
+      "difficulty": "easy",
+      "prompt": "How should $f(3)$ be read?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "“$f$ times $3$”"
+        },
+        {
+          "id": "b",
+          "text": "“$f$ plus $3$”"
+        },
+        {
+          "id": "c",
+          "text": "“$f$ of $3$”"
+        },
+        {
+          "id": "d",
+          "text": "“$3$ of $f$”"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "The notation $f(x)$ means the output of the function named $f$ when the input is $x$. Read $f(x)$ as “$f$ of $x$.” It does not mean $f$ times $x$. So $f(3)$ is read “$f$ of $3$.”"
+    },
+    {
+      "id": "circles-q4",
+      "lessonId": "circles",
+      "lessonTitle": "Circles",
+      "unitId": "geometry",
+      "difficulty": "medium",
+      "prompt": "A circle has radius 6. What is the area of a $90^\\circ$ sector?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$36\\pi$"
+        },
+        {
+          "id": "b",
+          "text": "$9\\pi$"
+        },
+        {
+          "id": "c",
+          "text": "$3\\pi$"
+        },
+        {
+          "id": "d",
+          "text": "$12\\pi$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The whole area is $\\pi r^2 = \\pi \\times 36 = 36\\pi$. A $90^\\circ$ sector is $\\frac{90}{360} = \\frac{1}{4}$ of the circle, so the sector area is $\\frac{1}{4} \\times 36\\pi = 9\\pi$. The choice $36\\pi$ is the whole circle. The choice $3\\pi$ is the arc length, $\\frac{1}{4} \\times 12\\pi = 3\\pi$. The choice $12\\pi$ is the circumference."
+    },
+    {
+      "id": "factors-primes-q5",
+      "lessonId": "factors-primes",
+      "lessonTitle": "Factors, Multiples, and Prime Numbers",
+      "unitId": "number-sense",
+      "difficulty": "medium",
+      "prompt": "What is the prime factorization of $84$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$2 \\times 2 \\times 3 \\times 7$"
+        },
+        {
+          "id": "b",
+          "text": "$4 \\times 3 \\times 7$"
+        },
+        {
+          "id": "c",
+          "text": "$2 \\times 3 \\times 14$"
+        },
+        {
+          "id": "d",
+          "text": "$2 \\times 2 \\times 21$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "Divide by primes in order. $\\frac{84}{2} = 42$, $\\frac{42}{2} = 21$, $\\frac{21}{3} = 7$, and $\\frac{7}{7} = 1$. So $84 = 2 \\times 2 \\times 3 \\times 7$. Check: $2 \\times 2 = 4$, $4 \\times 3 = 12$, $12 \\times 7 = 84$. Choices $b$, $c$, and $d$ still contain composite factors $4$, $14$, or $21$, so they are not prime factorizations."
+    },
+    {
+      "id": "graphs-q9",
+      "lessonId": "graphs",
+      "lessonTitle": "Graphs",
+      "unitId": "data-probability",
+      "difficulty": "easy",
+      "prompt": "Which graph shows change over time by connecting points?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "bar graph"
+        },
+        {
+          "id": "b",
+          "text": "circle graph"
+        },
+        {
+          "id": "c",
+          "text": "line graph"
+        },
+        {
+          "id": "d",
+          "text": "histogram"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "A line graph connects points to show change over time. A bar graph compares categories. A circle graph shows a whole cut into parts. A histogram shows grouped numerical data with touching bars."
+    },
+    {
+      "id": "decimals-q4",
+      "lessonId": "decimals",
+      "lessonTitle": "Decimals",
+      "unitId": "fractions-decimals",
+      "difficulty": "medium",
+      "prompt": "Compute $3.2 \\times 0.15$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$4.8$"
+        },
+        {
+          "id": "b",
+          "text": "$0.048$"
+        },
+        {
+          "id": "c",
+          "text": "$0.48$"
+        },
+        {
+          "id": "d",
+          "text": "$48$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Multiply as whole numbers: $32 \\times 15 = 480$. Count decimal places: $3.2$ has 1 place and $0.15$ has 2 places, so the product has 3 places. Put the point 3 places from the right of $480$, getting $0.480$, which is $0.48$. Check with fractions: $0.15 = \\frac{15}{100} = \\frac{3}{20}$, and $3.2 \\times \\frac{3}{20} = \\frac{9.6}{20} = 0.48$."
+    },
+    {
+      "id": "points-lines-angles-q8",
+      "lessonId": "points-lines-angles",
+      "lessonTitle": "Points, lines, and angles",
+      "unitId": "geometry",
+      "difficulty": "hard",
+      "prompt": "In the proof that vertical angles are equal, why does angle $1$ equal angle $3$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Because angles $1$ and $3$ are adjacent, so they add to $180^\\circ$."
+        },
+        {
+          "id": "b",
+          "text": "Because both angles are right angles."
+        },
+        {
+          "id": "c",
+          "text": "Because angles $1$ and $2$ add to $180^\\circ$ and angles $2$ and $3$ add to $180^\\circ$, so angle $1$ and angle $3$ are both $180^\\circ$ minus angle $2$."
+        },
+        {
+          "id": "d",
+          "text": "Because complementary angles are equal."
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Call the four angles around the crossing $1$, $2$, $3$, and $4$, with $1$ opposite $3$. Angles $1$ and $2$ are a linear pair, so they add to $180^\\circ$. Angles $2$ and $3$ are a linear pair, so they add to $180^\\circ$. Therefore angle $1$ and angle $3$ are both equal to $180^\\circ$ minus angle $2$, so they are equal. Angles $1$ and $3$ are vertical, not adjacent. Vertical angles are not always right angles."
+    },
+    {
+      "id": "simplifying-expressions-q4",
+      "lessonId": "simplifying-expressions",
+      "lessonTitle": "Simplifying expressions",
+      "unitId": "algebra",
+      "difficulty": "medium",
+      "prompt": "Simplify $-(2x - 7)$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$-2x - 7$"
+        },
+        {
+          "id": "b",
+          "text": "$2x - 7$"
+        },
+        {
+          "id": "c",
+          "text": "$-2x + 7$"
+        },
+        {
+          "id": "d",
+          "text": "$2x + 7$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "A minus sign in front of parentheses distributes to every term: $-(2x - 7) = (-1)(2x - 7) = -2x + 7$. The choice $-2x - 7$ changes only the first term. The choice $2x - 7$ ignores the minus sign."
+    },
+    {
+      "id": "add-subtract-fractions-q5",
+      "lessonId": "add-subtract-fractions",
+      "lessonTitle": "Adding and Subtracting Fractions",
+      "unitId": "fractions-decimals",
+      "difficulty": "medium",
+      "prompt": "Compute $\\frac{5}{8} - \\frac{1}{6}$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{4}{2}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{11}{24}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{4}{24}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{7}{24}$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Factor the denominators: $8 = 2 \\times 2 \\times 2$ and $6 = 2 \\times 3$. The LCM is $2 \\times 2 \\times 2 \\times 3 = 24$. Rewrite: $\\frac{5}{8} = \\frac{15}{24}$ and $\\frac{1}{6} = \\frac{4}{24}$. Subtract: $\\frac{15}{24} - \\frac{4}{24} = \\frac{11}{24}$. The number $11$ is prime and $24 = 2 \\times 2 \\times 2 \\times 3$, so $\\frac{11}{24}$ is already in lowest terms. Choice $a$ subtracts numerators and subtracts denominators. Choice $c$ rewrites only $\\frac{1}{6}$ and then subtracts $5 - 1$. Choice $d$ uses $15 - 8$ by a rewriting error."
+    },
+    {
+      "id": "perimeter-area-q10",
+      "lessonId": "perimeter-area",
+      "lessonTitle": "Perimeter and Area",
+      "unitId": "geometry",
+      "difficulty": "medium",
+      "prompt": "A triangle has base $14$ m and height $9$ m. What is its area?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$23$ m$^2$"
+        },
+        {
+          "id": "b",
+          "text": "$63$ m$^2$"
+        },
+        {
+          "id": "c",
+          "text": "$126$ m$^2$"
+        },
+        {
+          "id": "d",
+          "text": "$46$ m$^2$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The area of a triangle is $\\frac{1}{2} \\times \\text{base} \\times \\text{height} = \\frac{1}{2} \\times 14 \\times 9 = 63$ square meters. Forgetting the $\\frac{1}{2}$ would give $126$ m$^2$, which is the area of a parallelogram with the same base and height."
+    }
+  ]
+}

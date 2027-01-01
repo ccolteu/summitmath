@@ -1,5 +1,5 @@
 {
-  "weekId": "2027-1",
+  "weekId": "2026-12-27",
   "week": 1,
   "year": 2027,
   "minutes": 45,
@@ -349,7 +349,7 @@
               "l",
               "m"
             ],
-            "given": "108\u00b0",
+            "given": "108°",
             "givenIndex": 3
           }
         ]

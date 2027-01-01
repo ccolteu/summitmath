@@ -1,0 +1,960 @@
+{
+  "weekId": "2028-07-23",
+  "week": 31,
+  "year": 2028,
+  "minutes": 45,
+  "questions": [
+    {
+      "id": "exponents-roots-q10",
+      "lessonId": "exponents-roots",
+      "lessonTitle": "Exponents and square roots",
+      "unitId": "exponents",
+      "difficulty": "hard",
+      "prompt": "Simplify $\\frac{3^6}{3^2}$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$3^4$"
+        },
+        {
+          "id": "b",
+          "text": "$3^8$"
+        },
+        {
+          "id": "c",
+          "text": "$3^3$"
+        },
+        {
+          "id": "d",
+          "text": "$1^4$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "When the bases are the same, divide powers by subtracting the exponents: $\\frac{3^6}{3^2} = 3^{6-2} = 3^4$. Adding the exponents would be the product rule, which gives $3^8$. The bases stay $3$; they are not divided to make base $1$."
+    },
+    {
+      "id": "mixed-numbers-q2",
+      "lessonId": "mixed-numbers",
+      "lessonTitle": "Mixed numbers",
+      "unitId": "fractions-decimals",
+      "difficulty": "easy",
+      "prompt": "Write $4\\frac{2}{3}$ as an improper fraction.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{8}{3}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{9}{3}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{14}{3}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{12}{3}$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Use $\\frac{n \\times d + c}{d}$. Here $n = 4$, $c = 2$, and $d = 3$, so $\\frac{4 \\times 3 + 2}{3} = \\frac{14}{3}$. Choice $a$ multiplies $4 \\times 2$. Choice $b$ adds $4 + 2 + 3$. Choice $d$ forgets to add the extra $2$ thirds after $4 \\times 3 = 12$."
+    },
+    {
+      "id": "integers-q8",
+      "lessonId": "integers",
+      "lessonTitle": "Integers",
+      "unitId": "integers",
+      "difficulty": "medium",
+      "prompt": "A submarine is $18$ meters below sea level. A drone is $7$ meters above sea level. Sea level is $0$. Which statement correctly compares their positions?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$-18 > 7$, because $18 > 7$"
+        },
+        {
+          "id": "b",
+          "text": "$-18 < 7$, and $|-18| > |7|$"
+        },
+        {
+          "id": "c",
+          "text": "$-18 = 7$, because both distances are positive"
+        },
+        {
+          "id": "d",
+          "text": "$|-18| < |7|$, so the submarine is closer to sea level"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Below sea level is negative, so the submarine is at $-18$. Above sea level is positive, so the drone is at $7$. On the number line, $-18$ is to the left of $7$, so $-18 < 7$. Absolute values are distances from $0$: $|-18| = 18$ and $|7| = 7$, so the submarine is farther from sea level."
+    },
+    {
+      "id": "surface-volume-q3",
+      "lessonId": "surface-volume",
+      "lessonTitle": "Surface Area and Volume",
+      "unitId": "geometry",
+      "difficulty": "easy",
+      "prompt": "A cylinder has radius 2 and height 7. What is the volume?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$14\\pi$"
+        },
+        {
+          "id": "b",
+          "text": "$28\\pi$"
+        },
+        {
+          "id": "c",
+          "text": "$4\\pi$"
+        },
+        {
+          "id": "d",
+          "text": "$49\\pi$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Volume of a cylinder $= ($area of the base$) \\times$ height. The base area is $\\pi r^2 = \\pi \\times 4 = 4\\pi$. Then $4\\pi \\times 7 = 28\\pi$. The choice $14\\pi$ uses $2\\pi r h$ with $r = 2$, which is a lateral-area style product, not the volume. The choice $4\\pi$ stops at the base area. The choice $49\\pi$ squares the height."
+    },
+    {
+      "id": "scientific-notation-q11",
+      "lessonId": "scientific-notation",
+      "lessonTitle": "Scientific notation",
+      "unitId": "exponents",
+      "difficulty": "hard",
+      "prompt": "A speck of dust is $0.000072$ meter wide. What is this width in scientific notation?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$7.2 \\times 10^{-5}$ meter"
+        },
+        {
+          "id": "b",
+          "text": "$7.2 \\times 10^{-6}$ meter"
+        },
+        {
+          "id": "c",
+          "text": "$7.2 \\times 10^{5}$ meter"
+        },
+        {
+          "id": "d",
+          "text": "$72 \\times 10^{-6}$ meter"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "Move the decimal point so the factor is at least $1$ and less than $10$: $0.000072 = 7.2 \\times 10^{-5}$. The point moves $5$ places to the right, so the exponent is $-5$. The choice $7.2 \\times 10^{-6}$ moves one extra place. $72$ is not less than $10$."
+    },
+    {
+      "id": "ratios-proportions-q2",
+      "lessonId": "ratios-proportions",
+      "lessonTitle": "Ratios, rates, and proportions",
+      "unitId": "ratios-percent",
+      "difficulty": "easy",
+      "prompt": "A bag has $9$ red marbles and $6$ blue marbles. What is the ratio of red marbles to all marbles?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{9}{6}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{3}{2}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{3}{5}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{2}{5}$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "All marbles: $9 + 6 = 15$. The ratio of red to all is $\\frac{9}{15}$. Cut the shared $3$: $\\frac{3}{5}$. The ratio $\\frac{9}{6}$ compares red to blue, not red to all."
+    },
+    {
+      "id": "decimals-q9",
+      "lessonId": "decimals",
+      "lessonTitle": "Decimals",
+      "unitId": "fractions-decimals",
+      "difficulty": "hard",
+      "prompt": "Compute $4.08 \\times 2.5$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$10.2$"
+        },
+        {
+          "id": "b",
+          "text": "$1.02$"
+        },
+        {
+          "id": "c",
+          "text": "$6.58$"
+        },
+        {
+          "id": "d",
+          "text": "$102$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "Multiply as whole numbers: $408 \\times 25$. $408 \\times 20 = 8{,}160$ and $408 \\times 5 = 2{,}040$. Add: $8{,}160 + 2{,}040 = 10{,}200$. The factors have $2$ decimal places and $1$ decimal place, so the product has $3$ decimal places: $10.200$, which is $10.2$. The choice $1.02$ puts the decimal point in the wrong place."
+    },
+    {
+      "id": "congruence-similarity-q8",
+      "lessonId": "congruence-similarity",
+      "lessonTitle": "Congruence, Similarity, and Moving a Figure",
+      "unitId": "geometry",
+      "difficulty": "hard",
+      "prompt": "Which information is not enough to prove that two triangles are congruent?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Three pairs of equal sides"
+        },
+        {
+          "id": "b",
+          "text": "Two sides and a non-included angle, with the triangles not known to be right triangles"
+        },
+        {
+          "id": "c",
+          "text": "Two angles and the included side"
+        },
+        {
+          "id": "d",
+          "text": "The hypotenuse and one leg of two right triangles"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "SSA is not a congruence test, except for the right-triangle case HL. Two sides and a non-included angle, without knowing the triangles are right triangles, does not prove congruence. Three pairs of equal sides is SSS. Two angles and the included side is ASA. Hypotenuse and one leg of two right triangles is HL."
+    },
+    {
+      "id": "perimeter-area-q12",
+      "lessonId": "perimeter-area",
+      "lessonTitle": "Perimeter and Area",
+      "unitId": "geometry",
+      "difficulty": "hard",
+      "prompt": "A right triangle has legs $9$ cm and $12$ cm. What is its area?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$21$ cm$^2$"
+        },
+        {
+          "id": "b",
+          "text": "$54$ cm$^2$"
+        },
+        {
+          "id": "c",
+          "text": "$108$ cm$^2$"
+        },
+        {
+          "id": "d",
+          "text": "$15$ cm$^2$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The legs of a right triangle are perpendicular, so one leg can be the base and the other the height. Area $= \\frac{1}{2} \\times 9 \\times 12 = 54$ cm$^2$. The hypotenuse is $15$ cm, but the legs, not the hypotenuse, are the perpendicular pair. Forgetting the $\\frac{1}{2}$ would give $108$ cm$^2$."
+    },
+    {
+      "id": "expressions-q11",
+      "lessonId": "expressions",
+      "lessonTitle": "Expressions",
+      "unitId": "algebra",
+      "difficulty": "hard",
+      "prompt": "Evaluate $3x^2 - 2x + 4$ at $x = -2$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$12$"
+        },
+        {
+          "id": "b",
+          "text": "$20$"
+        },
+        {
+          "id": "c",
+          "text": "$4$"
+        },
+        {
+          "id": "d",
+          "text": "$-4$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Replace $x$ by $-2$: $3(-2)^2 - 2(-2) + 4$. First $(-2)^2 = 4$, so $3 \\times 4 = 12$. Then $-2(-2) = 4$. Then $12 + 4 + 4 = 20$. The choice $12$ forgets the middle term and the constant, or treats $(-2)^2$ as $-4$ and then mishandles the signs."
+    },
+    {
+      "id": "functions-q5",
+      "lessonId": "functions",
+      "lessonTitle": "Functions",
+      "unitId": "algebra",
+      "difficulty": "medium",
+      "prompt": "Which equation is not a function of $x$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$y = x - 6$"
+        },
+        {
+          "id": "b",
+          "text": "$y = 4$"
+        },
+        {
+          "id": "c",
+          "text": "$y = -2x + 1$"
+        },
+        {
+          "id": "d",
+          "text": "$x = 5$"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "The equation $x = 5$ is a vertical line. One input, $x = 5$, would have to produce every $y$, so it fails the vertical line test and is not a function of $x$. Each of the other equations gives exactly one $y$ for each $x$."
+    },
+    {
+      "id": "multiply-divide-integers-q7",
+      "lessonId": "multiply-divide-integers",
+      "lessonTitle": "Multiplying and dividing integers",
+      "unitId": "integers",
+      "difficulty": "medium",
+      "prompt": "A hiker's elevation changes by $-40$ feet each hour for $3$ hours. What is the total change in elevation?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$120$ feet"
+        },
+        {
+          "id": "b",
+          "text": "$-120$ feet"
+        },
+        {
+          "id": "c",
+          "text": "$-43$ feet"
+        },
+        {
+          "id": "d",
+          "text": "$-37$ feet"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The total change is $3 \\times (-40)$. A positive times a negative is negative. $3 \\times 40 = 120$, so the total change is $-120$ feet. The hiker is $120$ feet lower after $3$ hours."
+    },
+    {
+      "id": "gcf-lcm-q1",
+      "lessonId": "gcf-lcm",
+      "lessonTitle": "Greatest Common Factor and Least Common Multiple",
+      "unitId": "number-sense",
+      "difficulty": "easy",
+      "prompt": "What is the greatest common factor of $8$ and $12$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$2$"
+        },
+        {
+          "id": "b",
+          "text": "$4$"
+        },
+        {
+          "id": "c",
+          "text": "$8$"
+        },
+        {
+          "id": "d",
+          "text": "$24$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The factors of $8$ are $1, 2, 4, 8$. The factors of $12$ are $1, 2, 3, 4, 6, 12$. The common factors are $1, 2, 4$. The greatest is $4$. From primes: $8 = 2 \\times 2 \\times 2$ and $12 = 2 \\times 2 \\times 3$, so the GCF takes two $2$s, which is $4$. Choice $a$ is a common factor but not the greatest. Choice $c$ is a factor of $8$ but not of $12$. Choice $d$ is the LCM, not the GCF."
+    },
+    {
+      "id": "percent-q12",
+      "lessonId": "percent",
+      "lessonTitle": "Percent",
+      "unitId": "ratios-percent",
+      "difficulty": "hard",
+      "prompt": "A price rises from $80$ to $100$. What is the percent increase?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$20\\%$"
+        },
+        {
+          "id": "b",
+          "text": "$25\\%$"
+        },
+        {
+          "id": "c",
+          "text": "$80\\%$"
+        },
+        {
+          "id": "d",
+          "text": "$125\\%$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The change is $100 - 80 = 20$. A percent increase uses the original amount as the denominator: $\\frac{20}{80} = \\frac{1}{4} = 25\\%$. Using the new amount as the denominator would give $\\frac{20}{100} = 20\\%$, which is the wrong base."
+    },
+    {
+      "id": "four-operations-q11",
+      "lessonId": "four-operations",
+      "lessonTitle": "The Four Operations and Their Names",
+      "unitId": "number-sense",
+      "difficulty": "hard",
+      "prompt": "Compute $\\frac{728}{26}$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$26$"
+        },
+        {
+          "id": "b",
+          "text": "$27$"
+        },
+        {
+          "id": "c",
+          "text": "$28$"
+        },
+        {
+          "id": "d",
+          "text": "$29$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Try $26 \\times 20 = 520$. Subtract: $728 - 520 = 208$. Then $26 \\times 8 = 208$. Add: $20 + 8 = 28$. Check: $26 \\times 28 = 26 \\times 20 + 26 \\times 8 = 520 + 208 = 728$. The choice $27$ would give $26 \\times 27 = 702$, which is $26$ short of $728$."
+    },
+    {
+      "id": "equations-q12",
+      "lessonId": "equations",
+      "lessonTitle": "Equations",
+      "unitId": "algebra",
+      "difficulty": "hard",
+      "prompt": "Solve $\\frac{x}{3} + 4 = 10$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$x = 2$"
+        },
+        {
+          "id": "b",
+          "text": "$x = 18$"
+        },
+        {
+          "id": "c",
+          "text": "$x = 42$"
+        },
+        {
+          "id": "d",
+          "text": "$x = 6$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Subtract $4$ from both sides: $\\frac{x}{3} = 6$. Multiply both sides by $3$: $x = 18$. Check: $\\frac{18}{3} + 4 = 6 + 4 = 10$. The choice $x = 2$ divides $6$ by $3$ instead of multiplying. The choice $x = 42$ multiplies $10 + 4$ by $3$ and forgets to undo the addition first."
+    },
+    {
+      "id": "factors-primes-q8",
+      "lessonId": "factors-primes",
+      "lessonTitle": "Factors, Multiples, and Prime Numbers",
+      "unitId": "number-sense",
+      "difficulty": "hard",
+      "prompt": "Which statement is true?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$1$ is prime, because its only factor is itself."
+        },
+        {
+          "id": "b",
+          "text": "$0$ is odd, because it is not a counting number."
+        },
+        {
+          "id": "c",
+          "text": "$2$ is the only even prime, and $9$ is composite."
+        },
+        {
+          "id": "d",
+          "text": "Every odd number is prime."
+        }
+      ],
+      "answerId": "c",
+      "explanation": "The number $2$ is prime, and it is even. Every other even number greater than $2$ has $2$ as an extra factor, so it is composite. The number $9$ has factors $1$, $3$, and $9$, so $9$ is composite. Choice $a$ is false: $1$ is not prime, because a prime must have exactly two different factors. Choice $b$ is false: $0$ is even, because $2$ is a factor of $0$ and $0 = 2 \\times 0$. Choice $d$ is false: $9$ and $15$ are odd and composite."
+    },
+    {
+      "id": "polygons-q3",
+      "lessonId": "polygons",
+      "lessonTitle": "Polygons and Quadrilaterals",
+      "unitId": "geometry",
+      "difficulty": "easy",
+      "prompt": "A regular polygon has 9 sides. What is the measure of one exterior angle?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$40^\\circ$"
+        },
+        {
+          "id": "b",
+          "text": "$140^\\circ$"
+        },
+        {
+          "id": "c",
+          "text": "$20^\\circ$"
+        },
+        {
+          "id": "d",
+          "text": "$45^\\circ$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "The exterior angles of any polygon add to $360^\\circ$. A regular 9-gon has equal exterior angles, so each one is $\\frac{360^\\circ}{9} = 40^\\circ$. The choice $140^\\circ$ is one interior angle, because $180^\\circ - 40^\\circ = 140^\\circ$. The choice $20^\\circ$ halves the exterior angle. The choice $45^\\circ$ would be the exterior angle of a regular octagon."
+    },
+    {
+      "id": "place-value-q6",
+      "lessonId": "place-value",
+      "lessonTitle": "Digits, Place Value, and the Equals Sign",
+      "unitId": "number-sense",
+      "difficulty": "medium",
+      "prompt": "A library has $8{,}305$ books. Which sum shows the value of each nonzero digit in $8{,}305$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$8 + 3 + 0 + 5$"
+        },
+        {
+          "id": "b",
+          "text": "$800 + 30 + 5$"
+        },
+        {
+          "id": "c",
+          "text": "$8{,}000 + 300 + 5$"
+        },
+        {
+          "id": "d",
+          "text": "$8{,}000 + 30 + 5$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "In $8{,}305$, the $8$ is in the thousands place, so its value is $8{,}000$. The $3$ is in the hundreds place, so its value is $300$. The $0$ is in the tens place, so its value is $0$. The $5$ is in the ones place, so its value is $5$. The nonzero values add as $8{,}000 + 300 + 5$. Check: $8{,}000 + 300 + 0 + 5 = 8{,}305$. Choice $a$ adds the digits with no place values. Choice $b$ treats $8$ as hundreds and $3$ as tens. Choice $d$ treats the $3$ as tens instead of hundreds."
+    },
+    {
+      "id": "triangles-q4",
+      "lessonId": "triangles",
+      "lessonTitle": "Triangles and the Pythagorean theorem",
+      "unitId": "geometry",
+      "difficulty": "medium",
+      "prompt": "A right triangle has legs $5$ and $12$. What is the hypotenuse?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$13$"
+        },
+        {
+          "id": "b",
+          "text": "$17$"
+        },
+        {
+          "id": "c",
+          "text": "$\\sqrt{17}$"
+        },
+        {
+          "id": "d",
+          "text": "$60$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "The Pythagorean theorem says $5^2 + 12^2 = c^2$. $25 + 144 = 169$, and $\\sqrt{169} = 13$. This is the $5$-$12$-$13$ triple. Choice $b$ adds the legs. Choice $c$ takes a square root too early. Choice $d$ multiplies the legs."
+    },
+    {
+      "id": "parallel-lines-q2",
+      "lessonId": "parallel-lines",
+      "lessonTitle": "Parallel lines",
+      "unitId": "geometry",
+      "difficulty": "easy",
+      "prompt": "A transversal is which of the following?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "A line that never meets another line"
+        },
+        {
+          "id": "b",
+          "text": "A line that crosses two or more other lines"
+        },
+        {
+          "id": "c",
+          "text": "A ray that forms a right angle"
+        },
+        {
+          "id": "d",
+          "text": "The mark $\\parallel$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "A transversal is a line that crosses two or more other lines. The mark $\\parallel$ means parallel. A line that never meets another line in the same plane is parallel to it, not a transversal of it."
+    },
+    {
+      "id": "probability-q6",
+      "lessonId": "probability",
+      "lessonTitle": "Probability",
+      "unitId": "data-probability",
+      "difficulty": "medium",
+      "prompt": "A bag holds 4 green marbles, 3 yellow marbles, and 5 purple marbles. One marble is drawn. Each marble is equally likely. What is the probability that the marble is not purple?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{5}{12}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{7}{12}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{4}{12}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{3}{7}$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The bag has $4 + 3 + 5 = 12$ marbles. Purple is 5 out of 12, so not purple is $1 - \\frac{5}{12} = \\frac{7}{12}$. Check by counting: green and yellow together are $4 + 3 = 7$ marbles out of 12. The choice $\\frac{5}{12}$ is the probability of purple. The choice $\\frac{4}{12}$ is only green. The choice $\\frac{3}{7}$ uses yellow over the non-purple marbles."
+    },
+    {
+      "id": "properties-q11",
+      "lessonId": "properties",
+      "lessonTitle": "Properties of Addition and Multiplication",
+      "unitId": "number-sense",
+      "difficulty": "hard",
+      "prompt": "Compute $7 \\times 48$ by breaking $48$ apart.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$336$"
+        },
+        {
+          "id": "b",
+          "text": "$286$"
+        },
+        {
+          "id": "c",
+          "text": "$384$"
+        },
+        {
+          "id": "d",
+          "text": "$56$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "Break $48$ into $50 - 2$. The distributive property says $7 \\times (50 - 2) = 7 \\times 50 - 7 \\times 2 = 350 - 14 = 336$. Check: $7 \\times 48 = 7 \\times 40 + 7 \\times 8 = 280 + 56 = 336$. The choice $384$ forgets to subtract and instead adds $350 + 14$."
+    },
+    {
+      "id": "add-subtract-fractions-q6",
+      "lessonId": "add-subtract-fractions",
+      "lessonTitle": "Adding and Subtracting Fractions",
+      "unitId": "fractions-decimals",
+      "difficulty": "medium",
+      "prompt": "Lila walked $\\frac{2}{5}$ of a mile in the morning and $\\frac{1}{4}$ of a mile in the afternoon. How far did she walk in all?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{3}{9}$ of a mile"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{3}{20}$ of a mile"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{13}{20}$ of a mile"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{8}{9}$ of a mile"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Add $\\frac{2}{5} + \\frac{1}{4}$. The least common denominator of $5$ and $4$ is $20$. Rewrite: $\\frac{2}{5} = \\frac{8}{20}$ and $\\frac{1}{4} = \\frac{5}{20}$. Add: $\\frac{8}{20} + \\frac{5}{20} = \\frac{13}{20}$. Choice $a$ adds numerators and adds denominators. Choice $b$ multiplies the fractions. Choice $d$ rewrites with a common denominator of $20$ incorrectly as $\\frac{8}{9}$."
+    },
+    {
+      "id": "mean-median-mode-q9",
+      "lessonId": "mean-median-mode",
+      "lessonTitle": "Mean, Median, Mode, and Range",
+      "unitId": "data-probability",
+      "difficulty": "easy",
+      "prompt": "What is the mean of $6$, $8$, and $10$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$8$"
+        },
+        {
+          "id": "b",
+          "text": "$24$"
+        },
+        {
+          "id": "c",
+          "text": "$6$"
+        },
+        {
+          "id": "d",
+          "text": "$10$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "The mean is the sum divided by how many numbers there are. $6 + 8 + 10 = 24$, and $24 \\div 3 = 8$. The choice $24$ is the sum, not the mean."
+    },
+    {
+      "id": "graphs-q2",
+      "lessonId": "graphs",
+      "lessonTitle": "Graphs",
+      "unitId": "data-probability",
+      "difficulty": "easy",
+      "prompt": "Why do the bars of a histogram touch?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "The categories are favorite colors."
+        },
+        {
+          "id": "b",
+          "text": "The graph shows change over time."
+        },
+        {
+          "id": "c",
+          "text": "The numerical intervals touch."
+        },
+        {
+          "id": "d",
+          "text": "Every histogram is a circle graph."
+        }
+      ],
+      "answerId": "c",
+      "explanation": "A histogram is a bar graph for numerical data that has been grouped into intervals. The bars touch because the intervals touch. Favorite colors are categories, which belong on a bar graph with gaps. Change over time belongs on a line graph. A histogram is not a circle graph."
+    },
+    {
+      "id": "units-conversions-q12",
+      "lessonId": "units-conversions",
+      "lessonTitle": "Units of measure and conversions",
+      "unitId": "ratios-percent",
+      "difficulty": "hard",
+      "prompt": "A board is $2$ yards $1$ foot long. A second board is $18$ inches long. What is the total length in inches?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$21$ inches"
+        },
+        {
+          "id": "b",
+          "text": "$84$ inches"
+        },
+        {
+          "id": "c",
+          "text": "$102$ inches"
+        },
+        {
+          "id": "d",
+          "text": "$96$ inches"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Convert to inches. $1$ yard $= 36$ inches, so $2$ yards $= 72$ inches. $1$ foot $= 12$ inches, so the first board is $72 + 12 = 84$ inches. Add the second board: $84 + 18 = 102$ inches. Adding $2 + 1 + 18 = 21$ mixes units. $84$ inches is only the first board."
+    },
+    {
+      "id": "fractions-q6",
+      "lessonId": "fractions",
+      "lessonTitle": "Fractions",
+      "unitId": "fractions-decimals",
+      "difficulty": "medium",
+      "prompt": "A pizza is cut into $8$ equal slices. Jordan eats $3$ slices. What fraction of the pizza is left?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{3}{8}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{5}{8}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{3}{5}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{8}{3}$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The whole pizza is $8$ equal pieces, so the denominator is $8$. Jordan eats $3$ pieces, so $8 - 3 = 5$ pieces are left. The fraction left is $\\frac{5}{8}$. Choice $a$ is the fraction eaten. Choice $c$ uses the leftover pieces as the denominator. Choice $d$ swaps numerator and denominator of the eaten fraction."
+    },
+    {
+      "id": "add-subtract-integers-q6",
+      "lessonId": "add-subtract-integers",
+      "lessonTitle": "Adding and subtracting integers",
+      "unitId": "integers",
+      "difficulty": "medium",
+      "prompt": "On the number line, start at $-4$ and add $-6$. Where do you land?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$2$"
+        },
+        {
+          "id": "b",
+          "text": "$-2$"
+        },
+        {
+          "id": "c",
+          "text": "$10$"
+        },
+        {
+          "id": "d",
+          "text": "$-10$"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "Adding a negative number moves left. Start at $-4$ and move $6$ units to the left. You land on $-10$. Same signs: $4 + 6 = 10$, and the sum keeps the negative sign."
+    },
+    {
+      "id": "circles-q2",
+      "lessonId": "circles",
+      "lessonTitle": "Circles",
+      "unitId": "geometry",
+      "difficulty": "easy",
+      "prompt": "A circle has diameter 10. What is the circumference?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$10\\pi$"
+        },
+        {
+          "id": "b",
+          "text": "$20\\pi$"
+        },
+        {
+          "id": "c",
+          "text": "$25\\pi$"
+        },
+        {
+          "id": "d",
+          "text": "$5\\pi$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "Circumference is $C = \\pi d$. The diameter is 10, so $C = 10\\pi$. The choice $20\\pi$ uses $2\\pi d$ and doubles twice. The choice $25\\pi$ is the area of a circle with radius 5. The choice $5\\pi$ uses the radius in $\\pi d$."
+    },
+    {
+      "id": "multiply-divide-fractions-q4",
+      "lessonId": "multiply-divide-fractions",
+      "lessonTitle": "Multiplying and Dividing Fractions",
+      "unitId": "fractions-decimals",
+      "difficulty": "medium",
+      "prompt": "Compute $\\frac{3}{8} \\times \\frac{4}{9}$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{12}{72}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{1}{6}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{7}{17}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{27}{32}$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Multiply: $\\frac{3}{8} \\times \\frac{4}{9} = \\frac{12}{72}$. Factor $12 = 2 \\times 2 \\times 3$ and $72 = 2 \\times 2 \\times 2 \\times 3 \\times 3$. Cut two $2$s and one $3$. The top keeps $1$. The bottom keeps $2 \\times 3 = 6$. So the product is $\\frac{1}{6}$. You can also cancel first: cut a $3$ from $3$ and $9$, and cut a $4$ from $4$ and $8$, leaving $\\frac{1}{2} \\times \\frac{1}{3} = \\frac{1}{6}$. Choice $a$ stops before simplifying. Choice $c$ adds. Choice $d$ divides $\\frac{3}{8}$ by $\\frac{4}{9}$."
+    },
+    {
+      "id": "order-of-operations-q12",
+      "lessonId": "order-of-operations",
+      "lessonTitle": "The Order of Operations",
+      "unitId": "number-sense",
+      "difficulty": "hard",
+      "prompt": "A student computes $20 - 8 \\div 2$ as $(20 - 8) \\div 2 = 6$. What is the correct value, and why?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$6$, because subtraction always comes first."
+        },
+        {
+          "id": "b",
+          "text": "$16$, because division is done before subtraction: first $\\frac{8}{2} = 4$, then $20 - 4 = 16$."
+        },
+        {
+          "id": "c",
+          "text": "$12$, because $20 - 8 = 12$."
+        },
+        {
+          "id": "d",
+          "text": "$4$, because $8 \\div 2 = 4$ and the $20$ is ignored."
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Division is done before subtraction. First $\\frac{8}{2} = 4$, then $20 - 4 = 16$. The student treated the expression as if parentheses were written around $20 - 8$. No such parentheses are present, so subtraction does not come first."
+    },
+    {
+      "id": "points-lines-angles-q4",
+      "lessonId": "points-lines-angles",
+      "lessonTitle": "Points, lines, and angles",
+      "unitId": "geometry",
+      "difficulty": "medium",
+      "prompt": "Two lines cross. One angle measures $112^\\circ$. What is the measure of an adjacent angle?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$112^\\circ$"
+        },
+        {
+          "id": "b",
+          "text": "$68^\\circ$"
+        },
+        {
+          "id": "c",
+          "text": "$78^\\circ$"
+        },
+        {
+          "id": "d",
+          "text": "$22^\\circ$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Adjacent angles at a crossing form a linear pair, so they are supplementary: $180 - 112 = 68^\\circ$. The vertical angle opposite $112^\\circ$ is also $112^\\circ$, but an adjacent angle is not the vertical angle. The measure $78^\\circ$ comes from $180 - 112$ computed as $190 - 112$ or from subtracting from $90$ incorrectly as $90 - 12$."
+    },
+    {
+      "id": "systems-q11",
+      "lessonId": "systems",
+      "lessonTitle": "Two equations at once",
+      "unitId": "algebra",
+      "difficulty": "hard",
+      "prompt": "Solve the system $y = 2x + 1$ and $y = -x + 7$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$(2, 5)$"
+        },
+        {
+          "id": "b",
+          "text": "$(3, 4)$"
+        },
+        {
+          "id": "c",
+          "text": "$(1, 3)$"
+        },
+        {
+          "id": "d",
+          "text": "$(2, 4)$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "Set the right-hand sides equal: $2x + 1 = -x + 7$. Add $x$: $3x + 1 = 7$. Subtract $1$: $3x = 6$. Divide by $3$: $x = 2$. Then $y = 2 \\times 2 + 1 = 5$. Check: $-2 + 7 = 5$. The pair is $(2, 5)$."
+    }
+  ]
+}

@@ -360,12 +360,6 @@ private fun PracticeTab(
         }
     }
     val answeredCorrect = checked && selected == current.answerId
-    LaunchedEffect(answeredCorrect, current.id) {
-        if (answeredCorrect) {
-            delay(1400)
-            goToNextQuestion()
-        }
-    }
     Column(
         modifier = Modifier
             .fillMaxSize()
@@ -451,7 +445,7 @@ private fun PracticeTab(
                 enabled = selected != null && selected != firstWrongId,
                 modifier = Modifier.fillMaxWidth(),
             )
-        } else if (!answeredCorrect) {
+        } else {
             SummitButton(
                 text = if (index == exercises.lastIndex) "See results" else "Next question",
                 onClick = { goToNextQuestion() },

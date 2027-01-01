@@ -489,7 +489,7 @@ private fun QuestionSession(
                         selected = answers[index]
                     }
                 },
-                enabled = selected != null || timedSeconds != null,
+                enabled = selected != null,
                 modifier = Modifier.fillMaxWidth(),
             )
             if (reviewing) {

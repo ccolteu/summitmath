@@ -159,15 +159,15 @@ fun HomeScreen(
             SummitCard {
                 Text("Today", style = MaterialTheme.typography.titleLarge)
                 SpacerH(8)
-                Text("Daily goal: $DAILY_GOAL questions")
-                SpacerH(6)
-                Text("Answered today: $todayCount")
+                if (todayCount >= DAILY_GOAL) {
+                    Text("$todayCount answered · goal reached")
+                } else {
+                    Text("Daily goal: $DAILY_GOAL questions")
+                    SpacerH(6)
+                    Text("Answered today: $todayCount")
+                }
                 SpacerH(10)
                 ProgressBar(goalProgress)
-                if (todayCount >= DAILY_GOAL) {
-                    SpacerH(8)
-                    Text("Goal reached", color = Navy)
-                }
                 SpacerH(10)
                 Text(
                     if (progress.streakDays > 0 && todayCount > 0) {
@@ -216,20 +216,28 @@ fun HomeScreen(
             SummitCard(onClick = onOpenWarmup) {
                 Text("Warm-up", style = MaterialTheme.typography.titleMedium)
                 Text(
-                    if (progress.missed.isNotEmpty()) "5 questions from recent misses" else "5 questions to start",
+                    if (progress.missed.isNotEmpty()) "From recent misses" else "A short set to start",
                     color = Muted,
                 )
             }
         }
         item {
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp), modifier = Modifier.fillMaxWidth()) {
+                val lastQuiz = progress.lastSets["all"]
+                val lastTest = progress.tests.firstOrNull()
                 SummitCard(modifier = Modifier.weight(1f), onClick = onOpenPractice) {
                     Text("Quiz", style = MaterialTheme.typography.titleMedium)
-                    Text("12 questions", color = Muted)
+                    Text(
+                        if (lastQuiz != null) "Last score: ${lastQuiz.score}/${lastQuiz.total}" else "12 questions",
+                        color = Muted,
+                    )
                 }
                 SummitCard(modifier = Modifier.weight(1f), onClick = onOpenTest) {
                     Text("Timed test", style = MaterialTheme.typography.titleMedium)
-                    Text("34 questions · 45 min", color = Muted)
+                    Text(
+                        if (lastTest != null) "Last score: ${lastTest.score}/${lastTest.total}" else "34 questions · 45 min",
+                        color = Muted,
+                    )
                 }
             }
         }

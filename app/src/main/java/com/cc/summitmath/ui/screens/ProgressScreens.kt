@@ -40,7 +40,6 @@ import com.cc.summitmath.progress.dailyCountToday
 import com.cc.summitmath.progress.daysPracticedThisWeek
 import com.cc.summitmath.progress.thisWeekDays
 import com.cc.summitmath.progress.lessonCompletion
-import com.cc.summitmath.progress.lessonStarted
 import com.cc.summitmath.progress.nextBadgeLine
 import com.cc.summitmath.progress.practiceReady
 import com.cc.summitmath.progress.practicedOn
@@ -215,8 +214,7 @@ fun ParentScreen(
             return
         }
 
-        val started = loaded.lessons.count { lessonStarted(progress.lessons[it.id]) }
-        val ready = loaded.lessons.count { practiceReady(progress.lessons[it.id]) }
+        val lessonsDone = loaded.lessons.count { lessonCompletion(progress.lessons[it.id]) >= 1f }
         val missTopics = progress.missed
             .groupBy { it.lessonId }
             .map { (lessonId, misses) ->
@@ -257,10 +255,10 @@ fun ParentScreen(
                     Text("Lessons", style = MaterialTheme.typography.titleLarge)
                     SpacerH(10)
                     TwoStats(
-                        "Started",
-                        "$started / ${loaded.lessons.size}",
-                        "9/12 or better",
-                        ready.toString(),
+                        "Lessons done",
+                        "$lessonsDone / ${loaded.lessons.size}",
+                        "Lessons left",
+                        "${loaded.lessons.size - lessonsDone}",
                     )
                 }
             }

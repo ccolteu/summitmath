@@ -344,6 +344,28 @@ private fun PracticeTab(
     }
 
     val current = exercise ?: return
+    fun goToNextQuestion() {
+        if (index == exercises.lastIndex) {
+            if (retryIds == null) {
+                viewModel.recordPractice(lesson.id, score, exercises.size)
+            }
+            finishedSeconds = ((System.currentTimeMillis() - startedAt) / 1000).toInt()
+            finished = true
+        } else {
+            index += 1
+            selected = null
+            checked = false
+            attempts = 0
+            firstWrongId = null
+        }
+    }
+    val answeredCorrect = checked && selected == current.answerId
+    LaunchedEffect(answeredCorrect, current.id) {
+        if (answeredCorrect) {
+            delay(1400)
+            goToNextQuestion()
+        }
+    }
     Column(
         modifier = Modifier
             .fillMaxSize()
@@ -385,7 +407,6 @@ private fun PracticeTab(
                 )
             }
         }
-        val answeredCorrect = checked && selected == current.answerId
         CorrectCelebration(visible = rememberShortCelebration(if (answeredCorrect) current.id else null))
         if (attempts > 0) {
             val correct = selected == current.answerId
@@ -430,24 +451,10 @@ private fun PracticeTab(
                 enabled = selected != null && selected != firstWrongId,
                 modifier = Modifier.fillMaxWidth(),
             )
-        } else {
+        } else if (!answeredCorrect) {
             SummitButton(
                 text = if (index == exercises.lastIndex) "See results" else "Next question",
-                onClick = {
-                    if (index == exercises.lastIndex) {
-                        if (retryIds == null) {
-                            viewModel.recordPractice(lesson.id, score, exercises.size)
-                        }
-                        finishedSeconds = ((System.currentTimeMillis() - startedAt) / 1000).toInt()
-                        finished = true
-                    } else {
-                        index += 1
-                        selected = null
-                        checked = false
-                        attempts = 0
-                        firstWrongId = null
-                    }
-                },
+                onClick = { goToNextQuestion() },
                 modifier = Modifier.fillMaxWidth(),
             )
         }

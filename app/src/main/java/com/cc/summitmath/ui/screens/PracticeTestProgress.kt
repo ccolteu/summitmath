@@ -150,7 +150,7 @@ fun PracticeSessionScreen(
             else -> QuestionSession(
                 items = items!!,
                 timedSeconds = null,
-                setLabel = if (unitId == "warmup") "${items!!.size} questions" else null,
+                setLabel = null,
                 onAnswer = { item, correct ->
                     viewModel.recordAnswer(item.lessonId, item.exercise.id, correct)
                 },

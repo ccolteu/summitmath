@@ -10,6 +10,7 @@ import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -57,7 +58,12 @@ fun ProfileScreen(
     val cleaned = name.trim()
     val selectedUnlocked = avatarUnlocked(avatarId, course, progress)
 
-    Column(Modifier.fillMaxSize().background(Cream)) {
+    Column(
+        Modifier
+            .fillMaxSize()
+            .background(Cream)
+            .then(if (firstRun) Modifier.navigationBarsPadding() else Modifier),
+    ) {
         TopAppBar(
             title = { Text(if (firstRun) "Welcome" else "Your name") },
             navigationIcon = {

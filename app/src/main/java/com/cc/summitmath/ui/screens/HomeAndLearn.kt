@@ -2,11 +2,14 @@ package com.cc.summitmath.ui.screens
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -33,11 +36,13 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.cc.summitmath.progress.DAILY_GOAL
 import com.cc.summitmath.content.weekYearLabel
+import com.cc.summitmath.progress.currentDisplayWeekYear
 import com.cc.summitmath.progress.dailyCountToday
 import com.cc.summitmath.progress.lessonsLeftInUnit
 import com.cc.summitmath.progress.daysPracticedThisWeek
 import com.cc.summitmath.progress.freezeUsedThisWeek
 import com.cc.summitmath.progress.thisWeekDays
+import com.cc.summitmath.progress.weeklyTestCountdownLine
 import com.cc.summitmath.progress.lessonCompletion
 import com.cc.summitmath.progress.practicedOn
 import com.cc.summitmath.ui.SummitViewModel
@@ -158,6 +163,30 @@ fun HomeScreen(
             }
         }
         item {
+            val lastTest = progress.tests.firstOrNull()
+            val weekLabel = weeklyTest?.weekYearLabel() ?: currentDisplayWeekYear().let { (week, year) ->
+                "Week $week, $year"
+            }
+            SummitCard(onClick = onOpenTest) {
+                SectionLabel("New test every week")
+                Text("Timed test", style = MaterialTheme.typography.titleLarge)
+                SpacerH(6)
+                Text(weekLabel, color = Navy)
+                SpacerH(6)
+                Text(weeklyTestCountdownLine(), color = Muted)
+                if (lastTest != null) {
+                    SpacerH(6)
+                    Text("Last score: ${lastTest.score}/${lastTest.total}", color = Muted)
+                }
+                SpacerH(12)
+                SummitButton(
+                    text = "Start test",
+                    onClick = onOpenTest,
+                    modifier = Modifier.fillMaxWidth(),
+                )
+            }
+        }
+        item {
             SummitCard {
                 Text("Today", style = MaterialTheme.typography.titleLarge)
                 SpacerH(8)
@@ -215,36 +244,36 @@ fun HomeScreen(
             }
         }
         item {
-            SummitCard(onClick = onOpenWarmup) {
-                Text("Warm-up", style = MaterialTheme.typography.titleMedium)
-                Text(
-                    if (progress.missed.isNotEmpty()) "From recent misses" else "A short set to start",
-                    color = Muted,
-                )
-            }
-        }
-        item {
-            Row(horizontalArrangement = Arrangement.spacedBy(12.dp), modifier = Modifier.fillMaxWidth()) {
+            Row(
+                horizontalArrangement = Arrangement.spacedBy(12.dp),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(IntrinsicSize.Min),
+            ) {
                 val lastQuiz = progress.lastSets["all"]
-                val lastTest = progress.tests.firstOrNull()
-                SummitCard(modifier = Modifier.weight(1f), onClick = onOpenPractice) {
+                SummitCard(
+                    modifier = Modifier
+                        .weight(1f)
+                        .fillMaxHeight(),
+                    onClick = onOpenWarmup,
+                ) {
+                    Text("Warm-up", style = MaterialTheme.typography.titleMedium)
+                    Text(
+                        if (progress.missed.isNotEmpty()) "From recent misses" else "A short set to start",
+                        color = Muted,
+                    )
+                }
+                SummitCard(
+                    modifier = Modifier
+                        .weight(1f)
+                        .fillMaxHeight(),
+                    onClick = onOpenPractice,
+                ) {
                     Text("Quiz", style = MaterialTheme.typography.titleMedium)
                     Text(
                         if (lastQuiz != null) "Last score: ${lastQuiz.score}/${lastQuiz.total}" else "12 questions",
                         color = Muted,
                     )
-                }
-                SummitCard(modifier = Modifier.weight(1f), onClick = onOpenTest) {
-                    Text("Timed test", style = MaterialTheme.typography.titleMedium)
-                    val weekLabel = weeklyTest?.weekYearLabel()
-                    Text(
-                        weekLabel
-                            ?: if (lastTest != null) "Last score: ${lastTest.score}/${lastTest.total}" else "34 questions · 45 min",
-                        color = Muted,
-                    )
-                    if (weekLabel != null && lastTest != null) {
-                        Text("Last score: ${lastTest.score}/${lastTest.total}", color = Muted)
-                    }
                 }
             }
         }

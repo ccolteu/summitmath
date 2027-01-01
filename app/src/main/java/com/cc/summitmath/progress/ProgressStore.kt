@@ -9,6 +9,9 @@ import kotlinx.coroutines.flow.map
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
 import java.text.SimpleDateFormat
+import java.time.DayOfWeek
+import java.time.LocalDate
+import java.time.temporal.ChronoUnit
 import java.util.Calendar
 import java.util.Locale
 
@@ -238,6 +241,31 @@ fun thisWeekDays(): List<Pair<String, String>> {
         val day = stamp.format(calendar.time) to label.format(calendar.time)
         calendar.add(Calendar.DAY_OF_YEAR, 1)
         day
+    }
+}
+
+fun sundayOnOrBefore(day: LocalDate): LocalDate {
+    val daysFromSunday = day.dayOfWeek.value % 7
+    return day.minusDays(daysFromSunday.toLong())
+}
+
+fun currentDisplayWeekYear(today: LocalDate = LocalDate.now()): Pair<Int, Int> {
+    val start = sundayOnOrBefore(today)
+    val year = start.plusDays(6).year
+    val week1Start = sundayOnOrBefore(LocalDate.of(year, 1, 1))
+    val week = ChronoUnit.WEEKS.between(week1Start, start).toInt() + 1
+    return week to year
+}
+
+fun weeklyTestCountdownLine(today: LocalDate = LocalDate.now()): String {
+    return when (today.dayOfWeek) {
+        DayOfWeek.SUNDAY -> "New test this week · 6 days left · Next test Sunday"
+        DayOfWeek.SATURDAY -> "Last day for this test · New test tomorrow"
+        else -> {
+            val daysLeft = DayOfWeek.SATURDAY.value - today.dayOfWeek.value
+            val unit = if (daysLeft == 1) "day" else "days"
+            "$daysLeft $unit left · Next test Sunday"
+        }
     }
 }
 

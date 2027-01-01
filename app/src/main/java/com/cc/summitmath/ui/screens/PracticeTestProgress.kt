@@ -37,6 +37,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.cc.summitmath.content.PracticeItem
 import com.cc.summitmath.content.weekYearLabel
+import com.cc.summitmath.progress.weeklyTestCountdownLine
 import com.cc.summitmath.ui.SummitViewModel
 import com.cc.summitmath.ui.components.DifficultyChip
 import com.cc.summitmath.ui.components.ScoreCard
@@ -197,6 +198,8 @@ fun TestScreen(
                         SpacerH(8)
                         Text(label, color = Navy)
                     }
+                    SpacerH(8)
+                    Text(weeklyTestCountdownLine(), color = Muted)
                     SpacerH(8)
                     Text("$questionCount questions · $minutes minutes · 4 choices each", color = Muted)
                     SpacerH(8)

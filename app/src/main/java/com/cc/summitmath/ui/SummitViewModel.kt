@@ -8,6 +8,9 @@ import com.cc.summitmath.content.ContentRepository
 import com.cc.summitmath.content.Course
 import com.cc.summitmath.content.Lesson
 import com.cc.summitmath.content.PracticeItem
+import com.cc.summitmath.content.WeeklyTest
+import com.cc.summitmath.content.WeeklyTestStore
+import com.cc.summitmath.content.toPracticeItems
 import com.cc.summitmath.progress.CourseProgress
 import com.cc.summitmath.progress.ProgressStore
 import com.cc.summitmath.ui.components.difficultyRank
@@ -19,7 +22,9 @@ import kotlinx.coroutines.launch
 
 class SummitViewModel(application: Application) : AndroidViewModel(application) {
     private val repository = ContentRepository(application)
+    private val weeklyTestStore = WeeklyTestStore(application)
     private val progressStore = ProgressStore(application)
+    val weeklyTest = MutableStateFlow(weeklyTestStore.cached())
 
     val catalog = MutableStateFlow<Catalog?>(null)
     val course = MutableStateFlow<Course?>(null)
@@ -71,6 +76,21 @@ class SummitViewModel(application: Application) : AndroidViewModel(application) 
     suspend fun practiceItems(): List<PracticeItem> {
         val courseId = course.value?.id ?: "math"
         return repository.loadPracticeItems(courseId)
+    }
+
+    suspend fun refreshWeeklyTest(): WeeklyTest? {
+        val loaded = weeklyTestStore.load()
+        weeklyTest.value = loaded
+        return loaded
+    }
+
+    suspend fun timedTestItems(): List<PracticeItem> {
+        val weekly = refreshWeeklyTest()
+        if (weekly != null) {
+            return weekly.toPracticeItems(courseId())
+        }
+        val questionCount = course.value?.testInfo?.questions ?: 34
+        return practiceItems().shuffled().take(questionCount)
     }
 
     fun markVisit(lessonId: String) {

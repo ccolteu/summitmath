@@ -174,8 +174,13 @@ fun TestScreen(
 ) {
     val course by viewModel.course.collectAsState()
     val progress by viewModel.progress.collectAsState()
-    val minutes = course?.testInfo?.minutes ?: 45
-    val questionCount = course?.testInfo?.questions ?: 34
+    val weeklyTest by viewModel.weeklyTest.collectAsState()
+    val minutes = weeklyTest?.minutes ?: course?.testInfo?.minutes ?: 45
+    val questionCount = weeklyTest?.questions?.size ?: course?.testInfo?.questions ?: 34
+
+    LaunchedEffect(Unit) {
+        viewModel.refreshWeeklyTest()
+    }
 
     Column(Modifier.fillMaxSize()) {
         TopAppBar(
@@ -189,6 +194,10 @@ fun TestScreen(
                     Text("Timed practice", style = MaterialTheme.typography.titleLarge)
                     SpacerH(8)
                     Text("$questionCount questions · $minutes minutes · 4 choices each", color = Muted)
+                    if (weeklyTest != null) {
+                        SpacerH(6)
+                        Text("This week's test", color = Navy)
+                    }
                     SpacerH(8)
                     Text("Work at a steady pace. There is no penalty for guessing, so answer every question.")
                     if (last != null) {
@@ -224,14 +233,13 @@ fun TestRunScreen(
 ) {
     val course by viewModel.course.collectAsState()
     val progress by viewModel.progress.collectAsState()
+    val weeklyTest by viewModel.weeklyTest.collectAsState()
     val previousTest = remember { progress.tests.firstOrNull() }
     var items by remember { mutableStateOf<List<PracticeItem>?>(null) }
-    val minutes = course?.testInfo?.minutes ?: 45
-    val questionCount = course?.testInfo?.questions ?: 34
+    val minutes = weeklyTest?.minutes ?: course?.testInfo?.minutes ?: 45
 
     LaunchedEffect(Unit) {
-        val all = viewModel.practiceItems().shuffled()
-        items = all.take(questionCount).ifEmpty { all }
+        items = viewModel.timedTestItems()
     }
 
     Column(Modifier.fillMaxSize()) {

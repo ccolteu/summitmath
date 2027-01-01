@@ -169,7 +169,7 @@ private fun DrawScope.inkLine(
     activeGeoScene?.addStroke(start, end)
 }
 
-private fun segmentHitsBox(a: Offset, b: Offset, box: FigureLabelBox, pad: Float): Boolean {
+internal fun segmentHitsBox(a: Offset, b: Offset, box: FigureLabelBox, pad: Float): Boolean {
     val left = box.left - pad
     val top = box.top - pad
     val right = box.right + pad
@@ -1040,7 +1040,7 @@ private fun DrawScope.drawTicks(a: Offset, b: Offset, count: Int, color: Color) 
     }
 }
 
-private fun DrawScope.drawRightAngleMark(v: Offset, p1: Offset, p2: Offset, color: Color) {
+internal fun DrawScope.drawRightAngleMark(v: Offset, p1: Offset, p2: Offset, color: Color) {
     val u1 = unit(v, p1)
     val u2 = unit(v, p2)
     val s = 16f

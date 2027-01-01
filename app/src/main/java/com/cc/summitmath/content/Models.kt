@@ -114,6 +114,7 @@ data class Figure(
     val points: List<FigurePoint> = emptyList(),
     val lines: List<FigureLine> = emptyList(),
     val segments: List<FigureSegment> = emptyList(),
+    val rightAngles: List<FigureRightAngle> = emptyList(),
     val riseRun: FigureRiseRun? = null,
     val verticalGuides: List<Double> = emptyList(),
     val numberLine: FigureNumberLine? = null,
@@ -149,6 +150,16 @@ data class FigureSegment(
     val y2: Double,
     val dashed: Boolean = false,
     val color: String? = null,
+)
+
+@Serializable
+data class FigureRightAngle(
+    val x: Double,
+    val y: Double,
+    val x1: Double,
+    val y1: Double,
+    val x2: Double,
+    val y2: Double,
 )
 
 @Serializable

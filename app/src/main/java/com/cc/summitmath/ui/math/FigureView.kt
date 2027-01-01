@@ -37,6 +37,7 @@ import com.cc.summitmath.ui.theme.Teal
 import kotlin.math.abs
 import kotlin.math.ceil
 import kotlin.math.floor
+import kotlin.math.hypot
 import kotlin.math.min
 
 @Composable
@@ -102,6 +103,14 @@ private fun CoordinateCanvas(figure: Figure) {
                 pathEffect = if (segment.dashed) PathEffect.dashPathEffect(floatArrayOf(10f, 8f)) else null,
             )
         }
+        figure.rightAngles.forEach { mark ->
+            drawRightAngleMark(
+                plot.toScreen(mark.x, mark.y),
+                plot.toScreen(mark.x1, mark.y1),
+                plot.toScreen(mark.x2, mark.y2),
+                Coral,
+            )
+        }
         figure.riseRun?.let { rise ->
             val start = plot.toScreen(rise.x1, rise.y1)
             val corner = plot.toScreen(rise.x2, rise.y1)
@@ -124,16 +133,20 @@ private fun CoordinateCanvas(figure: Figure) {
             drawLabel("run", Offset((start.x + corner.x) / 2f, start.y + 28f), Coral, clamp = true)
             drawLabel("rise", Offset(corner.x + 28f, (corner.y + end.y) / 2f), Teal, clamp = true)
         }
+        val occupied = mutableListOf<FigureLabelBox>()
+        val strokes = coordinateLabelStrokes(figure, plot)
         figure.points.forEach { point ->
             val pos = plot.toScreen(point.x, point.y)
             if (!point.label.isNullOrBlank()) {
+                val placed = placeCoordinatePointLabel(point.label, pos, strokes, occupied)
                 drawLabel(
                     point.label,
-                    Offset(pos.x + 16f, pos.y - 18f),
+                    placed.first,
                     Ink,
-                    align = Paint.Align.LEFT,
+                    align = placed.second,
                     clamp = true,
                 )
+                occupied += measureFigureLabel(point.label, placed.first, placed.second, 26f)
             }
         }
     }
@@ -413,6 +426,80 @@ private fun DrawScope.drawAxes(figure: Figure, plot: PlotMap) {
             drawLine(Ink, Offset(pos.x - 6f, pos.y), Offset(pos.x + 6f, pos.y), 2.5f)
         }
     }
+}
+
+private fun coordinateLabelStrokes(figure: Figure, plot: PlotMap): List<Pair<Offset, Offset>> {
+    val strokes = mutableListOf<Pair<Offset, Offset>>()
+    figure.segments.forEach { segment ->
+        strokes += plot.toScreen(segment.x1, segment.y1) to plot.toScreen(segment.x2, segment.y2)
+    }
+    figure.rightAngles.forEach { mark ->
+        val v = plot.toScreen(mark.x, mark.y)
+        val p1 = plot.toScreen(mark.x1, mark.y1)
+        val p2 = plot.toScreen(mark.x2, mark.y2)
+        val u1 = coordinateUnit(v, p1)
+        val u2 = coordinateUnit(v, p2)
+        val s = 16f
+        val a = Offset(v.x + u1.x * s, v.y + u1.y * s)
+        val b = Offset(v.x + (u1.x + u2.x) * s, v.y + (u1.y + u2.y) * s)
+        val c = Offset(v.x + u2.x * s, v.y + u2.y * s)
+        strokes += a to b
+        strokes += b to c
+    }
+    if (figure.yMin <= 0.0 && figure.yMax >= 0.0) {
+        strokes += plot.toScreen(figure.xMin, 0.0) to plot.toScreen(figure.xMax, 0.0)
+    }
+    if (figure.xMin <= 0.0 && figure.xMax >= 0.0) {
+        strokes += plot.toScreen(0.0, figure.yMin) to plot.toScreen(0.0, figure.yMax)
+    }
+    return strokes
+}
+
+private fun coordinateUnit(from: Offset, to: Offset): Offset {
+    val dx = to.x - from.x
+    val dy = to.y - from.y
+    val len = hypot(dx, dy).coerceAtLeast(1f)
+    return Offset(dx / len, dy / len)
+}
+
+private fun DrawScope.placeCoordinatePointLabel(
+    text: String,
+    pos: Offset,
+    strokes: List<Pair<Offset, Offset>>,
+    occupied: List<FigureLabelBox>,
+): Pair<Offset, Paint.Align> {
+    val candidates = listOf(
+        Offset(pos.x + 16f, pos.y - 18f) to Paint.Align.LEFT,
+        Offset(pos.x + 16f, pos.y + 24f) to Paint.Align.LEFT,
+        Offset(pos.x - 16f, pos.y - 18f) to Paint.Align.RIGHT,
+        Offset(pos.x - 16f, pos.y + 24f) to Paint.Align.RIGHT,
+        Offset(pos.x + 22f, pos.y + 6f) to Paint.Align.LEFT,
+        Offset(pos.x - 22f, pos.y + 6f) to Paint.Align.RIGHT,
+        Offset(pos.x, pos.y - 28f) to Paint.Align.CENTER,
+        Offset(pos.x, pos.y + 34f) to Paint.Align.CENTER,
+        Offset(pos.x + 28f, pos.y - 28f) to Paint.Align.LEFT,
+        Offset(pos.x - 28f, pos.y - 28f) to Paint.Align.RIGHT,
+        Offset(pos.x + 28f, pos.y + 32f) to Paint.Align.LEFT,
+        Offset(pos.x - 28f, pos.y + 32f) to Paint.Align.RIGHT,
+    )
+    var best = candidates.first()
+    var bestScore = Float.POSITIVE_INFINITY
+    candidates.forEach { candidate ->
+        val at = clampFigureLabelAt(text, candidate.first, candidate.second, 26f, size.width, size.height)
+        val box = measureFigureLabel(text, at, candidate.second, 26f)
+        val hitsStroke = strokes.any { segmentHitsBox(it.first, it.second, box, 8f) }
+        val hitsLabel = occupied.any { it.overlaps(box, 6f) }
+        val dist = hypot(at.x - candidate.first.x, at.y - candidate.first.y)
+        val score = (if (hitsStroke) 1000f else 0f) + (if (hitsLabel) 400f else 0f) + dist
+        if (score < bestScore) {
+            bestScore = score
+            best = at to candidate.second
+        }
+        if (!hitsStroke && !hitsLabel && dist < 1f) {
+            return at to candidate.second
+        }
+    }
+    return best
 }
 
 private fun DrawScope.drawAxesLabels(figure: Figure, plot: PlotMap) {

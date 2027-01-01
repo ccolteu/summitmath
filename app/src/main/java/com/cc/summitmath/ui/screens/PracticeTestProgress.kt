@@ -198,6 +198,10 @@ fun TestScreen(
     }
 
     Column(Modifier.fillMaxSize()) {
+        TopAppBar(
+            title = { Text("Timed test") },
+            colors = TopAppBarDefaults.topAppBarColors(containerColor = Cream),
+        )
         LazyColumn(contentPadding = PaddingValues(20.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
             item {
                 ChallengeBanner()
@@ -208,7 +212,7 @@ fun TestScreen(
                     "Week $week, $year"
                 }
                 SummitCard {
-                    Text("Timed test - $weekLabel", style = MaterialTheme.typography.titleLarge)
+                    Text(weekLabel, style = MaterialTheme.typography.titleLarge)
                     SpacerH(8)
                     Text(weeklyTestCountdownLine(), color = Muted)
                     SpacerH(8)

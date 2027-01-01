@@ -188,7 +188,7 @@ fun HomeScreen(
                 SectionLabel("New test every week")
                 ChallengeBanner()
                 SpacerH(12)
-                Text("Timed test - $weekLabel", style = MaterialTheme.typography.titleLarge)
+                Text(weekLabel, style = MaterialTheme.typography.titleLarge)
                 SpacerH(6)
                 Text(weeklyTestCountdownLine(), color = Muted)
                 if (lastTest != null) {

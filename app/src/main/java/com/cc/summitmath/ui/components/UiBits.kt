@@ -18,14 +18,18 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.AutoAwesome
 import androidx.compose.material.icons.outlined.Bolt
+import androidx.compose.material.icons.outlined.EmojiEvents
 import androidx.compose.material.icons.outlined.Face
+import androidx.compose.material.icons.outlined.MilitaryTech
 import androidx.compose.material.icons.outlined.MusicNote
 import androidx.compose.material.icons.outlined.Palette
 import androidx.compose.material.icons.outlined.Pets
 import androidx.compose.material.icons.outlined.RocketLaunch
 import androidx.compose.material.icons.outlined.SportsSoccer
 import androidx.compose.material.icons.outlined.Star
+import androidx.compose.material.icons.outlined.Whatshot
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Icon
@@ -52,7 +56,6 @@ import com.cc.summitmath.ui.theme.Teal
 
 const val PRACTICE_QUESTIONS = 12
 const val PRACTICE_EACH_LEVEL = 4
-const val PRACTICE_SET_LABEL = "12 questions · 4 easy, 4 medium, 4 hard"
 
 @Composable
 fun SummitButton(
@@ -166,14 +169,14 @@ fun DifficultyChip(difficulty: String) {
 }
 
 @Composable
-fun ProgressBar(value: Float, modifier: Modifier = Modifier) {
+fun ProgressBar(value: Float, modifier: Modifier = Modifier, color: Color = Teal) {
     LinearProgressIndicator(
         progress = { value.coerceIn(0f, 1f) },
         modifier = modifier
             .fillMaxWidth()
             .height(8.dp)
             .clip(RoundedCornerShape(999.dp)),
-        color = Teal,
+        color = color,
         trackColor = SoftNavy,
     )
 }
@@ -192,17 +195,17 @@ fun StatPill(label: String, value: String) {
 }
 
 @Composable
-fun NumberBadge(number: Int, done: Boolean) {
+fun NumberBadge(number: Int, done: Boolean, color: Color = Teal, idle: Color = SoftNavy, idleText: Color = Navy) {
     Box(
         modifier = Modifier
             .size(36.dp)
             .clip(CircleShape)
-            .background(if (done) Teal else SoftNavy),
+            .background(if (done) color else idle),
         contentAlignment = Alignment.Center,
     ) {
         Text(
             text = number.toString(),
-            color = if (done) Color.White else Navy,
+            color = if (done) Color.White else idleText,
             style = MaterialTheme.typography.labelLarge,
         )
     }
@@ -281,6 +284,10 @@ val studentAvatars = listOf(
     StudentAvatarOption("music", Icons.Outlined.MusicNote, SoftCoral, Coral),
     StudentAvatarOption("art", Icons.Outlined.Palette, SoftNavy, Navy),
     StudentAvatarOption("face", Icons.Outlined.Face, SoftTeal, Teal),
+    StudentAvatarOption("trophy", Icons.Outlined.EmojiEvents, SoftCoral, Coral),
+    StudentAvatarOption("flame", Icons.Outlined.Whatshot, SoftCoral, Coral),
+    StudentAvatarOption("spark", Icons.Outlined.AutoAwesome, SoftNavy, Navy),
+    StudentAvatarOption("medal", Icons.Outlined.MilitaryTech, SoftTeal, Teal),
 )
 
 fun studentAvatar(id: String): StudentAvatarOption {
@@ -288,20 +295,20 @@ fun studentAvatar(id: String): StudentAvatarOption {
 }
 
 @Composable
-fun StudentAvatar(avatarId: String, size: Int = 52, selected: Boolean = false) {
+fun StudentAvatar(avatarId: String, size: Int = 52, selected: Boolean = false, locked: Boolean = false) {
     val option = studentAvatar(avatarId)
     Box(
         modifier = Modifier
             .size(size.dp)
             .clip(CircleShape)
-            .background(option.background)
+            .background(if (locked) SoftNavy else option.background)
             .border(if (selected) 2.dp else 1.dp, if (selected) Navy else Line, CircleShape),
         contentAlignment = Alignment.Center,
     ) {
         Icon(
             imageVector = option.icon,
             contentDescription = null,
-            tint = option.tint,
+            tint = if (locked) Muted else option.tint,
             modifier = Modifier.size((size * 0.52f).dp),
         )
     }

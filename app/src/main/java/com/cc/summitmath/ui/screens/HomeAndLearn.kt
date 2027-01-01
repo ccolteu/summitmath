@@ -33,14 +33,14 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.cc.summitmath.progress.DAILY_GOAL
 import com.cc.summitmath.progress.dailyCountToday
+import com.cc.summitmath.progress.lessonsLeftInUnit
 import com.cc.summitmath.progress.daysPracticedThisWeek
 import com.cc.summitmath.progress.freezeUsedThisWeek
 import com.cc.summitmath.progress.thisWeekDays
 import com.cc.summitmath.progress.lessonCompletion
-import com.cc.summitmath.progress.lessonStarted
-import com.cc.summitmath.progress.practiceReady
 import com.cc.summitmath.progress.practicedOn
 import com.cc.summitmath.ui.SummitViewModel
+import com.cc.summitmath.ui.components.CoursePathStop
 import com.cc.summitmath.ui.components.NumberBadge
 import com.cc.summitmath.ui.components.ProgressBar
 import com.cc.summitmath.ui.components.SectionLabel
@@ -49,7 +49,9 @@ import com.cc.summitmath.ui.components.SummitButton
 import com.cc.summitmath.ui.components.StudentAvatar
 import com.cc.summitmath.ui.components.SummitCard
 import com.cc.summitmath.ui.components.TwoStats
+import com.cc.summitmath.ui.components.UnitPathStrip
 import com.cc.summitmath.ui.components.WeekStrip
+import com.cc.summitmath.ui.components.unitLook
 import com.cc.summitmath.ui.theme.Cream
 import com.cc.summitmath.ui.theme.Muted
 import com.cc.summitmath.ui.theme.Navy
@@ -93,8 +95,12 @@ fun HomeScreen(
     val goalProgress = (todayCount.toFloat() / DAILY_GOAL).coerceIn(0f, 1f)
     val weekDays = thisWeekDays()
     val practicedDays = weekDays.map { it.first }.filter { practicedOn(progress, it) }.toSet()
-    val startedLessons = loaded.lessons.count { lessonStarted(progress.lessons[it.id]) }
-    val readyLessons = loaded.lessons.count { practiceReady(progress.lessons[it.id]) }
+    val continueLook = unitLook(continueLesson?.unitId ?: loaded.units.firstOrNull()?.id.orEmpty())
+    val unitPath = loaded.units.map { unit ->
+        val unitLessons = loaded.lessons.filter { it.unitId == unit.id }
+        val done = unitLessons.isNotEmpty() && unitLessons.all { lessonCompletion(progress.lessons[it.id]) >= 1f }
+        unit.id to done
+    }
 
     LazyColumn(
         modifier = Modifier.fillMaxSize(),
@@ -117,6 +123,36 @@ fun HomeScreen(
                         color = Muted,
                     )
                 }
+            }
+        }
+        item {
+            val remaining = (DAILY_GOAL - todayCount).coerceAtLeast(0)
+            val name = progress.studentName.trim()
+            val unit = loaded.units.firstOrNull { it.id == continueLesson?.unitId }
+            val leftInUnit = unit?.let { lessonsLeftInUnit(it, loaded, progress) } ?: 0
+            val headline = when {
+                remaining > 0 && name.isNotBlank() && remaining == 1 -> "$name, 1 question left for today's goal"
+                remaining > 0 && name.isNotBlank() -> "$name, $remaining questions left for today's goal"
+                remaining > 0 && remaining == 1 -> "1 question left for today's goal"
+                remaining > 0 -> "$remaining questions left for today's goal"
+                else -> continueLesson?.title ?: "Lesson 1"
+            }
+            val unitTitle = unit?.title ?: "Numbers"
+            val unitLine = when (leftInUnit) {
+                1 -> "$unitTitle (1 lesson left)"
+                else -> "$unitTitle ($leftInUnit lessons left)"
+            }
+            SummitCard(onClick = { continueLesson?.let { onOpenLesson(it.id) } ?: onOpenLearn() }) {
+                SectionLabel("Next")
+                Text(headline, style = MaterialTheme.typography.titleLarge)
+                SpacerH(6)
+                Text(unitLine, color = continueLook.color)
+                SpacerH(12)
+                SummitButton(
+                    text = "Start",
+                    onClick = { continueLesson?.let { onOpenLesson(it.id) } ?: onOpenLearn() },
+                    modifier = Modifier.fillMaxWidth(),
+                )
             }
         }
         item {
@@ -163,10 +199,10 @@ fun HomeScreen(
                 Text("Course map", style = MaterialTheme.typography.titleLarge)
                 SpacerH(8)
                 Text("${loaded.units.size} units · ${loaded.lessons.size} lessons")
-                SpacerH(6)
-                Text("$startedLessons started · $readyLessons at 9/12 or better", color = Muted)
                 SpacerH(10)
                 ProgressBar(completion)
+                SpacerH(12)
+                UnitPathStrip(unitPath)
                 SpacerH(14)
                 TwoStats(
                     "Lessons done",
@@ -174,14 +210,6 @@ fun HomeScreen(
                     "Timed tests",
                     progress.tests.size.toString(),
                 )
-            }
-        }
-        item {
-            SummitCard(onClick = { continueLesson?.let { onOpenLesson(it.id) } ?: onOpenLearn() }) {
-                SectionLabel("Continue")
-                Text(continueLesson?.title ?: "Start with lesson 1", style = MaterialTheme.typography.titleLarge)
-                SpacerH(6)
-                Text("Read the idea, follow the example, then try the questions.", color = Muted)
             }
         }
         item {
@@ -207,7 +235,7 @@ fun HomeScreen(
         }
         item {
             SummitButton(
-                text = "Check your progress",
+                text = "Check progress",
                 onClick = onOpenProgress,
                 modifier = Modifier.fillMaxWidth(),
             )
@@ -263,24 +291,32 @@ fun LearnScreen(
                         number = lesson.number,
                         title = lesson.title,
                         done = lessonCompletion(progress.lessons[lesson.id]) >= 1f,
+                        unitId = lesson.unitId,
                         onClick = { onOpenLesson(lesson.id) },
                     )
                 }
             } else {
-                items(loaded.units) { unit ->
+                items(loaded.units.size) { index ->
+                    val unit = loaded.units[index]
+                    val look = unitLook(unit.id)
                     val unitLessons = loaded.lessons.filter { it.unitId == unit.id }
                     val unitProgress = if (unitLessons.isEmpty()) 0f else {
                         unitLessons.map { lessonCompletion(progress.lessons[it.id]) }.average().toFloat()
                     }
-                    SummitCard(onClick = { onOpenUnit(unit.id) }) {
-                        Text(unit.title, style = MaterialTheme.typography.titleLarge)
-                        SpacerH(4)
-                        Text(unit.description, color = Muted)
-                        SpacerH(10)
-                        ProgressBar(unitProgress)
-                        SpacerH(6)
-                        Text("${unitLessons.size} lessons", color = Navy)
-                    }
+                    val done = unitLessons.isNotEmpty() && unitLessons.all { lessonCompletion(progress.lessons[it.id]) >= 1f }
+                    val lessonRange = unitLessons.minOfOrNull { it.number }?.let { first ->
+                        val last = unitLessons.maxOf { it.number }
+                        if (first == last) "Lesson $first" else "Lessons $first-$last"
+                    } ?: "No lessons"
+                    CoursePathStop(
+                        look = look,
+                        title = unit.title,
+                        subtitle = "$lessonRange · ${unit.description}",
+                        progress = unitProgress,
+                        done = done,
+                        last = index == loaded.units.lastIndex,
+                        onClick = { onOpenUnit(unit.id) },
+                    )
                 }
             }
         }
@@ -300,10 +336,11 @@ fun UnitScreen(
     val loaded = course ?: return
     val unit = loaded.units.firstOrNull { it.id == unitId } ?: return
     val lessons = loaded.lessons.filter { it.unitId == unitId }
+    val look = unitLook(unit.id)
 
     Column(Modifier.fillMaxSize()) {
         TopAppBar(
-            title = { Text(unit.title) },
+            title = { Text(unit.title, color = look.color) },
             navigationIcon = {
                 IconButton(onClick = onBack) {
                     Icon(Icons.AutoMirrored.Outlined.ArrowBack, contentDescription = "Back")
@@ -313,14 +350,22 @@ fun UnitScreen(
         )
         LazyColumn(
             contentPadding = PaddingValues(20.dp),
-            verticalArrangement = Arrangement.spacedBy(12.dp),
+            verticalArrangement = Arrangement.spacedBy(0.dp),
         ) {
-            item { Text(unit.description, color = Muted) }
-            items(lessons) { lesson ->
-                LessonRow(
-                    number = lesson.number,
+            item {
+                Text(unit.description, color = Muted, modifier = Modifier.padding(bottom = 16.dp))
+            }
+            items(lessons.size) { index ->
+                val lesson = lessons[index]
+                val done = lessonCompletion(progress.lessons[lesson.id]) >= 1f
+                CoursePathStop(
+                    look = look,
+                    marker = lesson.number.toString(),
                     title = lesson.title,
-                    done = lessonCompletion(progress.lessons[lesson.id]) >= 1f,
+                    subtitle = if (done) "Completed" else "Learn, examples, practice",
+                    progress = lessonCompletion(progress.lessons[lesson.id]),
+                    done = done,
+                    last = index == lessons.lastIndex,
                     onClick = { onOpenLesson(lesson.id) },
                 )
             }
@@ -329,10 +374,11 @@ fun UnitScreen(
 }
 
 @Composable
-private fun LessonRow(number: Int, title: String, done: Boolean, onClick: () -> Unit) {
+private fun LessonRow(number: Int, title: String, done: Boolean, unitId: String, onClick: () -> Unit) {
+    val look = unitLook(unitId)
     SummitCard(onClick = onClick) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-            NumberBadge(number, done)
+            NumberBadge(number, done, color = look.color, idle = look.soft, idleText = look.color)
             Column(Modifier.weight(1f)) {
                 Text(title, style = MaterialTheme.typography.titleMedium)
                 Text(if (done) "Completed" else "Learn, examples, practice", color = Muted)

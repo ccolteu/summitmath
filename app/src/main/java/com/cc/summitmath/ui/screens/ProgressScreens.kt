@@ -3,9 +3,11 @@ package com.cc.summitmath.ui.screens
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.ui.Alignment
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.text.KeyboardOptions
@@ -39,15 +41,20 @@ import com.cc.summitmath.progress.daysPracticedThisWeek
 import com.cc.summitmath.progress.thisWeekDays
 import com.cc.summitmath.progress.lessonCompletion
 import com.cc.summitmath.progress.lessonStarted
+import com.cc.summitmath.progress.nextBadgeLine
 import com.cc.summitmath.progress.practiceReady
 import com.cc.summitmath.progress.practicedOn
+import com.cc.summitmath.progress.unitFinished
 import com.cc.summitmath.ui.SummitViewModel
+import com.cc.summitmath.ui.components.BadgeShelf
 import com.cc.summitmath.ui.components.ProgressBar
 import com.cc.summitmath.ui.components.SpacerH
 import com.cc.summitmath.ui.components.SummitButton
 import com.cc.summitmath.ui.components.SummitCard
 import com.cc.summitmath.ui.components.TwoStats
+import com.cc.summitmath.ui.components.UnitDot
 import com.cc.summitmath.ui.components.WeekStrip
+import com.cc.summitmath.ui.components.unitLook
 import com.cc.summitmath.ui.theme.Cream
 import com.cc.summitmath.ui.theme.Muted
 import com.cc.summitmath.ui.theme.Navy
@@ -64,14 +71,9 @@ fun ProgressScreen(
 ) {
     val course by viewModel.course.collectAsState()
     val progress by viewModel.progress.collectAsState()
-    var lessons by remember { mutableStateOf<List<Lesson>>(emptyList()) }
     val loaded = course ?: return
     val weekDays = thisWeekDays()
     val practicedDays = weekDays.map { it.first }.filter { practicedOn(progress, it) }.toSet()
-
-    LaunchedEffect(loaded.id) {
-        lessons = runCatching { viewModel.allLessons() }.getOrDefault(emptyList())
-    }
 
     Column(Modifier.fillMaxSize()) {
         TopAppBar(
@@ -93,21 +95,34 @@ fun ProgressScreen(
                     WeekStrip(weekDays, practicedDays)
                 }
             }
+            item {
+                BadgeShelf(
+                    units = loaded.units.map { unit ->
+                        Triple(unit.id, badgeLabel(unit.id, unit.title), unitFinished(unit, loaded, progress))
+                    },
+                    nextLine = nextBadgeLine(loaded, progress),
+                )
+            }
             loaded.units.forEach { unit ->
+                val look = unitLook(unit.id)
                 item {
-                    Text(unit.title, style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(top = 8.dp))
+                    Row(
+                        modifier = Modifier.padding(top = 8.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(10.dp),
+                    ) {
+                        UnitDot(look = look, filled = true, size = 18, label = "")
+                        Text(unit.title, style = MaterialTheme.typography.titleMedium, color = look.color)
+                    }
                 }
                 items(loaded.lessons.filter { it.unitId == unit.id }) { lessonRef ->
                     val lessonProgress = progress.lessons[lessonRef.id]
-                    val lesson = lessons.firstOrNull { it.id == lessonRef.id }
                     SummitCard(onClick = { onOpenLesson(lessonRef.id) }) {
                         Text("${lessonRef.number}. ${lessonRef.title}", style = MaterialTheme.typography.titleMedium)
                         SpacerH(8)
-                        ProgressBar(lessonCompletion(lessonProgress))
+                        ProgressBar(lessonCompletion(lessonProgress), color = look.color)
                         SpacerH(6)
                         Text(lessonMarks(lessonProgress), color = Muted)
-                        SpacerH(4)
-                        Text(difficultyMarks(lesson, lessonProgress), color = Navy)
                     }
                 }
             }
@@ -315,6 +330,14 @@ private fun PinField(value: String, onValueChange: (String) -> Unit, label: Stri
     )
 }
 
+private fun badgeLabel(unitId: String, title: String): String = when (unitId) {
+    "fractions-decimals" -> "Fractions"
+    "ratios-percent" -> "Ratios"
+    "exponents" -> "Exponents"
+    "data-probability" -> "Data"
+    else -> title
+}
+
 private fun todayAnswerLine(progress: CourseProgress): String {
     val answered = dailyCountToday(progress)
     val correct = dailyCorrectToday(progress)
@@ -331,26 +354,13 @@ private fun lessonMarks(progress: LessonProgress?): String {
         append(if (progress?.examplesViewed == true) "Examples ✓  " else "Examples  ")
         if ((progress?.practiceTotal ?: 0) > 0) {
             append("Practice ${progress?.practiceBest}/${progress?.practiceTotal}")
+            if ((progress?.practiceBest ?: 0) >= (progress?.practiceTotal ?: 0)) {
+                append(" ✓")
+            }
         } else {
             append("Practice")
         }
     }
-}
-
-private fun difficultyMarks(lesson: Lesson?, progress: LessonProgress?): String {
-    if (lesson == null) return "Easy · Medium · Hard"
-    return listOf("easy" to "Easy", "medium" to "Medium", "hard" to "Hard").joinToString("  ") { (level, label) ->
-        if (levelDone(lesson, progress, level)) "$label ✓" else label
-    }
-}
-
-private fun levelDone(lesson: Lesson, progress: LessonProgress?, level: String): Boolean {
-    if (progress != null && progress.practiceTotal > 0 && progress.practiceBest >= progress.practiceTotal) {
-        return true
-    }
-    val ids = lesson.exercises.filter { it.difficulty.equals(level, ignoreCase = true) }.map { it.id }
-    if (ids.isEmpty() || progress == null) return false
-    return ids.all { it in progress.masteredIds }
 }
 
 private fun weakestLessons(lessons: List<Lesson>, progress: CourseProgress): List<Triple<String, Int, Int>> {

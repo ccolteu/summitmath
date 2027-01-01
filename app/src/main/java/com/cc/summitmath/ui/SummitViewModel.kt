@@ -93,6 +93,10 @@ class SummitViewModel(application: Application) : AndroidViewModel(application) 
         viewModelScope.launch { progressStore.recordPractice(courseId(), lessonId, score, total) }
     }
 
+    fun recordSet(setId: String, score: Int, total: Int) {
+        viewModelScope.launch { progressStore.recordSet(courseId(), setId, score, total) }
+    }
+
     suspend fun warmupItems(): List<PracticeItem> {
         val all = practiceItems()
         val missed = progress.value.missed

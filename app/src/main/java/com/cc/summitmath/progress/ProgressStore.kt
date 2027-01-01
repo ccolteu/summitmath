@@ -19,6 +19,7 @@ data class LessonProgress(
     val theoryRead: Boolean = false,
     val examplesViewed: Boolean = false,
     val practiceBest: Int = 0,
+    val practiceLast: Int = 0,
     val practiceTotal: Int = 0,
     val practiceAttempts: Int = 0,
     val lastVisited: Long = 0L,
@@ -37,6 +38,12 @@ data class TestAttempt(
 data class MissedQuestion(
     val lessonId: String,
     val exerciseId: String,
+)
+
+@Serializable
+data class SetScore(
+    val score: Int,
+    val total: Int,
 )
 
 @Serializable
@@ -59,6 +66,7 @@ data class CourseProgress(
     val studentName: String = "",
     val avatarId: String = "star",
     val profileComplete: Boolean = false,
+    val lastSets: Map<String, SetScore> = emptyMap(),
 )
 
 const val DAILY_GOAL = 8
@@ -137,10 +145,17 @@ class ProgressStore(context: Context) {
         updateLesson(courseId, lessonId) {
             it.copy(
                 practiceBest = maxOf(it.practiceBest, score),
+                practiceLast = score,
                 practiceTotal = total,
                 practiceAttempts = it.practiceAttempts + 1,
                 lastVisited = System.currentTimeMillis(),
             )
+        }
+    }
+
+    suspend fun recordSet(courseId: String, setId: String, score: Int, total: Int) {
+        updateCourse(courseId) { current ->
+            current.copy(lastSets = current.lastSets + (setId to SetScore(score, total)))
         }
     }
 
@@ -275,4 +290,10 @@ fun lessonCompletion(progress: LessonProgress?): Float {
 fun practiceReady(progress: LessonProgress?): Boolean {
     if (progress == null || progress.practiceTotal <= 0) return false
     return progress.practiceBest >= 9 || progress.practiceBest.toFloat() / progress.practiceTotal >= 0.75f
+}
+
+fun previousPracticeScore(progress: LessonProgress?): SetScore? {
+    if (progress == null || progress.practiceAttempts <= 0 || progress.practiceTotal <= 0) return null
+    val score = if (progress.practiceLast > 0 || progress.practiceBest == 0) progress.practiceLast else progress.practiceBest
+    return SetScore(score, progress.practiceTotal)
 }

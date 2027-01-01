@@ -38,12 +38,14 @@ import androidx.compose.ui.unit.dp
 import com.cc.summitmath.content.PracticeItem
 import com.cc.summitmath.ui.SummitViewModel
 import com.cc.summitmath.ui.components.DifficultyChip
-import com.cc.summitmath.ui.components.PRACTICE_SET_LABEL
+import com.cc.summitmath.ui.components.ScoreCard
+import com.cc.summitmath.ui.components.ScoreSlice
 import com.cc.summitmath.ui.components.SpacerH
 import com.cc.summitmath.ui.components.SummitButton
 import com.cc.summitmath.ui.components.SummitCard
 import com.cc.summitmath.ui.components.balancedPracticeSet
-import com.cc.summitmath.ui.components.setResultLine
+import com.cc.summitmath.ui.components.scoreDetail
+import com.cc.summitmath.ui.components.unitLook
 import com.cc.summitmath.ui.math.LessonFigure
 import com.cc.summitmath.ui.math.MathText
 import com.cc.summitmath.ui.theme.Bad
@@ -83,8 +85,9 @@ fun PracticeHubScreen(
                 }
             }
             items(loaded.units) { unit ->
+                val look = unitLook(unit.id)
                 SummitCard(onClick = { onStart(unit.id) }) {
-                    Text(unit.title, style = MaterialTheme.typography.titleMedium)
+                    Text(unit.title, style = MaterialTheme.typography.titleMedium, color = look.color)
                     Text(unit.description, color = Muted)
                 }
             }
@@ -102,6 +105,8 @@ fun PracticeSessionScreen(
     var items by remember { mutableStateOf<List<PracticeItem>?>(null) }
     var error by remember { mutableStateOf<String?>(null) }
     val course by viewModel.course.collectAsState()
+    val progress by viewModel.progress.collectAsState()
+    val previousSet = remember(unitId) { progress.lastSets[unitId] }
     val resultTitle = when (unitId) {
         "warmup" -> "Warm-up"
         "all" -> "Mixed quiz"
@@ -139,13 +144,17 @@ fun PracticeSessionScreen(
             else -> QuestionSession(
                 items = items!!,
                 timedSeconds = null,
-                setLabel = if (unitId == "warmup") "${items!!.size} questions" else PRACTICE_SET_LABEL,
+                setLabel = if (unitId == "warmup") "${items!!.size} questions" else null,
                 onAnswer = { item, correct ->
                     viewModel.recordAnswer(item.lessonId, item.exercise.id, correct)
                 },
                 resultTitle = resultTitle,
                 saveMissesForWarmup = unitId != "warmup",
-                onFinished = { _, _, _ -> },
+                lastScore = previousSet?.score,
+                lastTotal = previousSet?.total,
+                onFinished = { score, total, _ ->
+                    viewModel.recordSet(unitId, score, total)
+                },
             )
         }
     }
@@ -203,6 +212,8 @@ fun TestRunScreen(
     onFinished: () -> Unit,
 ) {
     val course by viewModel.course.collectAsState()
+    val progress by viewModel.progress.collectAsState()
+    val previousTest = remember { progress.tests.firstOrNull() }
     var items by remember { mutableStateOf<List<PracticeItem>?>(null) }
     val minutes = course?.testInfo?.minutes ?: 45
     val questionCount = course?.testInfo?.questions ?: 34
@@ -228,6 +239,8 @@ fun TestRunScreen(
                     viewModel.recordAnswer(item.lessonId, item.exercise.id, correct)
                 },
                 resultTitle = "Timed test",
+                lastScore = previousTest?.score,
+                lastTotal = previousTest?.total,
                 onFinished = { score, total, seconds ->
                     viewModel.recordTest(score, total, seconds)
                 },
@@ -243,6 +256,8 @@ private fun QuestionSession(
     setLabel: String? = null,
     resultTitle: String = "This set",
     saveMissesForWarmup: Boolean = true,
+    lastScore: Int? = null,
+    lastTotal: Int? = null,
     onAnswer: (PracticeItem, Boolean) -> Unit = { _, _ -> },
     onFinished: (score: Int, total: Int, seconds: Int) -> Unit,
 ) {
@@ -283,17 +298,17 @@ private fun QuestionSession(
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
             val misses = items.size - score
-            SummitCard {
-                Text("Results", style = MaterialTheme.typography.titleLarge)
-                SpacerH(8)
-                Text(
-                    if (saveMissesForWarmup) {
-                        setResultLine(resultTitle, score, items.size, misses)
-                    } else {
-                        "$resultTitle: $score of ${items.size}."
-                    },
-                )
-            }
+            ScoreCard(
+                title = resultTitle,
+                score = score,
+                total = items.size,
+                detail = scoreDetail(misses, saveMissesForWarmup),
+                timeText = formatPracticeSeconds(seconds),
+                slices = difficultySlices(items, answers),
+                accent = Navy,
+                lastScore = lastScore,
+                lastTotal = lastTotal,
+            )
             items.forEachIndexed { i, item ->
                 key(item.lessonId, item.exercise.id) {
                     val chosen = answers[i]
@@ -390,6 +405,21 @@ private fun formatTime(totalSeconds: Int): String {
     val minutes = totalSeconds / 60
     val seconds = totalSeconds % 60
     return "%d:%02d".format(minutes, seconds)
+}
+
+private fun formatPracticeSeconds(totalSeconds: Int): String {
+    val minutes = totalSeconds / 60
+    val seconds = totalSeconds % 60
+    return if (minutes == 0) "$seconds sec" else "$minutes min $seconds sec"
+}
+
+private fun difficultySlices(items: List<PracticeItem>, answers: Map<Int, String>): List<ScoreSlice> {
+    return listOf("easy" to "Easy", "medium" to "Medium", "hard" to "Hard").mapNotNull { (level, label) ->
+        val indexed = items.withIndex().filter { it.value.exercise.difficulty.equals(level, ignoreCase = true) }
+        if (indexed.isEmpty()) return@mapNotNull null
+        val correct = indexed.count { answers[it.index] == it.value.exercise.answerId }
+        ScoreSlice(label, correct, indexed.size)
+    }
 }
 
 private fun formatDate(time: Long): String {

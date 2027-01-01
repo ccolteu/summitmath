@@ -44,13 +44,21 @@ import com.cc.summitmath.content.Figure
 import com.cc.summitmath.content.Lesson
 import com.cc.summitmath.content.WorkedExample
 import com.cc.summitmath.ui.SummitViewModel
+import com.cc.summitmath.progress.lessonCompletion
+import com.cc.summitmath.progress.previousPracticeScore
+import com.cc.summitmath.ui.components.CorrectCelebration
 import com.cc.summitmath.ui.components.DifficultyChip
 import com.cc.summitmath.ui.components.KindChip
+import com.cc.summitmath.ui.components.LessonFinishedBanner
+import com.cc.summitmath.ui.components.ScoreCard
+import com.cc.summitmath.ui.components.ScoreSlice
 import com.cc.summitmath.ui.components.SpacerH
 import com.cc.summitmath.ui.components.SummitButton
 import com.cc.summitmath.ui.components.SummitCard
 import com.cc.summitmath.ui.components.difficultyRank
-import com.cc.summitmath.ui.components.setResultLine
+import com.cc.summitmath.ui.components.rememberShortCelebration
+import com.cc.summitmath.ui.components.scoreDetail
+import com.cc.summitmath.ui.components.unitLook
 import com.cc.summitmath.ui.math.LessonFigure
 import com.cc.summitmath.ui.math.MathText
 import com.cc.summitmath.ui.math.containsMathMarkup
@@ -72,6 +80,7 @@ fun LessonScreen(
     onOpenLesson: (String) -> Unit,
 ) {
     val course by viewModel.course.collectAsState()
+    val progress by viewModel.progress.collectAsState()
     var lesson by remember { mutableStateOf<Lesson?>(null) }
     var error by remember { mutableStateOf<String?>(null) }
     var tab by remember { mutableIntStateOf(0) }
@@ -89,9 +98,10 @@ fun LessonScreen(
     }
 
     val loaded = lesson
+    val look = unitLook(loaded?.unitId ?: course?.lessons?.firstOrNull { it.id == lessonId }?.unitId.orEmpty())
     Column(Modifier.fillMaxSize()) {
         TopAppBar(
-            title = { Text(loaded?.title ?: "Lesson") },
+            title = { Text(loaded?.title ?: "Lesson", color = look.color) },
             navigationIcon = {
                 IconButton(onClick = onBack) {
                     Icon(Icons.AutoMirrored.Outlined.ArrowBack, contentDescription = "Back")
@@ -122,6 +132,7 @@ fun LessonScreen(
                         viewModel,
                         course?.lessons.orEmpty().map { it.id },
                         practiceScroll,
+                        alreadyComplete = lessonCompletion(progress.lessons[loaded.id]) >= 1f,
                         onOpenLesson,
                     )
                 }
@@ -231,6 +242,7 @@ private fun PracticeTab(
     viewModel: SummitViewModel,
     lessonIds: List<String>,
     scrollState: ScrollState,
+    alreadyComplete: Boolean,
     onOpenLesson: (String) -> Unit,
 ) {
     var index by remember { mutableIntStateOf(0) }
@@ -244,6 +256,9 @@ private fun PracticeTab(
     var retryIds by remember { mutableStateOf<Set<String>?>(null) }
     val startedAt by remember { mutableLongStateOf(System.currentTimeMillis()) }
     var finishedSeconds by remember { mutableIntStateOf(0) }
+    val startedComplete = remember(lesson.id) { alreadyComplete }
+    val progress by viewModel.progress.collectAsState()
+    val previousScore = remember(lesson.id) { previousPracticeScore(progress.lessons[lesson.id]) }
     val allExercises = remember(lesson.id, lesson.exercises) {
         lesson.exercises.sortedBy { difficultyRank(it.difficulty) }
     }
@@ -271,6 +286,13 @@ private fun PracticeTab(
     if (finished) {
         val nextId = lessonIds.getOrNull(lessonIds.indexOf(lesson.id) + 1)
         val missedCount = missedIds.size
+        val look = unitLook(lesson.unitId)
+        val lessonProgress = progress.lessons[lesson.id]
+        val lessonFinished = !startedComplete &&
+            retryIds == null &&
+            lessonProgress?.theoryRead == true &&
+            lessonProgress.examplesViewed &&
+            score.toFloat() / exercises.size.coerceAtLeast(1) >= 0.7f
         Column(
             modifier = Modifier
                 .fillMaxSize()
@@ -278,38 +300,41 @@ private fun PracticeTab(
                 .padding(20.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
-            SummitCard {
-                Text("Practice complete", style = MaterialTheme.typography.titleLarge)
-                SpacerH(8)
-                Text(setResultLine(lesson.title, score, exercises.size, missedCount))
-                SpacerH(6)
-                Text(formatPracticeTime(finishedSeconds), color = Muted)
-                SpacerH(12)
-                if (missedCount > 0) {
-                    SummitButton(
-                        text = if (missedCount == 1) "Retry the 1 you missed" else "Retry the $missedCount you missed",
-                        onClick = {
-                            retryIds = missedIds
-                            missedIds = emptySet()
-                            index = 0
-                            selected = null
-                            checked = false
-                            attempts = 0
-                            firstWrongId = null
-                            score = 0
-                            finished = false
-                        },
-                        modifier = Modifier.fillMaxWidth(),
-                    )
-                    SpacerH(10)
-                }
-                if (nextId != null) {
-                    SummitButton(
-                        text = "Next lesson",
-                        onClick = { onOpenLesson(nextId) },
-                        modifier = Modifier.fillMaxWidth(),
-                    )
-                }
+            LessonFinishedBanner(visible = lessonFinished, lessonTitle = lesson.title)
+            ScoreCard(
+                title = if (retryIds == null) "Practice complete" else "Retry complete",
+                score = score,
+                total = exercises.size,
+                detail = scoreDetail(missedCount, saveMisses = true),
+                timeText = formatPracticeTime(finishedSeconds),
+                slices = practiceSlices(exercises, missedIds),
+                accent = look.color,
+                lastScore = if (retryIds == null) previousScore?.score else null,
+                lastTotal = if (retryIds == null) previousScore?.total else null,
+            )
+            if (missedCount > 0) {
+                SummitButton(
+                    text = if (missedCount == 1) "Retry the 1 you missed" else "Retry the $missedCount you missed",
+                    onClick = {
+                        retryIds = missedIds
+                        missedIds = emptySet()
+                        index = 0
+                        selected = null
+                        checked = false
+                        attempts = 0
+                        firstWrongId = null
+                        score = 0
+                        finished = false
+                    },
+                    modifier = Modifier.fillMaxWidth(),
+                )
+            }
+            if (nextId != null) {
+                SummitButton(
+                    text = "Next lesson",
+                    onClick = { onOpenLesson(nextId) },
+                    modifier = Modifier.fillMaxWidth(),
+                )
             }
         }
         return
@@ -355,6 +380,8 @@ private fun PracticeTab(
                 )
             }
         }
+        val answeredCorrect = checked && selected == current.answerId
+        CorrectCelebration(visible = rememberShortCelebration(if (answeredCorrect) current.id else null))
         if (attempts > 0) {
             val correct = selected == current.answerId
             SummitCard {
@@ -534,6 +561,14 @@ private fun contentTokens(text: String): Set<String> {
         .split(" ")
         .filter { it.length >= 3 && it !in stop }
         .toSet()
+}
+
+private fun practiceSlices(exercises: List<Exercise>, missedIds: Set<String>): List<ScoreSlice> {
+    return listOf("easy" to "Easy", "medium" to "Medium", "hard" to "Hard").mapNotNull { (level, label) ->
+        val group = exercises.filter { it.difficulty.equals(level, ignoreCase = true) }
+        if (group.isEmpty()) return@mapNotNull null
+        ScoreSlice(label, group.count { it.id !in missedIds }, group.size)
+    }
 }
 
 private fun formatPracticeTime(totalSeconds: Int): String {

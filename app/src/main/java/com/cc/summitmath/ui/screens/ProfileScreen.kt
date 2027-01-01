@@ -31,6 +31,8 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import com.cc.summitmath.progress.avatarUnlockHint
+import com.cc.summitmath.progress.avatarUnlocked
 import com.cc.summitmath.ui.SummitViewModel
 import com.cc.summitmath.ui.components.SpacerH
 import com.cc.summitmath.ui.components.StudentAvatar
@@ -47,9 +49,11 @@ fun ProfileScreen(
     onDone: () -> Unit,
 ) {
     val progress by viewModel.progress.collectAsState()
+    val course by viewModel.course.collectAsState()
     var name by remember(progress.studentName) { mutableStateOf(progress.studentName) }
     var avatarId by remember(progress.avatarId) { mutableStateOf(progress.avatarId.ifBlank { "star" }) }
     val cleaned = name.trim()
+    val selectedUnlocked = avatarUnlocked(avatarId, course, progress)
 
     Column(Modifier.fillMaxSize().background(Cream)) {
         TopAppBar(
@@ -89,10 +93,23 @@ fun ProfileScreen(
                 verticalArrangement = Arrangement.spacedBy(12.dp),
             ) {
                 studentAvatars.forEach { option ->
-                    Box(Modifier.clickable { avatarId = option.id }) {
-                        StudentAvatar(option.id, size = 64, selected = avatarId == option.id)
+                    val unlocked = avatarUnlocked(option.id, course, progress)
+                    Box(
+                        Modifier.clickable(enabled = unlocked) { avatarId = option.id },
+                    ) {
+                        StudentAvatar(option.id, size = 64, selected = avatarId == option.id, locked = !unlocked)
                     }
                 }
+            }
+            studentAvatars.filter { !avatarUnlocked(it.id, course, progress) }.forEach { option ->
+                val label = when (option.id) {
+                    "trophy" -> "Trophy"
+                    "flame" -> "Flame"
+                    "spark" -> "Spark"
+                    "medal" -> "Medal"
+                    else -> option.id.replaceFirstChar { it.uppercase() }
+                }
+                Text("$label · ${avatarUnlockHint(option.id)}", color = Muted)
             }
             SpacerH(8)
             SummitButton(
@@ -101,7 +118,7 @@ fun ProfileScreen(
                     viewModel.saveProfile(cleaned, avatarId)
                     onDone()
                 },
-                enabled = cleaned.isNotEmpty(),
+                enabled = cleaned.isNotEmpty() && selectedUnlocked,
                 modifier = Modifier.fillMaxWidth(),
             )
             if (firstRun) {

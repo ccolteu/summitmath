@@ -59,6 +59,7 @@ def collect_questions() -> list[dict]:
                 "lessonTitle": lesson["title"],
                 "unitId": lesson["unitId"],
                 "difficulty": exercise["difficulty"],
+                "grades": exercise.get("grades") or lesson.get("grades") or [],
                 "prompt": exercise["prompt"],
                 "choices": choices,
                 "answerId": exercise["answerId"],

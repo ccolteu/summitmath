@@ -47,6 +47,7 @@ import com.cc.summitmath.progress.lessonCompletion
 import com.cc.summitmath.progress.practicedOn
 import com.cc.summitmath.ui.SummitViewModel
 import com.cc.summitmath.ui.components.CoursePathStop
+import com.cc.summitmath.ui.components.GradeChip
 import com.cc.summitmath.ui.components.NumberBadge
 import com.cc.summitmath.ui.components.ProgressBar
 import com.cc.summitmath.ui.components.SectionLabel
@@ -57,6 +58,7 @@ import com.cc.summitmath.ui.components.SummitCard
 import com.cc.summitmath.ui.components.TwoStats
 import com.cc.summitmath.ui.components.UnitPathStrip
 import com.cc.summitmath.ui.components.WeekStrip
+import com.cc.summitmath.ui.components.unitGrades
 import com.cc.summitmath.ui.components.unitLook
 import com.cc.summitmath.ui.theme.Cream
 import com.cc.summitmath.ui.theme.Muted
@@ -329,6 +331,7 @@ fun LearnScreen(
                         title = lesson.title,
                         done = lessonCompletion(progress.lessons[lesson.id]) >= 1f,
                         unitId = lesson.unitId,
+                        grades = lesson.grades,
                         onClick = { onOpenLesson(lesson.id) },
                     )
                 }
@@ -352,6 +355,7 @@ fun LearnScreen(
                         progress = unitProgress,
                         done = done,
                         last = index == loaded.units.lastIndex,
+                        grades = unitGrades(unitLessons),
                         onClick = { onOpenUnit(unit.id) },
                     )
                 }
@@ -403,6 +407,7 @@ fun UnitScreen(
                     progress = lessonCompletion(progress.lessons[lesson.id]),
                     done = done,
                     last = index == lessons.lastIndex,
+                    grades = lesson.grades,
                     onClick = { onOpenLesson(lesson.id) },
                 )
             }
@@ -411,7 +416,7 @@ fun UnitScreen(
 }
 
 @Composable
-private fun LessonRow(number: Int, title: String, done: Boolean, unitId: String, onClick: () -> Unit) {
+private fun LessonRow(number: Int, title: String, done: Boolean, unitId: String, grades: List<Int>, onClick: () -> Unit) {
     val look = unitLook(unitId)
     SummitCard(onClick = onClick) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -419,6 +424,10 @@ private fun LessonRow(number: Int, title: String, done: Boolean, unitId: String,
             Column(Modifier.weight(1f)) {
                 Text(title, style = MaterialTheme.typography.titleMedium)
                 Text(if (done) "Completed" else "Learn, examples, practice", color = Muted)
+                if (grades.isNotEmpty()) {
+                    SpacerH(8)
+                    GradeChip(grades)
+                }
             }
         }
     }

@@ -54,6 +54,7 @@ data class LessonRef(
     val number: Int,
     val title: String,
     val unitId: String,
+    val grades: List<Int> = emptyList(),
     val file: String,
 )
 
@@ -63,6 +64,7 @@ data class Lesson(
     val number: Int,
     val title: String,
     val unitId: String,
+    val grades: List<Int> = emptyList(),
     val summary: String,
     val estimatedMinutes: Int,
     val objectives: List<String> = emptyList(),
@@ -94,6 +96,7 @@ data class Exercise(
     val id: String,
     val type: String,
     val difficulty: String,
+    val grades: List<Int> = emptyList(),
     val prompt: String,
     val choices: List<Choice>,
     val answerId: String,

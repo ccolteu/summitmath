@@ -44,6 +44,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
+import com.cc.summitmath.content.LessonRef
 import com.cc.summitmath.content.PracticeItem
 import com.cc.summitmath.ui.theme.Card
 import com.cc.summitmath.ui.theme.Coral
@@ -148,6 +149,35 @@ fun balancedPracticeSet(items: List<PracticeItem>): List<PracticeItem> {
             .take(PRACTICE_QUESTIONS - picked.size)
     }
     return picked.sortedBy { difficultyRank(it.exercise.difficulty) }
+}
+
+fun unitGrades(lessons: List<LessonRef>): List<Int> =
+    lessons.flatMap { it.grades }.distinct().sorted()
+
+fun gradeChipLabel(grades: List<Int>): String? {
+    val sorted = grades.distinct().sorted()
+    if (sorted.isEmpty()) return null
+    if (sorted.size == 1) return "Grade ${sorted.first()}"
+    val consecutive = sorted.last() - sorted.first() + 1 == sorted.size
+    return if (consecutive) {
+        "Grades ${sorted.first()}–${sorted.last()}"
+    } else {
+        "Grades ${sorted.joinToString(", ")}"
+    }
+}
+
+@Composable
+fun GradeChip(grades: List<Int>) {
+    val label = gradeChipLabel(grades) ?: return
+    Text(
+        text = label,
+        color = Navy,
+        style = MaterialTheme.typography.labelLarge,
+        modifier = Modifier
+            .clip(RoundedCornerShape(999.dp))
+            .background(SoftNavy)
+            .padding(horizontal = 10.dp, vertical = 4.dp),
+    )
 }
 
 @Composable

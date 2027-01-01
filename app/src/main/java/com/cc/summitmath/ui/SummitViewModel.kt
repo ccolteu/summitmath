@@ -88,7 +88,19 @@ class SummitViewModel(application: Application) : AndroidViewModel(application) 
     suspend fun timedTestItems(): List<PracticeItem> {
         val weekly = refreshWeeklyTest()
         if (weekly != null) {
-            return weekly.toPracticeItems(courseId())
+            val lessons = repository.loadAllLessons(courseId()).associateBy { it.id }
+            return weekly.toPracticeItems(courseId()).map { item ->
+                if (item.exercise.grades.isNotEmpty()) {
+                    item
+                } else {
+                    val lesson = lessons[item.lessonId]
+                    val match = lesson?.exercises?.firstOrNull {
+                        item.exercise.id == it.id || item.exercise.id == "${item.lessonId}-${it.id}"
+                    }
+                    val grades = match?.grades?.takeIf { it.isNotEmpty() } ?: lesson?.grades.orEmpty()
+                    item.copy(exercise = item.exercise.copy(grades = grades))
+                }
+            }
         }
         val questionCount = course.value?.testInfo?.questions ?: 34
         return practiceItems().shuffled().take(questionCount)

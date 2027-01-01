@@ -128,6 +128,7 @@ fun CoursePathStop(
     progress: Float,
     done: Boolean,
     last: Boolean,
+    grades: List<Int> = emptyList(),
     onClick: () -> Unit,
 ) {
     Row(
@@ -177,6 +178,10 @@ fun CoursePathStop(
             }
             SpacerH(4)
             Text(subtitle, color = Muted)
+            if (grades.isNotEmpty()) {
+                SpacerH(8)
+                GradeChip(grades)
+            }
             SpacerH(10)
             ProgressBar(progress, color = look.color)
         }

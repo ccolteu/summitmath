@@ -48,6 +48,7 @@ import com.cc.summitmath.progress.lessonCompletion
 import com.cc.summitmath.progress.previousPracticeScore
 import com.cc.summitmath.ui.components.CorrectCelebration
 import com.cc.summitmath.ui.components.DifficultyChip
+import com.cc.summitmath.ui.components.GradeChip
 import com.cc.summitmath.ui.components.KindChip
 import com.cc.summitmath.ui.components.LessonFinishedBanner
 import com.cc.summitmath.ui.components.ScoreCard
@@ -163,6 +164,10 @@ private fun LearnTab(lesson: Lesson, scrollState: ScrollState, onContinue: () ->
         }
         MathText(lesson.summary)
         SpacerH(8)
+        if (lesson.grades.isNotEmpty()) {
+            GradeChip(lesson.grades)
+            SpacerH(8)
+        }
         Text("About ${lesson.estimatedMinutes} minutes", color = Navy)
         if (lesson.objectives.isNotEmpty()) {
             SummitCard {
@@ -373,7 +378,10 @@ private fun PracticeTab(
             verticalAlignment = Alignment.CenterVertically,
         ) {
             Text("Question ${index + 1} of ${exercises.size}", color = Muted)
-            DifficultyChip(current.difficulty)
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
+                GradeChip(current.grades.ifEmpty { lesson.grades })
+                DifficultyChip(current.difficulty)
+            }
         }
         if (retryIds != null) {
             Text(

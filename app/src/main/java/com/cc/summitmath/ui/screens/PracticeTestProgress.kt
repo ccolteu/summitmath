@@ -40,6 +40,7 @@ import com.cc.summitmath.content.weekYearLabel
 import com.cc.summitmath.progress.weeklyTestCountdownLine
 import com.cc.summitmath.ui.SummitViewModel
 import com.cc.summitmath.ui.components.DifficultyChip
+import com.cc.summitmath.ui.components.GradeChip
 import com.cc.summitmath.ui.components.ScoreCard
 import com.cc.summitmath.ui.components.ScoreSlice
 import com.cc.summitmath.ui.components.SpacerH
@@ -344,7 +345,10 @@ private fun QuestionSession(
                             verticalAlignment = Alignment.CenterVertically,
                         ) {
                             Text(item.lessonTitle, color = Muted, modifier = Modifier.weight(1f))
-                            DifficultyChip(item.exercise.difficulty)
+                            Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
+                                GradeChip(item.exercise.grades)
+                                DifficultyChip(item.exercise.difficulty)
+                            }
                         }
                         SpacerH(6)
                         MathText(item.exercise.prompt)
@@ -375,7 +379,10 @@ private fun QuestionSession(
                 verticalAlignment = Alignment.CenterVertically,
             ) {
                 Text("Question ${index + 1} of ${items.size}", color = Muted)
-                DifficultyChip(item.exercise.difficulty)
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
+                    GradeChip(item.exercise.grades)
+                    DifficultyChip(item.exercise.difficulty)
+                }
             }
             if (!setLabel.isNullOrBlank()) {
                 Text(setLabel, color = Navy)

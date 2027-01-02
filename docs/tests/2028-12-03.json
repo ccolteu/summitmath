@@ -254,7 +254,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{5}{36}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{5}{36}$. Simplify: $\\frac{5}{36} = \\frac{5}{36}$."
     },
     {
       "id": "coordinate-plane-g79",
@@ -282,7 +282,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Slope is rise over run: $\\frac{2-1}{2--2} = \\frac{1}{4}$."
+      "explanation": "Slope is rise over run: $\\frac{2-1}{2-(-2)} = \\frac{1}{4}$."
     },
     {
       "id": "properties-g69",
@@ -782,11 +782,11 @@
         },
         {
           "id": "d",
-          "text": "$7 < 10$"
+          "text": "$7 > 10$"
         }
       ],
       "answerId": "a",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -10 < -7."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-10 < -7$."
     },
     {
       "id": "mean-median-mode-g26",
@@ -826,7 +826,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$(8, 8)+1$"
+          "text": "$(0, 0)$"
         },
         {
           "id": "b",

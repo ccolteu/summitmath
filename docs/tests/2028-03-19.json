@@ -138,7 +138,7 @@
         },
         {
           "id": "d",
-          "text": "$(6, 6)+1$"
+          "text": "$(0, 0)$"
         }
       ],
       "answerId": "b",
@@ -282,7 +282,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$81^3$ means $81$ multiplied $3$ times, which equals $531441$."
+      "explanation": "$81^3$ means $3$ factors of $81$, which equals $531441$."
     },
     {
       "id": "graphs-g24",
@@ -702,7 +702,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{5}{25}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{5}{25}$. Simplify: $\\frac{5}{25} = \\frac{1}{5}$."
     },
     {
       "id": "four-operations-g32",
@@ -774,7 +774,7 @@
         },
         {
           "id": "b",
-          "text": "$1 < 12$"
+          "text": "$1 > 12$"
         },
         {
           "id": "c",
@@ -786,7 +786,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -12 < -1."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-12 < -1$."
     },
     {
       "id": "points-lines-angles-g19",

@@ -282,7 +282,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{10}{12}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{10}{12}$. Simplify: $\\frac{10}{12} = \\frac{5}{6}$."
     },
     {
       "id": "equations-g82",
@@ -366,7 +366,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "$17^2$ means $17$ multiplied $2$ times, which equals $289$."
+      "explanation": "$17^2$ means $2$ factors of $17$, which equals $289$."
     },
     {
       "id": "factors-primes-g83",
@@ -522,7 +522,7 @@
         },
         {
           "id": "b",
-          "text": "$5\\frac{6}{8}$"
+          "text": "$5\\frac{3}{4}$"
         },
         {
           "id": "c",
@@ -534,7 +534,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$8 \\times 5 = 40$, and $46 - 40 = 6$, so the mixed number is $5\\frac{6}{8}$."
+      "explanation": "$8 \\times 5 = 40$, and $46 - 40 = 6$, so the mixed number is $5\\frac{6}{8} = 5\\frac{3}{4}$."
     },
     {
       "id": "surface-volume-g37",
@@ -814,7 +814,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Slope is rise over run: $\\frac{-7--3}{5-3} = \\frac{-4}{2}$."
+      "explanation": "Slope is rise over run: $\\frac{-7-(-3)}{5-3} = \\frac{-4}{2}$."
     },
     {
       "id": "percent-g43",
@@ -898,7 +898,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -7 < -4."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-7 < -4$."
     },
     {
       "id": "fractions-g95",

@@ -254,7 +254,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Add the known fractions: $\\frac{1}{5} + \\frac{1}{2} = \\frac{2}{10} + \\frac{5}{10} = \\frac{7}{10}$. The whole is $\\frac{10}{10}$, so the leftover is $\\frac{10}{10} - \\frac{7}{10} = \\frac{3}{10}$. The choice $\\frac{7}{10}$ is the sum of walking and bus, not the leftover. The choice $\\frac{2}{7}$ subtracts the fractions in the wrong order or with unlike denominators. The choice $\\frac{1}{10}$ is only $\\frac{1}{2} - \\frac{1}{5}$."
+      "explanation": "Add the known fractions: $\\frac{1}{5} + \\frac{1}{2} = \\frac{2}{10} + \\frac{5}{10} = \\frac{7}{10}$. The whole is $\\frac{10}{10}$, so the leftover is $\\frac{10}{10} - \\frac{7}{10} = \\frac{3}{10}$. The choice $\\frac{7}{10}$ is the sum of walking and bus, not the leftover. The choice $\\frac{2}{7}$ adds the numerators and adds the denominators: $\\frac{1+1}{5+2} = \\frac{2}{7}$. The choice $\\frac{1}{10}$ subtracts $\\frac{1}{2} - \\frac{2}{5} = \\frac{5}{10} - \\frac{4}{10} = \\frac{1}{10}$, using $\\frac{2}{5}$ instead of $\\frac{1}{5}$."
     },
     {
       "id": "units-conversions-q10",
@@ -478,7 +478,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Dividing by a fraction is multiplying by its reciprocal. The reciprocal of $\\frac{2}{3}$ is $\\frac{3}{2}$, so $\\frac{5}{6} \\div \\frac{2}{3} = \\frac{5}{6} \\times \\frac{3}{2} = \\frac{15}{12} = \\frac{5}{4}$. Multiplying by $\\frac{2}{3}$ instead of the reciprocal would give $\\frac{10}{18}$. The choice $\\frac{4}{5}$ swaps the quotient."
+      "explanation": "Dividing by a fraction is multiplying by its reciprocal. The reciprocal of $\\frac{2}{3}$ is $\\frac{3}{2}$, so $\\frac{5}{6} \\div \\frac{2}{3} = \\frac{5}{6} \\times \\frac{3}{2} = \\frac{15}{12} = \\frac{5}{4}$. Multiplying by $\\frac{2}{3}$ instead of the reciprocal would give $\\frac{10}{18}$. The choice $\\frac{4}{5}$ swaps the quotient. The choice $\\frac{7}{9}$ adds the numerators and adds the denominators: $\\frac{5 + 2}{6 + 3} = \\frac{7}{9}$."
     },
     {
       "id": "mean-median-mode-q12",
@@ -674,7 +674,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Area of a triangle $= \\frac{1}{2} \\times$ base $\\times$ height $= \\frac{1}{2} \\times 10 \\times 6 = 30$ in$^2$. The choice $60$ in$^2$ forgets the $\\frac{1}{2}$ and treats the triangle like a parallelogram. The choice $16$ in$^2$ adds base and height. The choice $32$ in$^2$ is a perimeter-style mix of the side lengths."
+      "explanation": "Area of a triangle $= \\frac{1}{2} \\times$ base $\\times$ height $= \\frac{1}{2} \\times 10 \\times 6 = 30$ in$^2$. The choice $60$ in$^2$ forgets the $\\frac{1}{2}$ and treats the triangle like a parallelogram. The choice $16$ in$^2$ adds base and height. The choice $32$ in$^2$ uses $2 \\times (10 + 6) = 32$. The height is not a side, so that computation is not the triangle's area."
     },
     {
       "id": "systems-q3",
@@ -870,7 +870,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Distribute: $4(3x - 1) = 12x - 4$, and $-2(x + 5) = -2x - 10$. Combine: $12x - 2x = 10x$, and $-4 - 10 = -14$. The simplified expression is $10x - 14$. The choice $10x + 6$ treats $-2(x + 5)$ as $-2x + 10$. The choice $12x - 6$ forgets to distribute the $2$ onto $x$."
+      "explanation": "Distribute: $4(3x - 1) = 12x - 4$, and $-2(x + 5) = -2x - 10$. Combine: $12x - 2x = 10x$, and $-4 - 10 = -14$. The simplified expression is $10x - 14$. The choice $10x + 6$ treats $-2(x + 5)$ as $-2x + 10$. The choice $12x - 6$ keeps $12x$, drops the $-2x$ term, and combines the constants $-1 - 5 = -6$. The choice $10x - 6$ forgets to distribute $4$ onto $-1$ and $-2$ onto $5$: $12x - 1 - 2x - 5 = 10x - 6$."
     },
     {
       "id": "integers-q9",

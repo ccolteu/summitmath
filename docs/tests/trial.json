@@ -142,7 +142,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Do multiplication and division from left to right. First $\\frac{18}{3} = 6$, so the expression is $30 - 6 + 4 \\times 2$. Next $4 \\times 2 = 8$, so the expression is $30 - 6 + 8$. Then addition and subtraction from left to right: $30 - 6 = 24$, then $24 + 8 = 32$. Choice $b$ does $6 + 8$ first and then $30 - 10$. Choice $c$ computes $30 - 6 + 4$ and forgets to multiply $4 \\times 2$. Choice $d$ does $30 - 6 - 8$."
+      "explanation": "Do multiplication and division from left to right. First $\\frac{18}{3} = 6$, so the expression is $30 - 6 + 4 \\times 2$. Next $4 \\times 2 = 8$, so the expression is $30 - 6 + 8$. Then addition and subtraction from left to right: $30 - 6 = 24$, then $24 + 8 = 32$. Choice $b$ subtracts $6$ and $4$ from $30$ and forgets to multiply $4 \\times 2$: $30 - 6 - 4 = 20$. Choice $c$ computes $30 - 6 + 4$ and forgets to multiply $4 \\times 2$. Choice $d$ does $30 - 6 - 8$."
     },
     {
       "id": "decimals-q10",
@@ -170,7 +170,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "The divisor $0.07$ is not a whole number. Multiply the dividend and the divisor by $100$: $6.3 \\times 100 = 630$ and $0.07 \\times 100 = 7$. Then $\\frac{630}{7} = 90$. Check: $0.07 \\times 90 = 6.3$. The choice $9$ multiplies by $10$ only once."
+      "explanation": "The divisor $0.07$ is not a whole number. Multiply the dividend and the divisor by $100$: $6.3 \\times 100 = 630$ and $0.07 \\times 100 = 7$. Then $\\frac{630}{7} = 90$. Check: $0.07 \\times 90 = 6.3$. The choice $9$ moves the decimal point in only one of the two numbers, for example $\\frac{6.3}{0.7} = 9$. Multiplying both the dividend and the divisor by $10$ still gives $\\frac{63}{0.7} = 90$."
     },
     {
       "id": "functions-q11",
@@ -349,7 +349,7 @@
               "l",
               "m"
             ],
-            "given": "108\u00b0",
+            "given": "108°",
             "givenIndex": 3
           }
         ]
@@ -521,7 +521,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiplication and division are partners, done left to right. First $\\frac{24}{4} = 6$. Then $6 \\times 3 = 18$. Choice $a$ does $4 \\times 3$ first and then $\\frac{24}{12}$. Choice $c$ stops after the division. Choice $d$ adds $24 + 3$."
+      "explanation": "Multiplication and division are partners, done left to right. First $\\frac{24}{4} = 6$. Then $6 \\times 3 = 18$. Choice $a$ does $4 \\times 3$ first and then $\\frac{24}{12}$. Choice $c$ divides $24$ by $3$: $\\frac{24}{3} = 8$. Stopping after the first division would give $6$, not $8$. Choice $d$ adds $24 + 3$."
     },
     {
       "id": "polygons-q6",
@@ -577,7 +577,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Factor: $18 = 2 \\times 3 \\times 3$ and $24 = 2 \\times 2 \\times 2 \\times 3$. The LCM takes each prime the greater number of times: three $2$s and two $3$s. So $\\mathrm{LCM}(18, 24) = 2 \\times 2 \\times 2 \\times 3 \\times 3 = 72$. Check: $72 \\div 18 = 4$ and $72 \\div 24 = 3$. The choice $6$ is the GCF, and $432 = 18 \\times 24$ is a common multiple but not the least."
+      "explanation": "Factor: $18 = 2 \\times 3 \\times 3$ and $24 = 2 \\times 2 \\times 2 \\times 3$. The LCM takes each prime the greater number of times: three $2$s and two $3$s. So $\\mathrm{LCM}(18, 24) = 2 \\times 2 \\times 2 \\times 3 \\times 3 = 72$. Check: $72 \\div 18 = 4$ and $72 \\div 24 = 3$. The choice $6$ is the GCF. The choice $36$ is a multiple of $18$, but $\\frac{36}{24} = 1.5$, so $36$ is not a multiple of $24$. The choice $432 = 18 \\times 24$ is a common multiple but not the least."
     },
     {
       "id": "add-subtract-fractions-q2",

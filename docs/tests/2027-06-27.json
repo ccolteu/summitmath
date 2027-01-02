@@ -30,7 +30,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{15}{12}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{15}{12}$. Simplify: $\\frac{15}{12} = \\frac{5}{4}$."
     },
     {
       "id": "inequalities-g67",
@@ -178,27 +178,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $5:4$. A side on the smaller figure is $40$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $4:5$. A side on the smaller figure is $64$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$32$"
+          "text": "$80$"
         },
         {
           "id": "b",
-          "text": "$72$"
+          "text": "$64$"
         },
         {
           "id": "c",
-          "text": "$36$"
+          "text": "$144$"
         },
         {
           "id": "d",
-          "text": "$40$"
+          "text": "$85$"
         }
       ],
       "answerId": "a",
-      "explanation": "The scale factor is $\\frac{4}{5}$, so the larger side is $40 \\times \\frac{4}{5} = 32$."
+      "explanation": "The scale factor is $\\frac{5}{4}$, so the larger side is $64 \\times \\frac{5}{4} = 80$."
     },
     {
       "id": "surface-volume-g24",
@@ -418,7 +418,7 @@
         },
         {
           "id": "d",
-          "text": "$\\frac{2}{9}+1$"
+          "text": "$1$"
         }
       ],
       "answerId": "a",
@@ -518,23 +518,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$2 \\times 10^11$"
+          "text": "$2 \\times 10^{11}$"
         },
         {
           "id": "b",
-          "text": "$2 \\times 10^12$"
+          "text": "$2 \\times 10^{12}$"
         },
         {
           "id": "c",
-          "text": "$2 \\times 10^13$"
+          "text": "$2 \\times 10^{13}$"
         },
         {
           "id": "d",
-          "text": "$20 \\times 10^12$"
+          "text": "$20 \\times 10^{12}$"
         }
       ],
       "answerId": "b",
-      "explanation": "$2,000,000,000,000 = 2 \\times 10^12$."
+      "explanation": "$2,000,000,000,000 = 2 \\times 10^{12}$."
     },
     {
       "id": "integers-g11",
@@ -558,11 +558,11 @@
         },
         {
           "id": "d",
-          "text": "$6 < 10$"
+          "text": "$6 > 10$"
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -10 < -6."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-10 < -6$."
     },
     {
       "id": "probability-g13",
@@ -758,7 +758,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$88^4$ means $88$ multiplied $4$ times, which equals $59969536$."
+      "explanation": "$88^4$ means $4$ factors of $88$, which equals $59969536$."
     },
     {
       "id": "expressions-g84",
@@ -886,7 +886,7 @@
         },
         {
           "id": "b",
-          "text": "$2\\frac{2}{8}$"
+          "text": "$2\\frac{1}{4}$"
         },
         {
           "id": "c",
@@ -898,7 +898,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$8 \\times 2 = 16$, and $18 - 16 = 2$, so the mixed number is $2\\frac{2}{8}$."
+      "explanation": "$8 \\times 2 = 16$, and $18 - 16 = 2$, so the mixed number is $2\\frac{2}{8} = 2\\frac{1}{4}$."
     },
     {
       "id": "multiply-divide-integers-g28",

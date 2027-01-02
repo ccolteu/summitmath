@@ -30,7 +30,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -11 < -9."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-11 < -9$."
     },
     {
       "id": "mixed-numbers-g35",
@@ -50,7 +50,7 @@
         },
         {
           "id": "c",
-          "text": "$7\\frac{2}{8}$"
+          "text": "$7\\frac{1}{4}$"
         },
         {
           "id": "d",
@@ -58,7 +58,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$8 \\times 7 = 56$, and $58 - 56 = 2$, so the mixed number is $7\\frac{2}{8}$."
+      "explanation": "$8 \\times 7 = 56$, and $58 - 56 = 2$, so the mixed number is $7\\frac{2}{8} = 7\\frac{1}{4}$."
     },
     {
       "id": "surface-volume-g59",
@@ -170,7 +170,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "$63^3$ means $63$ multiplied $3$ times, which equals $250047$."
+      "explanation": "$63^3$ means $3$ factors of $63$, which equals $250047$."
     },
     {
       "id": "properties-g11",
@@ -502,7 +502,7 @@
         },
         {
           "id": "d",
-          "text": "$1:1+1$"
+          "text": "$2:1$"
         }
       ],
       "answerId": "c",
@@ -926,7 +926,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Slope is rise over run: $\\frac{-1--2}{4-2} = \\frac{1}{2}$."
+      "explanation": "Slope is rise over run: $\\frac{-1-(-2)}{4-2} = \\frac{1}{2}$."
     },
     {
       "id": "equations-g26",

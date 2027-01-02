@@ -30,7 +30,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{8}{42}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{8}{42}$. Simplify: $\\frac{8}{42} = \\frac{4}{21}$."
     },
     {
       "id": "polygons-g83",
@@ -562,7 +562,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -2 < -1."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-2 < -1$."
     },
     {
       "id": "properties-g86",
@@ -674,7 +674,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$77^2$ means $77$ multiplied $2$ times, which equals $5929$."
+      "explanation": "$77^2$ means $2$ factors of $77$, which equals $5929$."
     },
     {
       "id": "triangles-g63",
@@ -918,7 +918,7 @@
         },
         {
           "id": "c",
-          "text": "$\\frac{1}{8}+1$"
+          "text": "$8$"
         },
         {
           "id": "d",

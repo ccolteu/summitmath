@@ -194,11 +194,11 @@
         },
         {
           "id": "d",
-          "text": "$9 < 10$"
+          "text": "$9 > 10$"
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -10 < -9."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-10 < -9$."
     },
     {
       "id": "place-value-g27",
@@ -330,7 +330,7 @@
         },
         {
           "id": "c",
-          "text": "$5\\frac{6}{9}$"
+          "text": "$5\\frac{2}{3}$"
         },
         {
           "id": "d",
@@ -338,7 +338,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$9 \\times 5 = 45$, and $51 - 45 = 6$, so the mixed number is $5\\frac{6}{9}$."
+      "explanation": "$9 \\times 5 = 45$, and $51 - 45 = 6$, so the mixed number is $5\\frac{6}{9} = 5\\frac{2}{3}$."
     },
     {
       "id": "multiply-divide-fractions-g81",
@@ -366,7 +366,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{12}{28}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{12}{28}$. Simplify: $\\frac{12}{28} = \\frac{3}{7}$."
     },
     {
       "id": "circles-g83",
@@ -450,7 +450,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$29^2$ means $29$ multiplied $2$ times, which equals $841$."
+      "explanation": "$29^2$ means $2$ factors of $29$, which equals $841$."
     },
     {
       "id": "points-lines-angles-g74",
@@ -590,7 +590,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Slope is rise over run: $\\frac{0--4}{4-1} = \\frac{4}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{0-(-4)}{4-1} = \\frac{4}{3}$."
     },
     {
       "id": "congruence-similarity-g66",

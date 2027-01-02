@@ -142,7 +142,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -12 < -2."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-12 < -2$."
     },
     {
       "id": "systems-g8",
@@ -266,15 +266,15 @@
       "choices": [
         {
           "id": "a",
-          "text": "$3 \\times 10^11$"
+          "text": "$3 \\times 10^{11}$"
         },
         {
           "id": "b",
-          "text": "$3 \\times 10^10$"
+          "text": "$3 \\times 10^{10}$"
         },
         {
           "id": "c",
-          "text": "$30 \\times 10^10$"
+          "text": "$30 \\times 10^{10}$"
         },
         {
           "id": "d",
@@ -282,7 +282,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$30,000,000,000 = 3 \\times 10^10$."
+      "explanation": "$30,000,000,000 = 3 \\times 10^{10}$."
     },
     {
       "id": "congruence-similarity-g30",
@@ -562,7 +562,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{6}{8}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{6}{8}$. Simplify: $\\frac{6}{8} = \\frac{3}{4}$."
     },
     {
       "id": "simplifying-expressions-g25",
@@ -618,7 +618,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$14^2$ means $14$ multiplied $2$ times, which equals $196$."
+      "explanation": "$14^2$ means $2$ factors of $14$, which equals $196$."
     },
     {
       "id": "order-of-operations-g88",
@@ -758,7 +758,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Slope is rise over run: $\\frac{3-1}{0--1} = \\frac{2}{1}$."
+      "explanation": "Slope is rise over run: $\\frac{3-1}{0-(-1)} = \\frac{2}{1}$."
     },
     {
       "id": "multiply-divide-integers-g48",

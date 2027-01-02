@@ -30,7 +30,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -10 < -3."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-10 < -3$."
     },
     {
       "id": "exponents-roots-g41",
@@ -58,7 +58,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "$43^4$ means $43$ multiplied $4$ times, which equals $3418801$."
+      "explanation": "$43^4$ means $4$ factors of $43$, which equals $3418801$."
     },
     {
       "id": "multiply-divide-integers-g79",
@@ -338,7 +338,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{4}{30}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{4}{30}$. Simplify: $\\frac{4}{30} = \\frac{2}{15}$."
     },
     {
       "id": "add-subtract-fractions-g70",
@@ -494,7 +494,7 @@
         },
         {
           "id": "b",
-          "text": "$7\\frac{2}{4}$"
+          "text": "$7\\frac{1}{2}$"
         },
         {
           "id": "c",
@@ -506,7 +506,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$4 \\times 7 = 28$, and $30 - 28 = 2$, so the mixed number is $7\\frac{2}{4}$."
+      "explanation": "$4 \\times 7 = 28$, and $30 - 28 = 2$, so the mixed number is $7\\frac{2}{4} = 7\\frac{1}{2}$."
     },
     {
       "id": "inequalities-g8",

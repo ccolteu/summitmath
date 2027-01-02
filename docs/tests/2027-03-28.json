@@ -74,11 +74,11 @@
         },
         {
           "id": "b",
-          "text": "$45^\\circ+1$"
+          "text": "$90^\\circ$"
         },
         {
           "id": "c",
-          "text": "$45^\\circ+2$"
+          "text": "$180^\\circ$"
         },
         {
           "id": "d",
@@ -254,7 +254,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{9}{36}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{9}{36}$. Simplify: $\\frac{9}{36} = \\frac{1}{4}$."
     },
     {
       "id": "functions-g62",
@@ -366,7 +366,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Slope is rise over run: $\\frac{-4-0}{2--2} = \\frac{-4}{4}$."
+      "explanation": "Slope is rise over run: $\\frac{-4-0}{2-(-2)} = \\frac{-4}{4}$."
     },
     {
       "id": "order-of-operations-g36",
@@ -814,7 +814,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -7 < -6."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-7 < -6$."
     },
     {
       "id": "mean-median-mode-g53",

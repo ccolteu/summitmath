@@ -170,7 +170,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Do multiplication and division from left to right. First $\\frac{18}{3} = 6$, so the expression is $30 - 6 + 4 \\times 2$. Next $4 \\times 2 = 8$, so the expression is $30 - 6 + 8$. Then addition and subtraction from left to right: $30 - 6 = 24$, then $24 + 8 = 32$. Choice $b$ does $6 + 8$ first and then $30 - 10$. Choice $c$ computes $30 - 6 + 4$ and forgets to multiply $4 \\times 2$. Choice $d$ does $30 - 6 - 8$."
+      "explanation": "Do multiplication and division from left to right. First $\\frac{18}{3} = 6$, so the expression is $30 - 6 + 4 \\times 2$. Next $4 \\times 2 = 8$, so the expression is $30 - 6 + 8$. Then addition and subtraction from left to right: $30 - 6 = 24$, then $24 + 8 = 32$. Choice $b$ subtracts $6$ and $4$ from $30$ and forgets to multiply $4 \\times 2$: $30 - 6 - 4 = 20$. Choice $c$ computes $30 - 6 + 4$ and forgets to multiply $4 \\times 2$. Choice $d$ does $30 - 6 - 8$."
     },
     {
       "id": "properties-q11",
@@ -198,7 +198,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Break $48$ into $50 - 2$. The distributive property says $7 \\times (50 - 2) = 7 \\times 50 - 7 \\times 2 = 350 - 14 = 336$. Check: $7 \\times 48 = 7 \\times 40 + 7 \\times 8 = 280 + 56 = 336$. The choice $384$ forgets to subtract and instead adds $350 + 14$."
+      "explanation": "Break $48$ into $50 - 2$. The distributive property says $7 \\times (50 - 2) = 7 \\times 50 - 7 \\times 2 = 350 - 14 = 336$. Check: $7 \\times 48 = 7 \\times 40 + 7 \\times 8 = 280 + 56 = 336$. The choice $384$ is $8 \\times 48$, which uses $8$ instead of $7$. The choice $286$ adds $6$ instead of $56$: $280 + 6 = 286$. The choice $56$ stops after $7 \\times 8$."
     },
     {
       "id": "inequalities-q6",
@@ -254,7 +254,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The mean is the sum divided by 4, so the sum of all four numbers is $12 \\times 4 = 48$. The three known numbers add to $9 + 14 + 11 = 34$. The fourth number is $48 - 34 = 14$. The choice 12 repeats the mean. The choice 48 is the total sum. The choice 13 is a nearby miss from subtracting incorrectly."
+      "explanation": "The mean is the sum divided by 4, so the sum of all four numbers is $12 \\times 4 = 48$. The three known numbers add to $9 + 14 + 11 = 34$. The fourth number is $48 - 34 = 14$. The choice 12 repeats the mean. The choice 48 is the total sum. The choice 13 uses $48 - 35 = 13$, which counts the $11$ as $12$."
     },
     {
       "id": "functions-q10",
@@ -310,7 +310,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "A 90° counterclockwise turn about the origin sends $(x, y)$ to $(-y, x)$. Here $x = 3$ and $y = -2$, so $-y = 2$ and the image is $(2, 3)$. Check the distance: $3^2 + (-2)^2 = 13$ and $2^2 + 3^2 = 13$. The choice $(-2, -3)$ is the 90° clockwise image, because a clockwise turn sends $(x, y)$ to $(y, -x)$. The choice $(-3, 2)$ reflects through the origin in one coordinate only. The choice $(2, -3)$ swaps the coordinates without the sign change required by the rule."
+      "explanation": "A 90° counterclockwise turn about the origin sends $(x, y)$ to $(-y, x)$. Here $x = 3$ and $y = -2$, so $-y = 2$ and the image is $(2, 3)$. Check the distance: $3^2 + (-2)^2 = 13$ and $2^2 + 3^2 = 13$. The choice $(-2, -3)$ is the 90° clockwise image, because a clockwise turn sends $(x, y)$ to $(y, -x)$. The choice $(-3, 2)$ is the image after a reflection through the origin, which sends $(x, y)$ to $(-x, -y)$. The choice $(2, -3)$ reflects $(3, -2)$ across the line $y = -x$, which sends $(x, y)$ to $(-y, -x)$. Swapping the coordinates of $(3, -2)$ gives $(-2, 3)$, which is not a choice."
     },
     {
       "id": "circles-q6",
@@ -338,7 +338,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "The circumference is $2\\pi \\times 9 = 18\\pi$. The arc is $\\frac{40}{360} = \\frac{1}{9}$ of the circumference, so the arc length is $\\frac{1}{9} \\times 18\\pi = 2\\pi$. The choice $9\\pi$ uses the radius as if it were the arc. The choice $4\\pi$ doubles that mistaken value. The choice $18\\pi$ is the full circumference."
+      "explanation": "The circumference is $2\\pi \\times 9 = 18\\pi$. The arc is $\\frac{40}{360} = \\frac{1}{9}$ of the circumference, so the arc length is $\\frac{1}{9} \\times 18\\pi = 2\\pi$. The choice $9\\pi$ uses the radius as if it were the arc. The choice $4\\pi$ doubles the correct arc length: $2 \\times 2\\pi = 4\\pi$. The choice $18\\pi$ is the full circumference."
     },
     {
       "id": "place-value-q7",
@@ -478,7 +478,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The area of a triangle is $\\frac{1}{2} \\times \\text{base} \\times \\text{height} = \\frac{1}{2} \\times 14 \\times 9 = 63$ square meters. Forgetting the $\\frac{1}{2}$ would give $126$ m$^2$, which is the area of a parallelogram with the same base and height."
+      "explanation": "The area of a triangle is $\\frac{1}{2} \\times \\text{base} \\times \\text{height} = \\frac{1}{2} \\times 14 \\times 9 = 63$ square meters. The choice $23$ m$^2$ adds the base and the height: $14 + 9 = 23$. Forgetting the $\\frac{1}{2}$ would give $126$ m$^2$, which is the area of a parallelogram with the same base and height. The choice $46$ m$^2$ uses $2 \\times (14 + 9) = 46$."
     },
     {
       "id": "four-operations-q3",
@@ -633,7 +633,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Subtract: $5\\frac{1}{2} - 2\\frac{3}{4}$. Write as improper fractions: $\\frac{11}{2} - \\frac{11}{4} = \\frac{22}{4} - \\frac{11}{4} = \\frac{11}{4} = 2\\frac{3}{4}$. Or regroup $5\\frac{1}{2} = 4\\frac{3}{2} = 4\\frac{6}{4}$, then $4\\frac{6}{4} - 2\\frac{3}{4} = 2\\frac{3}{4}$. The choice $3\\frac{1}{4}$ subtracts the whole numbers and then subtracts the fractions in the wrong order."
+      "explanation": "Subtract: $5\\frac{1}{2} - 2\\frac{3}{4}$. Write as improper fractions: $\\frac{11}{2} - \\frac{11}{4} = \\frac{22}{4} - \\frac{11}{4} = \\frac{11}{4} = 2\\frac{3}{4}$. Or regroup $5\\frac{1}{2} = 4\\frac{3}{2} = 4\\frac{6}{4}$, then $4\\frac{6}{4} - 2\\frac{3}{4} = 2\\frac{3}{4}$. The choice $3\\frac{1}{4}$ subtracts the whole numbers and then subtracts the fractions in the wrong order: $5 - 2 = 3$ and $\\frac{3}{4} - \\frac{1}{2} = \\frac{1}{4}$. The choice $2\\frac{1}{4}$ regroups to a whole of $2$ and then subtracts the fractions in the wrong order: $\\frac{3}{4} - \\frac{1}{2} = \\frac{1}{4}$. The choice $3\\frac{3}{4}$ subtracts the wholes, $5 - 2 = 3$, and copies the fraction $\\frac{3}{4}$."
     },
     {
       "id": "points-lines-angles-q11",

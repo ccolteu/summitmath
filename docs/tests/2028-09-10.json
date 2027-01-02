@@ -86,7 +86,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Slope is rise over run: $\\frac{1--1}{7-4} = \\frac{2}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{1-(-1)}{7-4} = \\frac{2}{3}$."
     },
     {
       "id": "polygons-g19",
@@ -394,7 +394,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -9 < -2."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-9 < -2$."
     },
     {
       "id": "surface-volume-g40",
@@ -534,7 +534,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{4}{8}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{4}{8}$. Simplify: $\\frac{4}{8} = \\frac{1}{2}$."
     },
     {
       "id": "mixed-numbers-g103",
@@ -682,27 +682,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $5:3$. A side on the smaller figure is $40$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $3:5$. A side on the smaller figure is $42$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$40$"
+          "text": "$42$"
         },
         {
           "id": "b",
-          "text": "$24$"
+          "text": "$70$"
         },
         {
           "id": "c",
-          "text": "$27$"
+          "text": "$112$"
         },
         {
           "id": "d",
-          "text": "$64$"
+          "text": "$75$"
         }
       ],
       "answerId": "b",
-      "explanation": "The scale factor is $\\frac{3}{5}$, so the larger side is $40 \\times \\frac{3}{5} = 24$."
+      "explanation": "The scale factor is $\\frac{5}{3}$, so the larger side is $42 \\times \\frac{5}{3} = 70$."
     },
     {
       "id": "scientific-notation-g63",
@@ -714,11 +714,11 @@
       "choices": [
         {
           "id": "a",
-          "text": "$9 \\times 10^11$"
+          "text": "$9 \\times 10^{11}$"
         },
         {
           "id": "b",
-          "text": "$9 \\times 10^10$"
+          "text": "$9 \\times 10^{10}$"
         },
         {
           "id": "c",
@@ -726,11 +726,11 @@
         },
         {
           "id": "d",
-          "text": "$90 \\times 10^10$"
+          "text": "$90 \\times 10^{10}$"
         }
       ],
       "answerId": "b",
-      "explanation": "$90,000,000,000 = 9 \\times 10^10$."
+      "explanation": "$90,000,000,000 = 9 \\times 10^{10}$."
     },
     {
       "id": "inequalities-g77",
@@ -898,7 +898,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$66^3$ means $66$ multiplied $3$ times, which equals $287496$."
+      "explanation": "$66^3$ means $3$ factors of $66$, which equals $287496$."
     },
     {
       "id": "add-subtract-integers-g28",

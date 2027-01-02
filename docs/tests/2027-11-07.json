@@ -130,7 +130,7 @@
         },
         {
           "id": "b",
-          "text": "$5\\frac{3}{6}$"
+          "text": "$5\\frac{1}{2}$"
         },
         {
           "id": "c",
@@ -142,7 +142,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$6 \\times 5 = 30$, and $33 - 30 = 3$, so the mixed number is $5\\frac{3}{6}$."
+      "explanation": "$6 \\times 5 = 30$, and $33 - 30 = 3$, so the mixed number is $5\\frac{3}{6} = 5\\frac{1}{2}$."
     },
     {
       "id": "multiply-divide-fractions-g49",
@@ -170,7 +170,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{15}{49}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{15}{49}$. Simplify: $\\frac{15}{49} = \\frac{15}{49}$."
     },
     {
       "id": "four-operations-g67",
@@ -534,7 +534,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "$27^3$ means $27$ multiplied $3$ times, which equals $19683$."
+      "explanation": "$27^3$ means $3$ factors of $27$, which equals $19683$."
     },
     {
       "id": "add-subtract-integers-g49",
@@ -742,23 +742,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$4 \\times 10^12$"
+          "text": "$4 \\times 10^{12}$"
         },
         {
           "id": "b",
-          "text": "$40 \\times 10^11$"
+          "text": "$40 \\times 10^{11}$"
         },
         {
           "id": "c",
-          "text": "$4 \\times 10^10$"
+          "text": "$4 \\times 10^{10}$"
         },
         {
           "id": "d",
-          "text": "$4 \\times 10^11$"
+          "text": "$4 \\times 10^{11}$"
         }
       ],
       "answerId": "d",
-      "explanation": "$400,000,000,000 = 4 \\times 10^11$."
+      "explanation": "$400,000,000,000 = 4 \\times 10^{11}$."
     },
     {
       "id": "perimeter-area-g1",
@@ -870,7 +870,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Slope is rise over run: $\\frac{-4--3}{5-1} = \\frac{-1}{4}$."
+      "explanation": "Slope is rise over run: $\\frac{-4-(-3)}{5-1} = \\frac{-1}{4}$."
     },
     {
       "id": "mean-median-mode-g14",

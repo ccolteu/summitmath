@@ -30,7 +30,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The fact is $100$ centimeters $= 1$ meter. Then $3\\text{ meters} \\times \\frac{100\\text{ centimeters}}{1\\text{ meter}} = 300$ centimeters. Multiplying by $10$ would convert meters to decimeters, not centimeters."
+      "explanation": "The fact is $100$ centimeters $= 1$ meter. Then $3\\text{ meters} \\times \\frac{100\\text{ centimeters}}{1\\text{ meter}} = 300$ centimeters. The choice $30$ centimeters multiplies by $10$: $3 \\times 10 = 30$. The choice $3{,}000$ centimeters multiplies by $1{,}000$. The choice $0.03$ centimeters divides by $100$ instead of multiplying."
     },
     {
       "id": "perimeter-area-q6",
@@ -58,7 +58,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The height may fall outside the triangle if an angle is obtuse. You still use the perpendicular height, 4 cm. Area $= \\frac{1}{2} \\times 9 \\times 4 = 18$ cm$^2$. The choice $22.5$ cm$^2$ wrongly uses the slanted side 5: $\\frac{1}{2} \\times 9 \\times 5 = 22.5$. The choice $36$ cm$^2$ forgets the $\\frac{1}{2}$. The choice $20$ cm$^2$ adds 9, 4, and a leftover 7."
+      "explanation": "The height may fall outside the triangle if an angle is obtuse. You still use the perpendicular height, 4 cm. Area $= \\frac{1}{2} \\times 9 \\times 4 = 18$ cm$^2$. The choice $22.5$ cm$^2$ wrongly uses the slanted side 5: $\\frac{1}{2} \\times 9 \\times 5 = 22.5$. The choice $36$ cm$^2$ forgets the $\\frac{1}{2}$. The choice $20$ cm$^2$ multiplies the height by the slanted side: $4 \\times 5 = 20$."
     },
     {
       "id": "add-subtract-fractions-q1",
@@ -142,7 +142,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The opposite of $-11$ is $11$. The opposite of $11$ is $-11$. So the opposite of the opposite of a number is the number itself. The choice $11$ stops after taking one opposite."
+      "explanation": "The opposite of $-11$ is $11$. The opposite of $11$ is $-11$. So the opposite of the opposite of a number is the number itself. The choice $11$ stops after taking one opposite. The choice $|-11|$ equals $11$, so it is the same value as that one-opposite mistake."
     },
     {
       "id": "triangles-q4",
@@ -170,7 +170,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "The Pythagorean theorem says $5^2 + 12^2 = c^2$. $25 + 144 = 169$, and $\\sqrt{169} = 13$. This is the $5$-$12$-$13$ triple. Choice $b$ adds the legs. Choice $c$ takes a square root too early. Choice $d$ multiplies the legs."
+      "explanation": "The Pythagorean theorem says $5^2 + 12^2 = c^2$. $25 + 144 = 169$, and $\\sqrt{169} = 13$. This is the $5$-$12$-$13$ triple. Choice $b$ adds the legs. Choice $c$ adds the legs under a square root: $\\sqrt{5 + 12} = \\sqrt{17}$. Choice $d$ multiplies the legs."
     },
     {
       "id": "graphs-q5",
@@ -226,7 +226,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The discount is $20\\%$ of $80$: $0.20 \\times 80 = 16$. The sale price is $80 - 16 = 64$. Tax is $5\\%$ of the sale price: $0.05 \\times 64 = 3.20$. The total is $64 + 3.20 = 67.20$. The choice $\\$64$ stops before tax. Charging tax on the original $\\$80$ would be a different, incorrect total."
+      "explanation": "The discount is $20\\%$ of $80$: $0.20 \\times 80 = 16$. The sale price is $80 - 16 = 64$. Tax is $5\\%$ of the sale price: $0.05 \\times 64 = 3.20$. The total is $64 + 3.20 = 67.20$. The choice $\\$64$ stops before tax. The choice $\\$68.00$ charges tax on the original price and adds it to the sale price: $0.05 \\times 80 = 4$, then $64 + 4 = 68$. The choice $\\$84.00$ adds that same tax to the original price: $80 + 4 = 84$."
     },
     {
       "id": "gcf-lcm-q11",
@@ -254,7 +254,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Factor: $18 = 2 \\times 3 \\times 3$ and $24 = 2 \\times 2 \\times 2 \\times 3$. The LCM takes each prime the greater number of times: three $2$s and two $3$s. So $\\mathrm{LCM}(18, 24) = 2 \\times 2 \\times 2 \\times 3 \\times 3 = 72$. Check: $72 \\div 18 = 4$ and $72 \\div 24 = 3$. The choice $6$ is the GCF, and $432 = 18 \\times 24$ is a common multiple but not the least."
+      "explanation": "Factor: $18 = 2 \\times 3 \\times 3$ and $24 = 2 \\times 2 \\times 2 \\times 3$. The LCM takes each prime the greater number of times: three $2$s and two $3$s. So $\\mathrm{LCM}(18, 24) = 2 \\times 2 \\times 2 \\times 3 \\times 3 = 72$. Check: $72 \\div 18 = 4$ and $72 \\div 24 = 3$. The choice $6$ is the GCF. The choice $36$ is a multiple of $18$, but $\\frac{36}{24} = 1.5$, so $36$ is not a multiple of $24$. The choice $432 = 18 \\times 24$ is a common multiple but not the least."
     },
     {
       "id": "ratios-proportions-q5",
@@ -786,7 +786,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Areas of similar figures scale by the square of the side ratio. The side ratio from larger to smaller is $\\frac{2}{5}$, so the area ratio is $\\left(\\frac{2}{5}\\right)^2 = \\frac{4}{25}$. The smaller area is $75 \\times \\frac{4}{25} = 12$. Scaling area by $\\frac{2}{5}$ would give $30$, which uses the length factor only once."
+      "explanation": "Areas of similar figures scale by the square of the side ratio. The side ratio from larger to smaller is $\\frac{2}{5}$, so the area ratio is $\\left(\\frac{2}{5}\\right)^2 = \\frac{4}{25}$. The smaller area is $75 \\times \\frac{4}{25} = 12$. Scaling area by $\\frac{2}{5}$ would give $30$, which uses the length factor only once. The choice $15$ divides $75$ by $5$. The choice $187.5$ scales by $\\frac{5}{2}$: $75 \\times \\frac{5}{2} = 187.5$."
     },
     {
       "id": "decimals-q8",
@@ -842,7 +842,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "In $2 + 4 \\times 3 - 4$, multiply first: $4 \\times 3 = 12$. Then left to right: $2 + 12 = 14$, and $14 - 4 = 10$. Choice $b$ is $(6) \\times 3 - 4 = 18 - 4 = 14$. Choice $c$ is $2 + 4 \\times (-1)$, which is not $10$ among the whole-number work of this lesson; even reading it as $3 - 4$ making a smaller amount, the value is not $10$. Choice $d$ is $2 + 12 + 4 = 18$."
+      "explanation": "In $2 + 4 \\times 3 - 4$, multiply first: $4 \\times 3 = 12$. Then left to right: $2 + 12 = 14$, and $14 - 4 = 10$. Choice $b$ is $(6) \\times 3 - 4 = 18 - 4 = 14$. Choice $c$ is $2 + 4 \\times (3 - 4) = 2 + 4 \\times (-1) = 2 - 4 = -2$, which is not $10$. Choice $d$ is $2 + 12 + 4 = 18$."
     },
     {
       "id": "polygons-q3",

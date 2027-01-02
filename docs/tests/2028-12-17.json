@@ -30,7 +30,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{6}{20}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{6}{20}$. Simplify: $\\frac{6}{20} = \\frac{3}{10}$."
     },
     {
       "id": "place-value-g16",
@@ -226,7 +226,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Slope is rise over run: $\\frac{-6--4}{6-3} = \\frac{-2}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{-6-(-4)}{6-3} = \\frac{-2}{3}$."
     },
     {
       "id": "units-conversions-g108",
@@ -282,7 +282,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$26^2$ means $26$ multiplied $2$ times, which equals $676$."
+      "explanation": "$26^2$ means $2$ factors of $26$, which equals $676$."
     },
     {
       "id": "equations-g42",
@@ -330,7 +330,7 @@
         },
         {
           "id": "c",
-          "text": "$5 < 6$"
+          "text": "$5 > 6$"
         },
         {
           "id": "d",
@@ -338,7 +338,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -6 < -5."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-6 < -5$."
     },
     {
       "id": "circles-g7",
@@ -702,7 +702,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiplication and division are partners, done left to right. First $\\frac{24}{4} = 6$. Then $6 \\times 3 = 18$. Choice $a$ does $4 \\times 3$ first and then $\\frac{24}{12}$. Choice $c$ stops after the division. Choice $d$ adds $24 + 3$."
+      "explanation": "Multiplication and division are partners, done left to right. First $\\frac{24}{4} = 6$. Then $6 \\times 3 = 18$. Choice $a$ does $4 \\times 3$ first and then $\\frac{24}{12}$. Choice $c$ divides $24$ by $3$: $\\frac{24}{3} = 8$. Stopping after the first division would give $6$, not $8$. Choice $d$ adds $24 + 3$."
     },
     {
       "id": "inequalities-g42",

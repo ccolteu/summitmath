@@ -110,11 +110,11 @@
         },
         {
           "id": "d",
-          "text": "$1 < 9$"
+          "text": "$1 > 9$"
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -9 < -1."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-9 < -1$."
     },
     {
       "id": "place-value-g1",
@@ -394,7 +394,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "$73^4$ means $73$ multiplied $4$ times, which equals $28398241$."
+      "explanation": "$73^4$ means $4$ factors of $73$, which equals $28398241$."
     },
     {
       "id": "order-of-operations-g66",
@@ -478,7 +478,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{36}{12}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{36}{12}$. Simplify: $\\frac{36}{12} = 3$."
     },
     {
       "id": "decimals-g76",
@@ -758,7 +758,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Slope is rise over run: $\\frac{-7--4}{-2--4} = \\frac{-3}{2}$."
+      "explanation": "Slope is rise over run: $\\frac{-7-(-4)}{-2-(-4)} = \\frac{-3}{2}$."
     },
     {
       "id": "inequalities-g82",
@@ -910,23 +910,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$4 \\times 10^13$"
+          "text": "$4 \\times 10^{13}$"
         },
         {
           "id": "b",
-          "text": "$4 \\times 10^12$"
+          "text": "$4 \\times 10^{12}$"
         },
         {
           "id": "c",
-          "text": "$4 \\times 10^14$"
+          "text": "$4 \\times 10^{14}$"
         },
         {
           "id": "d",
-          "text": "$40 \\times 10^13$"
+          "text": "$40 \\times 10^{13}$"
         }
       ],
       "answerId": "a",
-      "explanation": "$40,000,000,000,000 = 4 \\times 10^13$."
+      "explanation": "$40,000,000,000,000 = 4 \\times 10^{13}$."
     },
     {
       "id": "gcf-lcm-g66",

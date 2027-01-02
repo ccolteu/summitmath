@@ -226,7 +226,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$25^4$ means $25$ multiplied $4$ times, which equals $390625$."
+      "explanation": "$25^4$ means $4$ factors of $25$, which equals $390625$."
     },
     {
       "id": "expressions-g69",
@@ -282,7 +282,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Slope is rise over run: $\\frac{-5--4}{3--1} = \\frac{-1}{4}$."
+      "explanation": "Slope is rise over run: $\\frac{-5-(-4)}{3-(-1)} = \\frac{-1}{4}$."
     },
     {
       "id": "gcf-lcm-g52",
@@ -394,7 +394,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{6}{42}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{6}{42}$. Simplify: $\\frac{6}{42} = \\frac{1}{7}$."
     },
     {
       "id": "perimeter-area-g10",
@@ -502,11 +502,11 @@
         },
         {
           "id": "d",
-          "text": "$3\\frac{4}{8}$"
+          "text": "$3\\frac{1}{2}$"
         }
       ],
       "answerId": "d",
-      "explanation": "$8 \\times 3 = 24$, and $28 - 24 = 4$, so the mixed number is $3\\frac{4}{8}$."
+      "explanation": "$8 \\times 3 = 24$, and $28 - 24 = 4$, so the mixed number is $3\\frac{4}{8} = 3\\frac{1}{2}$."
     },
     {
       "id": "functions-g35",
@@ -582,7 +582,7 @@
         },
         {
           "id": "c",
-          "text": "$8 \\times 10^10$"
+          "text": "$8 \\times 10^{10}$"
         },
         {
           "id": "d",
@@ -702,7 +702,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -10 < -5."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-10 < -5$."
     },
     {
       "id": "units-conversions-g64",

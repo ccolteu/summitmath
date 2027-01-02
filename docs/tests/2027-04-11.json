@@ -58,7 +58,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$19^4$ means $19$ multiplied $4$ times, which equals $130321$."
+      "explanation": "$19^4$ means $4$ factors of $19$, which equals $130321$."
     },
     {
       "id": "functions-g73",
@@ -442,7 +442,7 @@
         },
         {
           "id": "c",
-          "text": "$4 < 9$"
+          "text": "$4 > 9$"
         },
         {
           "id": "d",
@@ -450,7 +450,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -9 < -4."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-9 < -4$."
     },
     {
       "id": "simplifying-expressions-g79",
@@ -618,7 +618,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Slope is rise over run: $\\frac{-6--3}{4-1} = \\frac{-3}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{-6-(-3)}{4-1} = \\frac{-3}{3}$."
     },
     {
       "id": "multiply-divide-integers-g7",
@@ -922,11 +922,11 @@
         },
         {
           "id": "d",
-          "text": "$5\\frac{2}{8}$"
+          "text": "$5\\frac{1}{4}$"
         }
       ],
       "answerId": "d",
-      "explanation": "$8 \\times 5 = 40$, and $42 - 40 = 2$, so the mixed number is $5\\frac{2}{8}$."
+      "explanation": "$8 \\times 5 = 40$, and $42 - 40 = 2$, so the mixed number is $5\\frac{2}{8} = 5\\frac{1}{4}$."
     },
     {
       "id": "multiply-divide-fractions-g13",
@@ -950,11 +950,11 @@
         },
         {
           "id": "d",
-          "text": "$\\frac{1}{2}+1$"
+          "text": "$1$"
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{8}{16}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{8}{16}$. Simplify: $\\frac{8}{16} = \\frac{1}{2}$."
     }
   ]
 }

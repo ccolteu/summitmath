@@ -66,27 +66,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $4:4$. A side on the smaller figure is $36$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $4:5$. A side on the smaller figure is $44$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$72$"
+          "text": "$44$"
         },
         {
           "id": "b",
-          "text": "$36$"
+          "text": "$55$"
         },
         {
           "id": "c",
-          "text": "$41$"
+          "text": "$99$"
         },
         {
           "id": "d",
-          "text": "$40$"
+          "text": "$60$"
         }
       ],
       "answerId": "b",
-      "explanation": "The scale factor is $\\frac{4}{4}$, so the larger side is $36 \\times \\frac{4}{4} = 36$."
+      "explanation": "The scale factor is $\\frac{5}{4}$, so the larger side is $44 \\times \\frac{5}{4} = 55$."
     },
     {
       "id": "properties-g31",
@@ -182,23 +182,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$4 \\times 10^11$"
+          "text": "$4 \\times 10^{11}$"
         },
         {
           "id": "b",
-          "text": "$40 \\times 10^12$"
+          "text": "$40 \\times 10^{12}$"
         },
         {
           "id": "c",
-          "text": "$4 \\times 10^13$"
+          "text": "$4 \\times 10^{13}$"
         },
         {
           "id": "d",
-          "text": "$4 \\times 10^12$"
+          "text": "$4 \\times 10^{12}$"
         }
       ],
       "answerId": "d",
-      "explanation": "$4,000,000,000,000 = 4 \\times 10^12$."
+      "explanation": "$4,000,000,000,000 = 4 \\times 10^{12}$."
     },
     {
       "id": "gcf-lcm-g19",
@@ -646,7 +646,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -10 < -2."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-10 < -2$."
     },
     {
       "id": "multiply-divide-integers-g19",
@@ -870,7 +870,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$32^2$ means $32$ multiplied $2$ times, which equals $1024$."
+      "explanation": "$32^2$ means $2$ factors of $32$, which equals $1024$."
     },
     {
       "id": "systems-g57",
@@ -926,7 +926,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Slope is rise over run: $\\frac{1-4}{1--3} = \\frac{-3}{4}$."
+      "explanation": "Slope is rise over run: $\\frac{1-4}{1-(-3)} = \\frac{-3}{4}$."
     },
     {
       "id": "points-lines-angles-g70",

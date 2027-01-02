@@ -30,7 +30,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Slope is rise over run: $\\frac{3-3}{-2--4} = \\frac{0}{2}$."
+      "explanation": "Slope is rise over run: $\\frac{3-3}{-2-(-4)} = \\frac{0}{2}$."
     },
     {
       "id": "inequalities-g32",
@@ -94,27 +94,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $3:3$. A side on the smaller figure is $24$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $3:4$. A side on the smaller figure is $48$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$27$"
-        },
-        {
-          "id": "b",
-          "text": "$24$"
-        },
-        {
-          "id": "c",
           "text": "$48$"
         },
         {
+          "id": "b",
+          "text": "$64$"
+        },
+        {
+          "id": "c",
+          "text": "$112$"
+        },
+        {
           "id": "d",
-          "text": "$28$"
+          "text": "$68$"
         }
       ],
       "answerId": "b",
-      "explanation": "The scale factor is $\\frac{3}{3}$, so the larger side is $24 \\times \\frac{3}{3} = 24$."
+      "explanation": "The scale factor is $\\frac{4}{3}$, so the larger side is $48 \\times \\frac{4}{3} = 64$."
     },
     {
       "id": "polygons-g76",
@@ -182,23 +182,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$6 \\times 10^10$"
+          "text": "$6 \\times 10^{10}$"
         },
         {
           "id": "b",
-          "text": "$6 \\times 10^11$"
+          "text": "$6 \\times 10^{11}$"
         },
         {
           "id": "c",
-          "text": "$6 \\times 10^12$"
+          "text": "$6 \\times 10^{12}$"
         },
         {
           "id": "d",
-          "text": "$60 \\times 10^11$"
+          "text": "$60 \\times 10^{11}$"
         }
       ],
       "answerId": "b",
-      "explanation": "$600,000,000,000 = 6 \\times 10^11$."
+      "explanation": "$600,000,000,000 = 6 \\times 10^{11}$."
     },
     {
       "id": "order-of-operations-g67",
@@ -310,7 +310,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$78^3$ means $78$ multiplied $3$ times, which equals $474552$."
+      "explanation": "$78^3$ means $3$ factors of $78$, which equals $474552$."
     },
     {
       "id": "surface-volume-g44",
@@ -534,7 +534,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{4}{6}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{4}{6}$. Simplify: $\\frac{4}{6} = \\frac{2}{3}$."
     },
     {
       "id": "add-subtract-integers-g53",
@@ -798,7 +798,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$10 < 12$"
+          "text": "$10 > 12$"
         },
         {
           "id": "b",
@@ -814,7 +814,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -12 < -10."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-12 < -10$."
     },
     {
       "id": "units-conversions-g111",

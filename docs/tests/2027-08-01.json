@@ -86,7 +86,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{6}{15}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{6}{15}$. Simplify: $\\frac{6}{15} = \\frac{2}{5}$."
     },
     {
       "id": "graphs-g33",
@@ -130,7 +130,7 @@
         },
         {
           "id": "b",
-          "text": "$5 < 12$"
+          "text": "$5 > 12$"
         },
         {
           "id": "c",
@@ -142,7 +142,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -12 < -5."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-12 < -5$."
     },
     {
       "id": "perimeter-area-g30",
@@ -710,27 +710,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $5:4$. A side on the smaller figure is $50$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $4:5$. A side on the smaller figure is $68$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$90$"
+          "text": "$68$"
         },
         {
           "id": "b",
-          "text": "$44$"
+          "text": "$153$"
         },
         {
           "id": "c",
-          "text": "$50$"
+          "text": "$90$"
         },
         {
           "id": "d",
-          "text": "$40$"
+          "text": "$85$"
         }
       ],
       "answerId": "d",
-      "explanation": "The scale factor is $\\frac{4}{5}$, so the larger side is $50 \\times \\frac{4}{5} = 40$."
+      "explanation": "The scale factor is $\\frac{5}{4}$, so the larger side is $68 \\times \\frac{5}{4} = 85$."
     },
     {
       "id": "ratios-proportions-g54",

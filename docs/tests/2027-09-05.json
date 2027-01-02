@@ -142,7 +142,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Slope is rise over run: $\\frac{-4--3}{5-2} = \\frac{-1}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{-4-(-3)}{5-2} = \\frac{-1}{3}$."
     },
     {
       "id": "multiply-divide-fractions-g64",
@@ -170,7 +170,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{1}{15}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{1}{15}$. Simplify: $\\frac{1}{15} = \\frac{1}{15}$."
     },
     {
       "id": "parallel-lines-g60",
@@ -450,7 +450,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$23^2$ means $23$ multiplied $2$ times, which equals $529$."
+      "explanation": "$23^2$ means $2$ factors of $23$, which equals $529$."
     },
     {
       "id": "add-subtract-fractions-g8",
@@ -574,7 +574,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$2 < 5$"
+          "text": "$2 > 5$"
         },
         {
           "id": "b",
@@ -590,7 +590,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -5 < -2."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-5 < -2$."
     },
     {
       "id": "order-of-operations-g86",
@@ -822,27 +822,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $3:3$. A side on the smaller figure is $12$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $3:4$. A side on the smaller figure is $21$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$12$"
+          "text": "$28$"
         },
         {
           "id": "b",
-          "text": "$15$"
+          "text": "$21$"
         },
         {
           "id": "c",
-          "text": "$24$"
+          "text": "$49$"
         },
         {
           "id": "d",
-          "text": "$16$"
+          "text": "$32$"
         }
       ],
       "answerId": "a",
-      "explanation": "The scale factor is $\\frac{3}{3}$, so the larger side is $12 \\times \\frac{3}{3} = 12$."
+      "explanation": "The scale factor is $\\frac{4}{3}$, so the larger side is $21 \\times \\frac{4}{3} = 28$."
     },
     {
       "id": "factors-primes-g51",

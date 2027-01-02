@@ -170,7 +170,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Slope is rise over run: $\\frac{5-4}{-2--3} = \\frac{1}{1}$."
+      "explanation": "Slope is rise over run: $\\frac{5-4}{-2-(-3)} = \\frac{1}{1}$."
     },
     {
       "id": "probability-g68",
@@ -254,7 +254,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -12 < -9."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-12 < -9$."
     },
     {
       "id": "percent-g96",
@@ -330,7 +330,7 @@
         },
         {
           "id": "c",
-          "text": "$1:1+1$"
+          "text": "$2:1$"
         },
         {
           "id": "d",
@@ -434,23 +434,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$9 \\times 10^12$"
+          "text": "$9 \\times 10^{12}$"
         },
         {
           "id": "b",
-          "text": "$9 \\times 10^11$"
+          "text": "$9 \\times 10^{11}$"
         },
         {
           "id": "c",
-          "text": "$9 \\times 10^10$"
+          "text": "$9 \\times 10^{10}$"
         },
         {
           "id": "d",
-          "text": "$90 \\times 10^11$"
+          "text": "$90 \\times 10^{11}$"
         }
       ],
       "answerId": "b",
-      "explanation": "$900,000,000,000 = 9 \\times 10^11$."
+      "explanation": "$900,000,000,000 = 9 \\times 10^{11}$."
     },
     {
       "id": "fractions-g36",
@@ -802,7 +802,7 @@
         },
         {
           "id": "b",
-          "text": "$4\\frac{4}{6}$"
+          "text": "$4\\frac{2}{3}$"
         },
         {
           "id": "c",
@@ -814,7 +814,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$6 \\times 4 = 24$, and $28 - 24 = 4$, so the mixed number is $4\\frac{4}{6}$."
+      "explanation": "$6 \\times 4 = 24$, and $28 - 24 = 4$, so the mixed number is $4\\frac{4}{6} = 4\\frac{2}{3}$."
     },
     {
       "id": "mean-median-mode-g46",

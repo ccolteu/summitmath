@@ -30,7 +30,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The fact is $12$ inches $= 1$ foot. Multiply: $4\\text{ feet} \\times \\frac{12\\text{ inches}}{1\\text{ foot}} = 48$ inches. Using $3$ feet $= 1$ yard would convert to yards, not inches. Using $16$ would mix in the ounce-pound fact."
+      "explanation": "The fact is $12$ inches $= 1$ foot. Multiply: $4\\text{ feet} \\times \\frac{12\\text{ inches}}{1\\text{ foot}} = 48$ inches. The choice $16$ inches adds instead of multiplying: $4 + 12 = 16$. The choice $12$ inches repeats the conversion factor and ignores the $4$ feet. The choice $36$ inches uses $3 \\times 12$, as if the length were $3$ feet."
     },
     {
       "id": "functions-q11",
@@ -334,11 +334,11 @@
         },
         {
           "id": "d",
-          "text": "$\\frac{6}{13}$"
+          "text": "$1$"
         }
       ],
       "answerId": "b",
-      "explanation": "Dividing by a fraction is multiplying by its reciprocal. The reciprocal of $\\frac{9}{8}$ is $\\frac{8}{9}$, so $\\frac{3}{4} \\div \\frac{9}{8} = \\frac{3}{4} \\times \\frac{8}{9} = \\frac{24}{36}$. Simplify: cut a $12$, or cut two $2$s and a $3$, to get $\\frac{2}{3}$. Check: $\\frac{2}{3} \\times \\frac{9}{8} = \\frac{18}{24} = \\frac{3}{4}$. Choice $a$ multiplies without taking the reciprocal. Choice $c$ takes the reciprocal of the first fraction. Choice $d$ adds."
+      "explanation": "Dividing by a fraction is multiplying by its reciprocal. The reciprocal of $\\frac{9}{8}$ is $\\frac{8}{9}$, so $\\frac{3}{4} \\div \\frac{9}{8} = \\frac{3}{4} \\times \\frac{8}{9} = \\frac{24}{36}$. Simplify: cut a $12$, or cut two $2$s and a $3$, to get $\\frac{2}{3}$. Check: $\\frac{2}{3} \\times \\frac{9}{8} = \\frac{18}{24} = \\frac{3}{4}$. Choice $a$ multiplies without taking the reciprocal: $\\frac{3}{4} \\times \\frac{9}{8} = \\frac{27}{32}$. Choice $c$ takes the reciprocal of the first fraction: $\\frac{4}{3} \\times \\frac{9}{8} = \\frac{36}{24} = \\frac{3}{2}$. Choice $d$ adds the numerators and adds the denominators: $\\frac{3+9}{4+8} = \\frac{12}{12} = 1$."
     },
     {
       "id": "scientific-notation-q11",
@@ -422,7 +422,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "The difference of the bases is $17 - 7 = 10$, so each end overhangs by 5 cm. The overhang 5 and the slanted side 13 form a right triangle. The height $h$ satisfies $h^2 + 5^2 = 13^2$, so $h^2 = 169 - 25 = 144$, and $h = 12$. Area $= \\frac{12}{2} \\times (7 + 17) = 6 \\times 24 = 144$ cm$^2$. The choice $156$ cm$^2$ wrongly uses 13 as the height: $\\frac{13}{2} \\times 24 = 156$. The choice $120$ cm$^2$ uses height 10, mixing the base difference with the height. The choice $78$ cm$^2$ forgets to add both bases correctly and uses only part of the formula."
+      "explanation": "The difference of the bases is $17 - 7 = 10$, so each end overhangs by 5 cm. The overhang 5 and the slanted side 13 form a right triangle. The height $h$ satisfies $h^2 + 5^2 = 13^2$, so $h^2 = 169 - 25 = 144$, and $h = 12$. Area $= \\frac{12}{2} \\times (7 + 17) = 6 \\times 24 = 144$ cm$^2$. The choice $156$ cm$^2$ wrongly uses 13 as the height: $\\frac{13}{2} \\times 24 = 156$. The choice $120$ cm$^2$ uses height 10, mixing the base difference with the height. The choice $78$ cm$^2$ uses the slanted side in place of the sum of the bases: $\\frac{12}{2} \\times 13 = 78$."
     },
     {
       "id": "triangles-q3",
@@ -618,7 +618,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The least common denominator of $6$ and $8$ is $24$. Rewrite $\\frac{5}{6} = \\frac{20}{24}$ and $\\frac{3}{8} = \\frac{9}{24}$. Then $\\frac{20}{24} - \\frac{9}{24} = \\frac{11}{24}$. Subtracting numerators and denominators would give $\\frac{2}{2} = 1$, which is not the difference. $\\frac{11}{24}$ is already in lowest terms."
+      "explanation": "The least common denominator of $6$ and $8$ is $24$. Rewrite $\\frac{5}{6} = \\frac{20}{24}$ and $\\frac{3}{8} = \\frac{9}{24}$. Then $\\frac{20}{24} - \\frac{9}{24} = \\frac{11}{24}$. Subtracting numerators and denominators would give $\\frac{2}{2} = 1$, which is not the difference. The choice $\\frac{2}{24}$ subtracts the numerators and uses $24$ as the denominator: $\\frac{5 - 3}{24} = \\frac{2}{24}$. The choice $\\frac{8}{14}$ adds the numerators and adds the denominators: $\\frac{5 + 3}{6 + 8} = \\frac{8}{14}$. $\\frac{11}{24}$ is already in lowest terms."
     },
     {
       "id": "simplifying-expressions-q3",
@@ -870,7 +870,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Parentheses first: $8 - 5 = 3$. The expression is $40 - \\frac{24}{6} \\times 3 + 3$. Division and multiplication, left to right: $\\frac{24}{6} = 4$, so $40 - 4 \\times 3 + 3$. Then $4 \\times 3 = 12$, so $40 - 12 + 3$. Then left to right: $40 - 12 = 28$, then $28 + 3 = 31$. Choice $b$ does $12 + 3$ first and gets $40 - 15 = 25$. Choice $c$ does $40 - 12 - 3$. Choice $d$ computes $40 - 4 + 3$ and forgets to multiply by $3$."
+      "explanation": "Parentheses first: $8 - 5 = 3$. The expression is $40 - \\frac{24}{6} \\times 3 + 3$. Division and multiplication, left to right: $\\frac{24}{6} = 4$, so $40 - 4 \\times 3 + 3$. Then $4 \\times 3 = 12$, so $40 - 12 + 3$. Then left to right: $40 - 12 = 28$, then $28 + 3 = 31$. Choice $b$ does $12 + 3$ first and gets $40 - 15 = 25$. Choice $c$ ($15$) matches $12 + 3$, the product plus the parentheses result, instead of $40 - 12 + 3$. Choice $d$ computes $40 - 4 + 3$ and forgets to multiply by $3$."
     },
     {
       "id": "surface-volume-q7",

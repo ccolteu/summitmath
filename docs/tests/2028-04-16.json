@@ -162,7 +162,7 @@
         },
         {
           "id": "c",
-          "text": "$4 \\times 10^10$"
+          "text": "$4 \\times 10^{10}$"
         },
         {
           "id": "d",
@@ -310,7 +310,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{2}{30}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{2}{30}$. Simplify: $\\frac{2}{30} = \\frac{1}{15}$."
     },
     {
       "id": "coordinate-plane-g63",
@@ -338,7 +338,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Slope is rise over run: $\\frac{6-2}{1--1} = \\frac{4}{2}$."
+      "explanation": "Slope is rise over run: $\\frac{6-2}{1-(-1)} = \\frac{4}{2}$."
     },
     {
       "id": "fractions-g9",
@@ -394,7 +394,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$31^4$ means $31$ multiplied $4$ times, which equals $923521$."
+      "explanation": "$31^4$ means $4$ factors of $31$, which equals $923521$."
     },
     {
       "id": "order-of-operations-g87",
@@ -614,11 +614,11 @@
         },
         {
           "id": "d",
-          "text": "$8 < 10$"
+          "text": "$8 > 10$"
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -10 < -8."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-10 < -8$."
     },
     {
       "id": "functions-g15",

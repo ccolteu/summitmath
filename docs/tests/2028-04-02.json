@@ -186,7 +186,7 @@
         },
         {
           "id": "b",
-          "text": "$\\frac{4}{5}+1$"
+          "text": "$1$"
         },
         {
           "id": "c",
@@ -198,7 +198,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{24}{30}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{24}{30}$. Simplify: $\\frac{24}{30} = \\frac{4}{5}$."
     },
     {
       "id": "inequalities-g17",
@@ -450,7 +450,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -7 < -1."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-7 < -1$."
     },
     {
       "id": "ratios-proportions-g17",
@@ -474,7 +474,7 @@
         },
         {
           "id": "d",
-          "text": "$1:1+1$"
+          "text": "$2:1$"
         }
       ],
       "answerId": "c",
@@ -702,7 +702,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$24^3$ means $24$ multiplied $3$ times, which equals $13824$."
+      "explanation": "$24^3$ means $3$ factors of $24$, which equals $13824$."
     },
     {
       "id": "functions-g58",
@@ -774,19 +774,19 @@
         },
         {
           "id": "b",
-          "text": "$4 \\times 10^10$"
+          "text": "$4 \\times 10^{10}$"
         },
         {
           "id": "c",
-          "text": "$40 \\times 10^10$"
+          "text": "$40 \\times 10^{10}$"
         },
         {
           "id": "d",
-          "text": "$4 \\times 10^11$"
+          "text": "$4 \\times 10^{11}$"
         }
       ],
       "answerId": "b",
-      "explanation": "$40,000,000,000 = 4 \\times 10^10$."
+      "explanation": "$40,000,000,000 = 4 \\times 10^{10}$."
     },
     {
       "id": "add-subtract-fractions-g71",

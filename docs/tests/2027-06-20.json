@@ -58,7 +58,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$3^3$ means $3$ multiplied $3$ times, which equals $27$."
+      "explanation": "$3^3$ means $3$ factors of $3$, which equals $27$."
     },
     {
       "id": "units-conversions-g67",
@@ -198,7 +198,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{36}{20}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{36}{20}$. Simplify: $\\frac{36}{20} = \\frac{9}{5}$."
     },
     {
       "id": "add-subtract-fractions-g62",
@@ -434,23 +434,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$2 \\times 10^11$"
+          "text": "$2 \\times 10^{11}$"
         },
         {
           "id": "b",
-          "text": "$20 \\times 10^11$"
+          "text": "$20 \\times 10^{11}$"
         },
         {
           "id": "c",
-          "text": "$2 \\times 10^12$"
+          "text": "$2 \\times 10^{12}$"
         },
         {
           "id": "d",
-          "text": "$2 \\times 10^10$"
+          "text": "$2 \\times 10^{10}$"
         }
       ],
       "answerId": "a",
-      "explanation": "$200,000,000,000 = 2 \\times 10^11$."
+      "explanation": "$200,000,000,000 = 2 \\times 10^{11}$."
     },
     {
       "id": "add-subtract-integers-g76",

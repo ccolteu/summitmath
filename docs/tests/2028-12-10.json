@@ -94,27 +94,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $5:4$. A side on the smaller figure is $20$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $4:5$. A side on the smaller figure is $72$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$16$"
+          "text": "$90$"
         },
         {
           "id": "b",
-          "text": "$36$"
+          "text": "$72$"
         },
         {
           "id": "c",
-          "text": "$20$"
+          "text": "$162$"
         },
         {
           "id": "d",
-          "text": "$21$"
+          "text": "$95$"
         }
       ],
       "answerId": "a",
-      "explanation": "The scale factor is $\\frac{4}{5}$, so the larger side is $20 \\times \\frac{4}{5} = 16$."
+      "explanation": "The scale factor is $\\frac{5}{4}$, so the larger side is $72 \\times \\frac{5}{4} = 90$."
     },
     {
       "id": "percent-g39",
@@ -266,23 +266,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$50 \\times 10^13$"
+          "text": "$50 \\times 10^{13}$"
         },
         {
           "id": "b",
-          "text": "$5 \\times 10^13$"
+          "text": "$5 \\times 10^{13}$"
         },
         {
           "id": "c",
-          "text": "$5 \\times 10^14$"
+          "text": "$5 \\times 10^{14}$"
         },
         {
           "id": "d",
-          "text": "$5 \\times 10^12$"
+          "text": "$5 \\times 10^{12}$"
         }
       ],
       "answerId": "b",
-      "explanation": "$50,000,000,000,000 = 5 \\times 10^13$."
+      "explanation": "$50,000,000,000,000 = 5 \\times 10^{13}$."
     },
     {
       "id": "probability-g51",
@@ -730,7 +730,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -11 < -7."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-11 < -7$."
     },
     {
       "id": "exponents-roots-g4",
@@ -758,7 +758,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$6^3$ means $6$ multiplied $3$ times, which equals $216$."
+      "explanation": "$6^3$ means $3$ factors of $6$, which equals $216$."
     },
     {
       "id": "coordinate-plane-g81",

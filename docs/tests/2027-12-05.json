@@ -86,7 +86,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{3}{35}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{3}{35}$. Simplify: $\\frac{3}{35} = \\frac{3}{35}$."
     },
     {
       "id": "decimals-g21",
@@ -142,7 +142,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$5^2$ means $5$ multiplied $2$ times, which equals $25$."
+      "explanation": "$5^2$ means $2$ factors of $5$, which equals $25$."
     },
     {
       "id": "units-conversions-g94",
@@ -254,7 +254,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -8 < -4."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-8 < -4$."
     },
     {
       "id": "congruence-similarity-g31",

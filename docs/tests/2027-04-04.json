@@ -218,7 +218,7 @@
         },
         {
           "id": "c",
-          "text": "$7\\frac{2}{6}$"
+          "text": "$7\\frac{1}{3}$"
         },
         {
           "id": "d",
@@ -226,7 +226,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$6 \\times 7 = 42$, and $44 - 42 = 2$, so the mixed number is $7\\frac{2}{6}$."
+      "explanation": "$6 \\times 7 = 42$, and $44 - 42 = 2$, so the mixed number is $7\\frac{2}{6} = 7\\frac{1}{3}$."
     },
     {
       "id": "expressions-g65",
@@ -306,7 +306,7 @@
         },
         {
           "id": "d",
-          "text": "$\\frac{4}{9}+1$"
+          "text": "$1$"
         }
       ],
       "answerId": "c",
@@ -406,7 +406,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$5 < 11$"
+          "text": "$5 > 11$"
         },
         {
           "id": "b",
@@ -422,7 +422,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -11 < -5."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-11 < -5$."
     },
     {
       "id": "multiply-divide-integers-g85",
@@ -626,27 +626,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $4:3$. A side on the smaller figure is $20$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $3:4$. A side on the smaller figure is $45$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$35$"
+          "text": "$45$"
         },
         {
           "id": "b",
-          "text": "$20$"
+          "text": "$105$"
         },
         {
           "id": "c",
-          "text": "$18$"
+          "text": "$64$"
         },
         {
           "id": "d",
-          "text": "$15$"
+          "text": "$60$"
         }
       ],
       "answerId": "d",
-      "explanation": "The scale factor is $\\frac{3}{4}$, so the larger side is $20 \\times \\frac{3}{4} = 15$."
+      "explanation": "The scale factor is $\\frac{4}{3}$, so the larger side is $45 \\times \\frac{4}{3} = 60$."
     },
     {
       "id": "exponents-roots-g50",
@@ -674,7 +674,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$52^4$ means $52$ multiplied $4$ times, which equals $7311616$."
+      "explanation": "$52^4$ means $4$ factors of $52$, which equals $7311616$."
     },
     {
       "id": "four-operations-g39",
@@ -730,7 +730,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Slope is rise over run: $\\frac{-6--3}{-1--4} = \\frac{-3}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{-6-(-3)}{-1-(-4)} = \\frac{-3}{3}$."
     },
     {
       "id": "functions-g68",
@@ -830,7 +830,7 @@
         },
         {
           "id": "b",
-          "text": "$40^\\circ+1$"
+          "text": "$90^\\circ$"
         },
         {
           "id": "c",
@@ -854,7 +854,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$5.7+1$"
+          "text": "$5.1$"
         },
         {
           "id": "b",
@@ -954,7 +954,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{8}{49}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{8}{49}$. Simplify: $\\frac{8}{49} = \\frac{8}{49}$."
     }
   ]
 }

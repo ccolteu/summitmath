@@ -142,7 +142,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -12 < -11."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-12 < -11$."
     },
     {
       "id": "mixed-numbers-g46",
@@ -166,11 +166,11 @@
         },
         {
           "id": "d",
-          "text": "$7\\frac{6}{9}$"
+          "text": "$7\\frac{2}{3}$"
         }
       ],
       "answerId": "d",
-      "explanation": "$9 \\times 7 = 63$, and $69 - 63 = 6$, so the mixed number is $7\\frac{6}{9}$."
+      "explanation": "$9 \\times 7 = 63$, and $69 - 63 = 6$, so the mixed number is $7\\frac{6}{9} = 7\\frac{2}{3}$."
     },
     {
       "id": "graphs-g68",
@@ -486,27 +486,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $5:4$. A side on the smaller figure is $30$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $4:5$. A side on the smaller figure is $60$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$28$"
+          "text": "$60$"
         },
         {
           "id": "b",
-          "text": "$24$"
+          "text": "$75$"
         },
         {
           "id": "c",
-          "text": "$30$"
+          "text": "$135$"
         },
         {
           "id": "d",
-          "text": "$54$"
+          "text": "$80$"
         }
       ],
       "answerId": "b",
-      "explanation": "The scale factor is $\\frac{4}{5}$, so the larger side is $30 \\times \\frac{4}{5} = 24$."
+      "explanation": "The scale factor is $\\frac{5}{4}$, so the larger side is $60 \\times \\frac{5}{4} = 75$."
     },
     {
       "id": "fractions-g63",
@@ -618,7 +618,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{18}{24}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{18}{24}$. Simplify: $\\frac{18}{24} = \\frac{3}{4}$."
     },
     {
       "id": "equations-g68",
@@ -814,7 +814,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$67^4$ means $67$ multiplied $4$ times, which equals $20151121$."
+      "explanation": "$67^4$ means $4$ factors of $67$, which equals $20151121$."
     },
     {
       "id": "gcf-lcm-g84",

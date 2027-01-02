@@ -70,7 +70,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$1:1+1$"
+          "text": "$2:1$"
         },
         {
           "id": "b",
@@ -158,7 +158,7 @@
         },
         {
           "id": "b",
-          "text": "$7\\frac{4}{8}$"
+          "text": "$7\\frac{1}{2}$"
         },
         {
           "id": "c",
@@ -170,7 +170,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$8 \\times 7 = 56$, and $60 - 56 = 4$, so the mixed number is $7\\frac{4}{8}$."
+      "explanation": "$8 \\times 7 = 56$, and $60 - 56 = 4$, so the mixed number is $7\\frac{4}{8} = 7\\frac{1}{2}$."
     },
     {
       "id": "perimeter-area-g75",
@@ -422,7 +422,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Slope is rise over run: $\\frac{-5--4}{3-2} = \\frac{-1}{1}$."
+      "explanation": "Slope is rise over run: $\\frac{-5-(-4)}{3-2} = \\frac{-1}{1}$."
     },
     {
       "id": "points-lines-angles-g71",
@@ -686,7 +686,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$5 < 7$"
+          "text": "$5 > 7$"
         },
         {
           "id": "b",
@@ -702,7 +702,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -7 < -5."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-7 < -5$."
     },
     {
       "id": "gcf-lcm-g44",
@@ -786,7 +786,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "$48^3$ means $48$ multiplied $3$ times, which equals $110592$."
+      "explanation": "$48^3$ means $3$ factors of $48$, which equals $110592$."
     },
     {
       "id": "simplifying-expressions-g15",

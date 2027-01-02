@@ -322,23 +322,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$7 \\times 10^10$"
+          "text": "$7 \\times 10^{10}$"
         },
         {
           "id": "b",
-          "text": "$7 \\times 10^11$"
+          "text": "$7 \\times 10^{11}$"
         },
         {
           "id": "c",
-          "text": "$7 \\times 10^12$"
+          "text": "$7 \\times 10^{12}$"
         },
         {
           "id": "d",
-          "text": "$70 \\times 10^11$"
+          "text": "$70 \\times 10^{11}$"
         }
       ],
       "answerId": "b",
-      "explanation": "$700,000,000,000 = 7 \\times 10^11$."
+      "explanation": "$700,000,000,000 = 7 \\times 10^{11}$."
     },
     {
       "id": "triangles-g62",
@@ -422,7 +422,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{12}{24}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{12}{24}$. Simplify: $\\frac{12}{24} = \\frac{1}{2}$."
     },
     {
       "id": "gcf-lcm-g73",
@@ -562,7 +562,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$39^3$ means $39$ multiplied $3$ times, which equals $59319$."
+      "explanation": "$39^3$ means $3$ factors of $39$, which equals $59319$."
     },
     {
       "id": "probability-g10",
@@ -842,7 +842,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Slope is rise over run: $\\frac{0--1}{5-4} = \\frac{1}{1}$."
+      "explanation": "Slope is rise over run: $\\frac{0-(-1)}{5-4} = \\frac{1}{1}$."
     },
     {
       "id": "functions-g6",
@@ -954,7 +954,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -12 < -8."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-12 < -8$."
     }
   ]
 }

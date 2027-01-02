@@ -30,7 +30,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{2}{21}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{2}{21}$. Simplify: $\\frac{2}{21} = \\frac{2}{21}$."
     },
     {
       "id": "four-operations-g83",
@@ -170,7 +170,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "$33^3$ means $33$ multiplied $3$ times, which equals $35937$."
+      "explanation": "$33^3$ means $3$ factors of $33$, which equals $35937$."
     },
     {
       "id": "probability-g38",

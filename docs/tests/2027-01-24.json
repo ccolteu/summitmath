@@ -86,7 +86,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The surface area of a sphere is $4\\pi r^2 = 4\\pi \\times 36 = 144\\pi$. The volume is $\\frac{4}{3}\\pi r^3$, which is a different formula. Using $2\\pi r$ would give a circle circumference, not a sphere surface."
+      "explanation": "The surface area of a sphere is $4\\pi r^2 = 4\\pi \\times 36 = 144\\pi$. The choice $36\\pi$ is $\\pi r^2$, the area of a circle with the same radius. The choice $288\\pi$ is the volume number, $\\frac{4}{3}\\pi r^3 = \\frac{4}{3}\\pi \\times 216 = 288\\pi$. The choice $48\\pi$ uses $8\\pi r = 8\\pi \\times 6$."
     },
     {
       "id": "units-conversions-q11",
@@ -170,7 +170,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Set the right-hand sides equal: $3x - 4 = -x + 8$. Add $x$: $4x - 4 = 8$. Add $4$: $4x = 12$. Divide by $4$: $x = 3$. Then $y = 3(3) - 4 = 5$. Check the second equation: $-3 + 8 = 5$. The pair is $(3, 5)$. The pair $(3, 4)$ forgets to subtract $4$ when finding $y$."
+      "explanation": "Set the right-hand sides equal: $3x - 4 = -x + 8$. Add $x$: $4x - 4 = 8$. Add $4$: $4x = 12$. Divide by $4$: $x = 3$. Then $y = 3(3) - 4 = 5$. Check the second equation: $-3 + 8 = 5$. The pair is $(3, 5)$. The pair $(3, 4)$ uses the constant $4$ from $y = 3x - 4$ as the $y$-value. Forgetting to subtract $4$ at $x = 3$ would give $y = 9$, not $4$."
     },
     {
       "id": "circles-q11",
@@ -366,7 +366,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$2^5$ means $5$ factors of $2$: $2 \\times 2 \\times 2 \\times 2 \\times 2$. $2 \\times 2 = 4$, then $4 \\times 2 = 8$, then $8 \\times 2 = 16$, then $16 \\times 2 = 32$. Multiplying $2 \\times 5$ would give $10$, which is not a power."
+      "explanation": "$2^5$ means $5$ factors of $2$: $2 \\times 2 \\times 2 \\times 2 \\times 2$. $2 \\times 2 = 4$, then $4 \\times 2 = 8$, then $8 \\times 2 = 16$, then $16 \\times 2 = 32$. Multiplying $2 \\times 5$ would give $10$, which is not $2^5$."
     },
     {
       "id": "coordinate-plane-q5",
@@ -422,7 +422,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Line up the decimal points. Write $5.6$ as $5.60$ so both numbers have hundredths. Then add as whole numbers: $560 + 247 = 807$. The sum has two decimal places, so $5.60 + 2.47 = 8.07$. Adding $5.6 + 2.47$ as if they were $56 + 247$ without lining up the points would give a wrong place value."
+      "explanation": "Line up the decimal points. Write $5.6$ as $5.60$ so both numbers have hundredths. Then add as whole numbers: $560 + 247 = 807$. The sum has two decimal places, so $5.60 + 2.47 = 8.07$. The choice $7.07$ adds $5.60 + 1.47$. The choice $7.53$ adds $5.06 + 2.47$. The choice $8.03$ adds $5.60 + 2.43$."
     },
     {
       "id": "multiply-divide-integers-q10",
@@ -534,7 +534,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Compute $g(2) = 3 \\times 2 - 4 = 6 - 4 = 2$. The point is (input, output) $= (2, 2)$. The point $(2, 3)$ uses $3 \\times 2 - 3$. The point $(3, 2)$ swaps input and output. The point $(0, 4)$ would require $g(0) = 4$, but $g(0) = -4$."
+      "explanation": "Compute $g(2) = 3 \\times 2 - 4 = 6 - 4 = 2$. The point is (input, output) $= (2, 2)$. The point $(2, 3)$ uses $3 \\times 2 - 3 = 3$. The point $(3, 2)$ swaps the coordinates of that mistaken point $(2, 3)$. Swapping the correct point $(2, 2)$ still gives $(2, 2)$. The point $(0, 4)$ would require $g(0) = 4$, but $g(0) = -4$."
     },
     {
       "id": "mean-median-mode-q4",
@@ -674,7 +674,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Divide $17$ by $5$. $5 \\times 3 = 15$, and $17 - 15 = 2$. The quotient is $3$ and the remainder is $2$, so $\\frac{17}{5} = 3\\frac{2}{5}$. Choice $b$ uses quotient $2$, but $5 \\times 2 = 10$ and $17 - 10 = 7$, not $2$. Choice $c$ uses remainder $1$. Choice $d$ uses quotient $4$, but $5 \\times 4 = 20$, which is larger than $17$."
+      "explanation": "Divide $17$ by $5$. $5 \\times 3 = 15$, and $17 - 15 = 2$. The quotient is $3$ and the remainder is $2$, so $\\frac{17}{5} = 3\\frac{2}{5}$. Choice $b$ keeps the remainder $2$ but uses the whole number $2$ instead of $3$. Choice $c$ uses remainder $1$. Choice $d$ keeps the remainder $2$ but uses the whole number $4$ instead of $3$."
     },
     {
       "id": "parallel-lines-q9",
@@ -870,7 +870,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The question asks for a difference: $\\frac{3}{5} - \\frac{1}{4}$. The least common denominator is $20$. Rewrite $\\frac{3}{5} = \\frac{12}{20}$ and $\\frac{1}{4} = \\frac{5}{20}$. Then $\\frac{12}{20} - \\frac{5}{20} = \\frac{7}{20}$. The sum $\\frac{17}{20}$ answers how far he went in all, not how much farther he ran. Subtracting numerators and denominators would give $\\frac{2}{1}$."
+      "explanation": "The question asks for a difference: $\\frac{3}{5} - \\frac{1}{4}$. The least common denominator is $20$. Rewrite $\\frac{3}{5} = \\frac{12}{20}$ and $\\frac{1}{4} = \\frac{5}{20}$. Then $\\frac{12}{20} - \\frac{5}{20} = \\frac{7}{20}$. The sum $\\frac{17}{20}$ answers how far he went in all, not how much farther he ran. Subtracting numerators and denominators would give $\\frac{2}{1}$. The choice $\\frac{2}{9}$ subtracts the numerators and adds the denominators: $\\frac{3 - 1}{5 + 4} = \\frac{2}{9}$."
     },
     {
       "id": "inequalities-q3",

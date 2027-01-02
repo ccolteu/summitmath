@@ -182,7 +182,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$7 < 8$"
+          "text": "$7 > 8$"
         },
         {
           "id": "b",
@@ -198,7 +198,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -8 < -7."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-8 < -7$."
     },
     {
       "id": "four-operations-g23",
@@ -450,7 +450,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$20^2$ means $20$ multiplied $2$ times, which equals $400$."
+      "explanation": "$20^2$ means $2$ factors of $20$, which equals $400$."
     },
     {
       "id": "parallel-lines-g36",
@@ -954,7 +954,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{3}{25}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{3}{25}$. Simplify: $\\frac{3}{25} = \\frac{3}{25}$."
     }
   ]
 }

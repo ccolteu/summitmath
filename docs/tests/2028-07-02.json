@@ -30,7 +30,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -4 < -3."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-4 < -3$."
     },
     {
       "id": "units-conversions-g63",
@@ -158,7 +158,7 @@
         },
         {
           "id": "b",
-          "text": "$\\frac{1}{14}+1$"
+          "text": "$14$"
         },
         {
           "id": "c",
@@ -282,7 +282,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{6}{35}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{6}{35}$. Simplify: $\\frac{6}{35} = \\frac{6}{35}$."
     },
     {
       "id": "place-value-g25",
@@ -478,7 +478,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$84^3$ means $84$ multiplied $3$ times, which equals $592704$."
+      "explanation": "$84^3$ means $3$ factors of $84$, which equals $592704$."
     },
     {
       "id": "probability-g9",
@@ -702,7 +702,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Slope is rise over run: $\\frac{2--1}{1--2} = \\frac{3}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{2-(-1)}{1-(-2)} = \\frac{3}{3}$."
     },
     {
       "id": "inequalities-g29",

@@ -338,7 +338,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$42^3$ means $42$ multiplied $3$ times, which equals $74088$."
+      "explanation": "$42^3$ means $3$ factors of $42$, which equals $74088$."
     },
     {
       "id": "decimals-g33",
@@ -534,7 +534,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{5}{8}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{5}{8}$. Simplify: $\\frac{5}{8} = \\frac{5}{8}$."
     },
     {
       "id": "fractions-g25",
@@ -726,11 +726,11 @@
         },
         {
           "id": "d",
-          "text": "$2 < 9$"
+          "text": "$2 > 9$"
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -9 < -2."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-9 < -2$."
     },
     {
       "id": "functions-g7",
@@ -850,27 +850,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $5:5$. A side on the smaller figure is $30$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $5:6$. A side on the smaller figure is $60$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$30$"
+          "text": "$72$"
         },
         {
           "id": "b",
-          "text": "$35$"
-        },
-        {
-          "id": "c",
           "text": "$60$"
         },
         {
+          "id": "c",
+          "text": "$132$"
+        },
+        {
           "id": "d",
-          "text": "$34$"
+          "text": "$78$"
         }
       ],
       "answerId": "a",
-      "explanation": "The scale factor is $\\frac{5}{5}$, so the larger side is $30 \\times \\frac{5}{5} = 30$."
+      "explanation": "The scale factor is $\\frac{6}{5}$, so the larger side is $60 \\times \\frac{6}{5} = 72$."
     },
     {
       "id": "add-subtract-fractions-g69",

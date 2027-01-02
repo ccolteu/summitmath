@@ -166,7 +166,7 @@
         },
         {
           "id": "d",
-          "text": "$90^\\circ+1$"
+          "text": "$180^\\circ$"
         }
       ],
       "answerId": "c",
@@ -198,7 +198,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{12}{6}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{12}{6}$. Simplify: $\\frac{12}{6} = 2$."
     },
     {
       "id": "fractions-g4",
@@ -394,7 +394,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$51^3$ means $51$ multiplied $3$ times, which equals $132651$."
+      "explanation": "$51^3$ means $3$ factors of $51$, which equals $132651$."
     },
     {
       "id": "triangles-g59",
@@ -730,7 +730,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Slope is rise over run: $\\frac{4-2}{2--1} = \\frac{2}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{4-2}{2-(-1)} = \\frac{2}{3}$."
     },
     {
       "id": "circles-g80",
@@ -806,7 +806,7 @@
         },
         {
           "id": "c",
-          "text": "$3 < 5$"
+          "text": "$3 > 5$"
         },
         {
           "id": "d",
@@ -814,7 +814,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -5 < -3."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-5 < -3$."
     },
     {
       "id": "mixed-numbers-g14",
@@ -882,11 +882,11 @@
       "choices": [
         {
           "id": "a",
-          "text": "$5 \\times 10^11$"
+          "text": "$5 \\times 10^{11}$"
         },
         {
           "id": "b",
-          "text": "$50 \\times 10^10$"
+          "text": "$50 \\times 10^{10}$"
         },
         {
           "id": "c",
@@ -894,11 +894,11 @@
         },
         {
           "id": "d",
-          "text": "$5 \\times 10^10$"
+          "text": "$5 \\times 10^{10}$"
         }
       ],
       "answerId": "d",
-      "explanation": "$50,000,000,000 = 5 \\times 10^10$."
+      "explanation": "$50,000,000,000 = 5 \\times 10^{10}$."
     },
     {
       "id": "place-value-g7",

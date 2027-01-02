@@ -126,7 +126,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$1:1+1$"
+          "text": "$2:1$"
         },
         {
           "id": "b",
@@ -366,7 +366,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{6}{21}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{6}{21}$. Simplify: $\\frac{6}{21} = \\frac{2}{7}$."
     },
     {
       "id": "probability-g83",
@@ -406,7 +406,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$1 < 4$"
+          "text": "$1 > 4$"
         },
         {
           "id": "b",
@@ -422,7 +422,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -4 < -1."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-4 < -1$."
     },
     {
       "id": "coordinate-plane-g51",
@@ -450,7 +450,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Slope is rise over run: $\\frac{0--3}{0--1} = \\frac{3}{1}$."
+      "explanation": "Slope is rise over run: $\\frac{0-(-3)}{0-(-1)} = \\frac{3}{1}$."
     },
     {
       "id": "mixed-numbers-g101",
@@ -926,7 +926,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "$38^2$ means $38$ multiplied $2$ times, which equals $1444$."
+      "explanation": "$38^2$ means $2$ factors of $38$, which equals $1444$."
     },
     {
       "id": "order-of-operations-g65",

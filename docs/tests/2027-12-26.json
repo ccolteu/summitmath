@@ -198,7 +198,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$8^2$ means $8$ multiplied $2$ times, which equals $64$."
+      "explanation": "$8^2$ means $2$ factors of $8$, which equals $64$."
     },
     {
       "id": "ratios-proportions-g79",
@@ -354,7 +354,7 @@
         },
         {
           "id": "b",
-          "text": "$4.1+1$"
+          "text": "$5.1$"
         },
         {
           "id": "c",
@@ -562,7 +562,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{6}{35}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{6}{35}$. Simplify: $\\frac{6}{35} = \\frac{6}{35}$."
     },
     {
       "id": "place-value-g56",
@@ -730,7 +730,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -9 < -7."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-9 < -7$."
     },
     {
       "id": "polygons-g78",

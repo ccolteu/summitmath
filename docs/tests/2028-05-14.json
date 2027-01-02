@@ -170,7 +170,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -6 < -2."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-6 < -2$."
     },
     {
       "id": "add-subtract-integers-g39",
@@ -394,7 +394,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{5}{12}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{5}{12}$. Simplify: $\\frac{5}{12} = \\frac{5}{12}$."
     },
     {
       "id": "graphs-g6",
@@ -786,7 +786,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$11^2$ means $11$ multiplied $2$ times, which equals $121$."
+      "explanation": "$11^2$ means $2$ factors of $11$, which equals $121$."
     },
     {
       "id": "order-of-operations-g34",
@@ -870,7 +870,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Slope is rise over run: $\\frac{-3-0}{0--2} = \\frac{-3}{2}$."
+      "explanation": "Slope is rise over run: $\\frac{-3-0}{0-(-2)} = \\frac{-3}{2}$."
     },
     {
       "id": "scientific-notation-g84",
@@ -882,23 +882,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$6 \\times 10^12$"
+          "text": "$6 \\times 10^{12}$"
         },
         {
           "id": "b",
-          "text": "$60 \\times 10^13$"
+          "text": "$60 \\times 10^{13}$"
         },
         {
           "id": "c",
-          "text": "$6 \\times 10^14$"
+          "text": "$6 \\times 10^{14}$"
         },
         {
           "id": "d",
-          "text": "$6 \\times 10^13$"
+          "text": "$6 \\times 10^{13}$"
         }
       ],
       "answerId": "d",
-      "explanation": "$60,000,000,000,000 = 6 \\times 10^13$."
+      "explanation": "$60,000,000,000,000 = 6 \\times 10^{13}$."
     },
     {
       "id": "mean-median-mode-g35",

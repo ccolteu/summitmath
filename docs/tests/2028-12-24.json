@@ -114,7 +114,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$60^3$ means $60$ multiplied $3$ times, which equals $216000$."
+      "explanation": "$60^3$ means $3$ factors of $60$, which equals $216000$."
     },
     {
       "id": "units-conversions-g22",
@@ -674,7 +674,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Slope is rise over run: $\\frac{-2--2}{6-3} = \\frac{0}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{-2-(-2)}{6-3} = \\frac{0}{3}$."
     },
     {
       "id": "triangles-g76",
@@ -786,7 +786,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{10}{10}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{10}{10}$. Simplify: $\\frac{10}{10} = 1$."
     },
     {
       "id": "decimals-g14",
@@ -954,7 +954,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -6 < -1."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-6 < -1$."
     }
   ]
 }

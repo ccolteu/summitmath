@@ -294,7 +294,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$9 < 11$"
+          "text": "$9 > 11$"
         },
         {
           "id": "b",
@@ -310,7 +310,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -11 < -9."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-11 < -9$."
     },
     {
       "id": "gcf-lcm-g34",
@@ -350,23 +350,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$3 \\times 10^12$"
+          "text": "$3 \\times 10^{12}$"
         },
         {
           "id": "b",
-          "text": "$30 \\times 10^11$"
+          "text": "$30 \\times 10^{11}$"
         },
         {
           "id": "c",
-          "text": "$3 \\times 10^10$"
+          "text": "$3 \\times 10^{10}$"
         },
         {
           "id": "d",
-          "text": "$3 \\times 10^11$"
+          "text": "$3 \\times 10^{11}$"
         }
       ],
       "answerId": "d",
-      "explanation": "$300,000,000,000 = 3 \\times 10^11$."
+      "explanation": "$300,000,000,000 = 3 \\times 10^{11}$."
     },
     {
       "id": "multiply-divide-fractions-g3",
@@ -394,7 +394,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{6}{21}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{6}{21}$. Simplify: $\\frac{6}{21} = \\frac{2}{7}$."
     },
     {
       "id": "factors-primes-g73",
@@ -506,7 +506,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Slope is rise over run: $\\frac{-8--4}{4-1} = \\frac{-4}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{-8-(-4)}{4-1} = \\frac{-4}{3}$."
     },
     {
       "id": "exponents-roots-g11",
@@ -534,7 +534,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$13^4$ means $13$ multiplied $4$ times, which equals $28561$."
+      "explanation": "$13^4$ means $4$ factors of $13$, which equals $28561$."
     },
     {
       "id": "circles-g6",

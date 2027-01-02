@@ -450,7 +450,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Slope is rise over run: $\\frac{-4--1}{-1--4} = \\frac{-3}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{-4-(-1)}{-1-(-4)} = \\frac{-3}{3}$."
     },
     {
       "id": "add-subtract-fractions-g50",
@@ -842,7 +842,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$65^2$ means $65$ multiplied $2$ times, which equals $4225$."
+      "explanation": "$65^2$ means $2$ factors of $65$, which equals $4225$."
     },
     {
       "id": "inequalities-g9",
@@ -898,7 +898,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -11 < -3."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-11 < -3$."
     },
     {
       "id": "multiply-divide-fractions-g48",
@@ -926,7 +926,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{24}{18}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{24}{18}$. Simplify: $\\frac{24}{18} = \\frac{4}{3}$."
     },
     {
       "id": "ratios-proportions-g109",

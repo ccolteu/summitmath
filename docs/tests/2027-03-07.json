@@ -114,7 +114,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The legs of a right triangle are perpendicular, so one leg can be the base and the other the height. Area $= \\frac{1}{2} \\times 9 \\times 12 = 54$ cm$^2$. The hypotenuse is $15$ cm, but the legs, not the hypotenuse, are the perpendicular pair. Forgetting the $\\frac{1}{2}$ would give $108$ cm$^2$."
+      "explanation": "The legs of a right triangle are perpendicular, so one leg can be the base and the other the height. Area $= \\frac{1}{2} \\times 9 \\times 12 = 54$ cm$^2$. The choice $21$ cm$^2$ adds the legs: $9 + 12 = 21$. The hypotenuse is $15$ cm, but the legs, not the hypotenuse, are the perpendicular pair. Forgetting the $\\frac{1}{2}$ would give $108$ cm$^2$."
     },
     {
       "id": "functions-q8",
@@ -170,7 +170,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "A fraction is also a division. The denominator is the divisor. Section 2 showed that dividing by $0$ has no answer, so the denominator is never $0$. A numerator of $0$ is allowed: $\\frac{0}{5} = 0$. A whole can be cut into equal pieces; that is what the denominator counts. An improper fraction can be greater than $1$."
+      "explanation": "A fraction is also a division. The denominator is the divisor. Dividing by $0$ has no answer, so the denominator is never $0$. A numerator of $0$ is allowed: $\\frac{0}{5} = 0$. A whole can be cut into equal pieces; that is what the denominator counts. An improper fraction can be greater than $1$."
     },
     {
       "id": "factors-primes-q2",
@@ -366,7 +366,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "A power of a power multiplies the exponents: $(2^3)^2 = 2^{6}$. Then multiply powers with the same base by adding exponents: $2^6 \\times 2^{-4} = 2^{6 + (-4)} = 2^2$. Adding $3 + 2$ instead of multiplying would give the wrong first exponent. The choice $4^2$ changes the base and squares $4$."
+      "explanation": "A power of a power multiplies the exponents: $(2^3)^2 = 2^{6}$. Then multiply powers with the same base by adding exponents: $2^6 \\times 2^{-4} = 2^{6 + (-4)} = 2^2$. The choice $2^{10}$ adds $6 + 4$ and drops the negative sign on the second exponent. The choice $2^{-2}$ uses $2 + (-4) = -2$ and skips the power-of-a-power step. The choice $4^2$ multiplies the bases $2 \\times 2 = 4$ and then squares that product."
     },
     {
       "id": "multiply-divide-fractions-q9",
@@ -394,7 +394,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply the numerators and multiply the denominators: $\\frac{2}{3} \\times \\frac{3}{4} = \\frac{6}{12}$. Simplify $\\frac{6}{12} = \\frac{1}{2}$. Adding numerators and denominators would give $\\frac{5}{7}$, which is not the product. The choice $\\frac{5}{12}$ adds the first numerator to the second denominator."
+      "explanation": "Multiply the numerators and multiply the denominators: $\\frac{2}{3} \\times \\frac{3}{4} = \\frac{6}{12}$. Simplify $\\frac{6}{12} = \\frac{1}{2}$. Adding numerators and denominators would give $\\frac{5}{7}$, which is not the product. The choice $\\frac{5}{12}$ adds the numerators and multiplies the denominators: $\\frac{2+3}{3 \\times 4} = \\frac{5}{12}$. The choice $\\frac{8}{9}$ divides instead of multiplying: $\\frac{2}{3} \\div \\frac{3}{4} = \\frac{2}{3} \\times \\frac{4}{3} = \\frac{8}{9}$."
     },
     {
       "id": "coordinate-plane-q12",
@@ -590,7 +590,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Adjacent angles at a crossing form a linear pair, so they are supplementary: $180 - 112 = 68^\\circ$. The vertical angle opposite $112^\\circ$ is also $112^\\circ$, but an adjacent angle is not the vertical angle. The measure $78^\\circ$ comes from $180 - 112$ computed as $190 - 112$ or from subtracting from $90$ incorrectly as $90 - 12$."
+      "explanation": "Adjacent angles at a crossing form a linear pair, so they are supplementary: $180 - 112 = 68^\\circ$. The vertical angle opposite $112^\\circ$ is also $112^\\circ$, but an adjacent angle is not the vertical angle. The measure $78^\\circ$ comes from $180 - 112$ computed as $190 - 112$, or from $90 - 12$. The measure $22^\\circ$ subtracts from $90^\\circ$: $112 - 90 = 22$."
     },
     {
       "id": "triangles-q1",
@@ -618,7 +618,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "The three interior angles add to $180^\\circ$. So the third angle is $180 - 40 - 65 = 75^\\circ$. Choice $b$ subtracts only $65$ from $150$. Choice $c$ subtracts from $210$. Choice $d$ subtracts from $220$."
+      "explanation": "The three interior angles add to $180^\\circ$. So the third angle is $180 - 40 - 65 = 75^\\circ$. Choice $b$ is $85^\\circ$, which is $10^\\circ$ more than $75^\\circ$. Choice $c$ adds the two given angles: $40 + 65 = 105$. Choice $d$ subtracts only $65^\\circ$ from $180^\\circ$: $180 - 65 = 115$."
     },
     {
       "id": "graphs-q1",
@@ -702,7 +702,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Work inside the parentheses first: $3 + 1 = 4$. The expression is now $4 + 6 \\times 4$. Multiply before adding: $6 \\times 4 = 24$. Then $4 + 24 = 28$. The choice $40$ adds $4 + 6$ first and then multiplies by $4$."
+      "explanation": "Work inside the parentheses first: $3 + 1 = 4$. The expression is now $4 + 6 \\times 4$. Multiply before adding: $6 \\times 4 = 24$. Then $4 + 24 = 28$. The choice $40$ adds $4 + 6$ first and then multiplies by $4$. The choice $22$ ignores the $+1$ inside the parentheses: $4 + 6 \\times 3 = 22$. The choice $13$ adds without multiplying and drops the $+1$: $4 + 6 + 3 = 13$."
     },
     {
       "id": "mixed-numbers-q2",
@@ -758,7 +758,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "A $180^\\circ$ sector is half the circle. The whole area is $\\pi r^2 = 25\\pi$. Half of that is $\\frac{25}{2}\\pi$. The choice $25\\pi$ is the whole circle, not the semicircle sector."
+      "explanation": "A $180^\\circ$ sector is half the circle. The whole area is $\\pi r^2 = 25\\pi$. Half of that is $\\frac{25}{2}\\pi$. The choice $25\\pi$ is the whole circle, not the semicircle sector. The choice $10\\pi$ is the circumference, $2\\pi r = 10\\pi$. The choice $5\\pi$ multiplies $\\pi$ by the radius."
     },
     {
       "id": "properties-q3",
@@ -870,7 +870,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The exterior angles of a polygon add to $360^\\circ$. A regular polygon has equal exterior angles, so the number of sides is $\\frac{360}{24} = 15$. The choice $12$ uses $\\frac{360}{30}$ or confuses this with a different angle. $24$ is the angle measure, not the number of sides."
+      "explanation": "The exterior angles of a polygon add to $360^\\circ$. A regular polygon has equal exterior angles, so the number of sides is $\\frac{360}{24} = 15$. The choice $12$ halves the given angle: $24 \\div 2 = 12$. The choice $18$ subtracts $6$ from the given angle: $24 - 6 = 18$. The choice $24$ copies the angle measure, not the number of sides."
     },
     {
       "id": "mean-median-mode-q2",

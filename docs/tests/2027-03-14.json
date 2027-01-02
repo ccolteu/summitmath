@@ -30,7 +30,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Parentheses first: $7 - 4 = 3$. The expression is $18 - \\frac{12}{3} \\times 2 + 3$. Division and multiplication left to right: $\\frac{12}{3} = 4$, then $4 \\times 2 = 8$. Now $18 - 8 + 3$. Left to right: $18 - 8 = 10$, then $10 + 3 = 13$. The choice $7$ multiplies $2 + 3$ or otherwise changes the order after the division."
+      "explanation": "Parentheses first: $7 - 4 = 3$. The expression is $18 - \\frac{12}{3} \\times 2 + 3$. Division and multiplication left to right: $\\frac{12}{3} = 4$, then $4 \\times 2 = 8$. Now $18 - 8 + 3$. Left to right: $18 - 8 = 10$, then $10 + 3 = 13$. The choice $7$ subtracts the parentheses result: $18 - 8 - 3 = 7$."
     },
     {
       "id": "fractions-q4",
@@ -86,7 +86,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The number of identical kits with nothing left over is a common factor of $42$ and $56$. The greatest such number is the GCF. Factor: $42 = 2 \\times 3 \\times 7$ and $56 = 2 \\times 2 \\times 2 \\times 7$. The GCF is $2 \\times 7 = 14$. So she can make $14$ kits. Each kit gets $\\frac{42}{14} = 3$ pencils and $\\frac{56}{14} = 4$ erasers. Choice $a$ uses a common factor that is not the greatest. Choice $c$ swaps the pencil and eraser counts. Choice $d$ uses $28$, which divides $56$ but not $42$."
+      "explanation": "The number of identical kits with nothing left over is a common factor of $42$ and $56$. The greatest such number is the GCF. Factor: $42 = 2 \\times 3 \\times 7$ and $56 = 2 \\times 2 \\times 2 \\times 7$. The GCF is $2 \\times 7 = 14$. So she can make $14$ kits. Each kit gets $\\frac{42}{14} = 3$ pencils and $\\frac{56}{14} = 4$ erasers. Choice $a$ uses the common factor $7$: $\\frac{42}{7} = 6$ pencils in each kit, but $7$ is not the greatest common factor. Choice $c$ swaps the pencil and eraser counts. Choice $d$ uses $28$, which divides $56$ but not $42$."
     },
     {
       "id": "mean-median-mode-q11",
@@ -226,7 +226,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "In $y = mx + b$, the $y$-intercept is $b$. Here $b = 5$, so the line crosses the $y$-axis at $(0, 5)$. When $x = 0$, $y = -3(0) + 5 = 5$. The point $(5, 0)$ would be an $x$-intercept, not the $y$-intercept."
+      "explanation": "In $y = mx + b$, the $y$-intercept is $b$. Here $b = 5$, so the line crosses the $y$-axis at $(0, 5)$. When $x = 0$, $y = -3(0) + 5 = 5$. The point $(5, 0)$ is not the $y$-intercept. It is also not the $x$-intercept of this line: setting $y = 0$ gives $x = \\frac{5}{3}$, so the $x$-intercept is $\\left(\\frac{5}{3}, 0\\right)$."
     },
     {
       "id": "decimals-q6",
@@ -282,7 +282,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The first green probability is $\\frac{4}{8} = \\frac{1}{2}$. After one green is drawn, $3$ green marbles remain out of $7$, so the second probability is $\\frac{3}{7}$. Multiply: $\\frac{1}{2} \\times \\frac{3}{7} = \\frac{3}{14}$. The choice $\\frac{1}{2}$ stops after the first draw. The choice $\\frac{3}{8}$ uses $3$ remaining green marbles over the original $8$."
+      "explanation": "The first green probability is $\\frac{4}{8} = \\frac{1}{2}$. After one green is drawn, $3$ green marbles remain out of $7$, so the second probability is $\\frac{3}{7}$. Multiply: $\\frac{1}{2} \\times \\frac{3}{7} = \\frac{3}{14}$. The choice $\\frac{1}{2}$ stops after the first draw. The choice $\\frac{1}{4}$ treats the draws as independent with replacement: $\\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4}$. The choice $\\frac{3}{8}$ uses $3$ remaining green marbles over the original $8$."
     },
     {
       "id": "systems-q6",
@@ -338,7 +338,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The exterior angle equals the sum of the two remote interior angles: $48 + 67 = 115^\\circ$. Check: the third interior angle is $180 - 48 - 67 = 65^\\circ$, and the exterior angle is $180 - 65 = 115^\\circ$. Choice $a$ is the third interior angle. Choice $c$ adds $10$ extra degrees. Choice $d$ is a straight angle, not this exterior angle."
+      "explanation": "The exterior angle equals the sum of the two remote interior angles: $48 + 67 = 115^\\circ$. Check: the third interior angle is $180 - 48 - 67 = 65^\\circ$, and the exterior angle is $180 - 65 = 115^\\circ$. Choice $a$ is the third interior angle. Choice $c$ is $125^\\circ$, which is $10^\\circ$ more than $115^\\circ$. Choice $d$ is a straight angle, not this exterior angle."
     },
     {
       "id": "equations-q4",
@@ -436,7 +436,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The interior sum is $(n - 2) \\times 180^\\circ = 1620^\\circ$. Divide: $n - 2 = \\frac{1620}{180} = 9$, so $n = 11$. From one vertex, the diagonals cut the polygon into $n - 2$ triangles, which is 9 triangles. The question asks for the number of triangles, which is $n - 2 = 9$, not the number of sides. The choice 11 is the number of sides. The choice 8 forgets that a triangle already counts as one piece after the last diagonal. The choice 7 uses $n - 4$."
+      "explanation": "The interior sum is $(n - 2) \\times 180^\\circ = 1620^\\circ$. Divide: $n - 2 = \\frac{1620}{180} = 9$, so $n = 11$. From one vertex, the diagonals cut the polygon into $n - 2$ triangles, which is 9 triangles. The question asks for the number of triangles, which is $n - 2 = 9$, not the number of sides. The choice 11 is the number of sides. The choice 8 uses $n - 3 = 8$. The choice 7 uses $n - 4$."
     },
     {
       "id": "expressions-q1",
@@ -604,7 +604,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$6\\frac{1}{4} = \\frac{25}{4} = \\frac{50}{8}$ and $2\\frac{5}{8} = \\frac{21}{8}$. Then $\\frac{50}{8} - \\frac{21}{8} = \\frac{29}{8} = 3\\frac{5}{8}$. The fraction $\\frac{1}{4}$ is smaller than $\\frac{5}{8}$, so changing to improper fractions first is the safe method. Choice $a$ subtracts the wholes and treats the leftover fraction as $\\frac{1}{2}$. Choice $c$ is $\\frac{1}{4}$ too small. Choice $d$ subtracts only $2$ feet and part of the fraction."
+      "explanation": "$6\\frac{1}{4} = \\frac{25}{4} = \\frac{50}{8}$ and $2\\frac{5}{8} = \\frac{21}{8}$. Then $\\frac{50}{8} - \\frac{21}{8} = \\frac{29}{8} = 3\\frac{5}{8}$. The fraction $\\frac{1}{4}$ is smaller than $\\frac{5}{8}$, so changing to improper fractions first is the safe method. Choice $a$ subtracts the wholes and treats the leftover fraction as $\\frac{1}{2}$: one way is to rewrite $\\frac{1}{4}$ as $\\frac{1}{8}$, then $\\frac{5}{8} - \\frac{1}{8} = \\frac{1}{2}$, with wholes $6 - 2 = 4$. Choice $c$ is $\\frac{1}{4}$ too small. Choice $d$ subtracts the wholes and then subtracts the fractions in reverse order: $6 - 2 = 4$ and $\\frac{5}{8} - \\frac{2}{8} = \\frac{3}{8}$, after rewriting $\\frac{1}{4}$ as $\\frac{2}{8}$."
     },
     {
       "id": "simplifying-expressions-q1",
@@ -688,7 +688,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "The fact is $4$ quarts $= 1$ gallon. Then $2\\text{ gallons} \\times \\frac{4\\text{ quarts}}{1\\text{ gallon}} = 8$ quarts. Using $2$ pints $= 1$ quart would be the wrong fact for gallons to quarts."
+      "explanation": "The fact is $4$ quarts $= 1$ gallon. Then $2\\text{ gallons} \\times \\frac{4\\text{ quarts}}{1\\text{ gallon}} = 8$ quarts. The choice $4$ quarts uses $2$ instead of $4$: $2 \\times 2 = 4$. The choice $6$ quarts adds $2 + 4$. The choice $16$ quarts doubles the correct amount."
     },
     {
       "id": "perimeter-area-q5",
@@ -716,7 +716,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "The garden area is length $\\times$ width $= 15 \\times 8 = 120$ square feet. Each bag covers 20 square feet, so the number of bags is $\\frac{120}{20} = 6$. The choice 5 bags uses a perimeter mix such as $15 + 8 = 23$ and then rounds. The choice 4 bags divides $120$ by $30$. The choice 8 bags uses the width as if it were the number of bags."
+      "explanation": "The garden area is length $\\times$ width $= 15 \\times 8 = 120$ square feet. Each bag covers 20 square feet, so the number of bags is $\\frac{120}{20} = 6$. The choice 5 bags divides $120$ by $24$: $\\frac{120}{24} = 5$. The choice 4 bags divides $120$ by $30$. The choice 8 bags uses the width as if it were the number of bags."
     },
     {
       "id": "parallel-lines-q4",
@@ -912,7 +912,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Lengths scale by the scale factor $k$. Here $k = 3$, so the matching larger side is $4 \\times 3 = 12$. The choice $7$ adds 3. The choice $36$ squares the side and then multiplies, which is an area-style mistake. The choice $4$ leaves the side unchanged."
+      "explanation": "Lengths scale by the scale factor $k$. Here $k = 3$, so the matching larger side is $4 \\times 3 = 12$. The choice $7$ adds 3. The choice $36$ multiplies the side by the square of the scale factor: $4 \\times 3^2 = 36$, which is an area-style mistake. The choice $4$ leaves the side unchanged."
     },
     {
       "id": "add-subtract-fractions-q10",
@@ -940,7 +940,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "The least common denominator of $3$ and $6$ is $6$. Rewrite $\\frac{2}{3} = \\frac{4}{6}$. Then $\\frac{4}{6} + \\frac{1}{6} = \\frac{5}{6}$. Adding numerators and denominators would give $\\frac{3}{9}$, which is not the sum. $\\frac{5}{6}$ is already in lowest terms, so it is not equal to $\\frac{1}{2}$."
+      "explanation": "The least common denominator of $3$ and $6$ is $6$. Rewrite $\\frac{2}{3} = \\frac{4}{6}$. Then $\\frac{4}{6} + \\frac{1}{6} = \\frac{5}{6}$. Adding numerators and denominators would give $\\frac{3}{9}$, which is not the sum. The choice $\\frac{3}{6}$ adds the numerators and keeps the denominator $6$: $\\frac{2+1}{6} = \\frac{3}{6}$. The choice $\\frac{1}{2}$ simplifies that mistaken sum: $\\frac{3}{6} = \\frac{1}{2}$. $\\frac{5}{6}$ is already in lowest terms, so it is not equal to $\\frac{1}{2}$."
     },
     {
       "id": "surface-volume-q9",

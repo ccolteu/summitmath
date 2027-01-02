@@ -226,7 +226,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{18}{14}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{18}{14}$. Simplify: $\\frac{18}{14} = \\frac{9}{7}$."
     },
     {
       "id": "order-of-operations-g84",
@@ -338,7 +338,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$9^3$ means $9$ multiplied $3$ times, which equals $729$."
+      "explanation": "$9^3$ means $3$ factors of $9$, which equals $729$."
     },
     {
       "id": "coordinate-plane-g44",
@@ -390,11 +390,11 @@
         },
         {
           "id": "d",
-          "text": "$3 < 8$"
+          "text": "$3 > 8$"
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -8 < -3."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-8 < -3$."
     },
     {
       "id": "ratios-proportions-g4",
@@ -550,7 +550,7 @@
         },
         {
           "id": "b",
-          "text": "$7 \\times 10^10$"
+          "text": "$7 \\times 10^{10}$"
         },
         {
           "id": "c",

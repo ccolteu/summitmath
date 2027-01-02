@@ -86,7 +86,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Slope is rise over run: $\\frac{-5--1}{4-0} = \\frac{-4}{4}$."
+      "explanation": "Slope is rise over run: $\\frac{-5-(-1)}{4-0} = \\frac{-4}{4}$."
     },
     {
       "id": "parallel-lines-g66",
@@ -662,7 +662,7 @@
         },
         {
           "id": "b",
-          "text": "$7.9+1$"
+          "text": "$5.1$"
         },
         {
           "id": "c",
@@ -786,7 +786,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$68^2$ means $68$ multiplied $2$ times, which equals $4624$."
+      "explanation": "$68^2$ means $2$ factors of $68$, which equals $4624$."
     },
     {
       "id": "percent-g91",
@@ -826,23 +826,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$3 \\times 10^13$"
+          "text": "$3 \\times 10^{13}$"
         },
         {
           "id": "b",
-          "text": "$30 \\times 10^12$"
+          "text": "$30 \\times 10^{12}$"
         },
         {
           "id": "c",
-          "text": "$3 \\times 10^11$"
+          "text": "$3 \\times 10^{11}$"
         },
         {
           "id": "d",
-          "text": "$3 \\times 10^12$"
+          "text": "$3 \\times 10^{12}$"
         }
       ],
       "answerId": "d",
-      "explanation": "$3,000,000,000,000 = 3 \\times 10^12$."
+      "explanation": "$3,000,000,000,000 = 3 \\times 10^{12}$."
     },
     {
       "id": "units-conversions-g90",

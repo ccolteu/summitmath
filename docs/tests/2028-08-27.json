@@ -106,7 +106,7 @@
         },
         {
           "id": "c",
-          "text": "$\\frac{1}{3}+1$"
+          "text": "$1$"
         },
         {
           "id": "d",
@@ -306,11 +306,11 @@
         },
         {
           "id": "d",
-          "text": "$-\\frac{1}{2}+1$"
+          "text": "$1$"
         }
       ],
       "answerId": "b",
-      "explanation": "Slope is rise over run: $\\frac{-5--3}{1--3} = \\frac{-2}{4}$."
+      "explanation": "Slope is rise over run: $\\frac{-5-(-3)}{1-(-3)} = \\frac{-2}{4}$."
     },
     {
       "id": "multiply-divide-fractions-g74",
@@ -338,7 +338,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{15}{12}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{15}{12}$. Simplify: $\\frac{15}{12} = \\frac{5}{4}$."
     },
     {
       "id": "functions-g39",
@@ -450,7 +450,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$41^2$ means $41$ multiplied $2$ times, which equals $1681$."
+      "explanation": "$41^2$ means $2$ factors of $41$, which equals $1681$."
     },
     {
       "id": "gcf-lcm-g86",
@@ -574,7 +574,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$1:1+1$"
+          "text": "$2:1$"
         },
         {
           "id": "b",
@@ -658,7 +658,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$(7, 7)+1$"
+          "text": "$(0, 0)$"
         },
         {
           "id": "b",
@@ -730,7 +730,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -12 < -1."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-12 < -1$."
     },
     {
       "id": "congruence-similarity-g108",
@@ -798,23 +798,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$70 \\times 10^12$"
+          "text": "$70 \\times 10^{12}$"
         },
         {
           "id": "b",
-          "text": "$7 \\times 10^11$"
+          "text": "$7 \\times 10^{11}$"
         },
         {
           "id": "c",
-          "text": "$7 \\times 10^12$"
+          "text": "$7 \\times 10^{12}$"
         },
         {
           "id": "d",
-          "text": "$7 \\times 10^13$"
+          "text": "$7 \\times 10^{13}$"
         }
       ],
       "answerId": "c",
-      "explanation": "$7,000,000,000,000 = 7 \\times 10^12$."
+      "explanation": "$7,000,000,000,000 = 7 \\times 10^{12}$."
     },
     {
       "id": "points-lines-angles-g5",

@@ -37,9 +37,12 @@ def choices_from(correct: str, distractors: list[str], rng: random.Random) -> tu
             unique.append(text)
     fallback = 1
     while len(unique) < 4:
-        candidate = f"{correct[:-1]}+{fallback}$" if correct.startswith("$") and correct.endswith("$") else f"{correct} ({fallback})"
         if correct.startswith("$") and correct.endswith("$") and correct[1:-1].lstrip("-").isdigit():
             candidate = num(int(correct[1:-1]) + fallback + 3)
+        elif correct.startswith("$") and correct.endswith("$"):
+            candidate = num(fallback + 3)
+        else:
+            candidate = f"{correct} ({fallback})"
         if candidate not in unique:
             unique.append(candidate)
         fallback += 1
@@ -107,6 +110,8 @@ def gen_four_operations(lesson, serial, rng):
 
 def gen_properties(lesson, serial, rng):
     a, b, c = rng.randint(2, 12), rng.randint(2, 12), rng.randint(2, 12)
+    while b + c == b * c:
+        c = rng.randint(2, 12)
     prompt = f"Which equation shows the distributive property for ${a}({b} + {c})$?"
     correct = f"${a}({b} + {c}) = {a}\\times{b} + {a}\\times{c}$"
     return question(
@@ -200,7 +205,7 @@ def gen_mul_fractions(lesson, serial, rng):
     return question(
         lesson, serial, "medium", prompt, frac(product),
         [frac(Fraction(a + c, b + d)), frac(Fraction(a, b) / Fraction(c, d)), frac(Fraction(a * c, b))],
-        f"Multiply numerators and denominators: $\\frac{{{a*c}}}{{{b*d}}}$. Simplify to get the keyed fraction.",
+        f"Multiply numerators and denominators: $\\frac{{{a*c}}}{{{b*d}}}$. Simplify: $\\frac{{{a*c}}}{{{b*d}}} = {frac(product)[1:-1]}$.",
         rng,
     )
 
@@ -211,11 +216,19 @@ def gen_mixed(lesson, serial, rng):
     rem = rng.randint(1, den - 1)
     improper = whole * den + rem
     prompt = f"Write $\\frac{{{improper}}}{{{den}}}$ as a mixed number."
-    correct = f"${whole}\\frac{{{rem}}}{{{den}}}$"
+    simplified = Fraction(rem, den)
+    if simplified.denominator == 1:
+        correct = num(whole + simplified.numerator)
+        mixed = correct
+    else:
+        correct = f"${whole}\\frac{{{simplified.numerator}}}{{{simplified.denominator}}}$"
+        mixed = correct
+    raw_mixed = f"${whole}\\frac{{{rem}}}{{{den}}}$"
     return question(
         lesson, serial, "easy", prompt, correct,
         [f"${whole-1}\\frac{{{rem}}}{{{den}}}$", f"${whole}\\frac{{{rem+1 if rem+1 < den else 1}}}{{{den}}}$", f"${whole+1}\\frac{{{rem}}}{{{den}}}$"],
-        f"${den} \\times {whole} = {whole*den}$, and ${improper} - {whole*den} = {rem}$, so the mixed number is ${whole}\\frac{{{rem}}}{{{den}}}$.",
+        f"${den} \\times {whole} = {whole*den}$, and ${improper} - {whole*den} = {rem}$, so the mixed number is {raw_mixed}"
+        + (f" = {mixed}." if mixed != raw_mixed else "."),
         rng,
     )
 
@@ -242,8 +255,18 @@ def gen_integers(lesson, serial, rng):
     wrong = f"${a} > {b}$" if a < b else f"${b} > {a}$"
     return question(
         lesson, serial, "easy", prompt, correct,
-        [wrong, f"${a} = {b}$", f"${abs(a)} < {abs(b)}$" if abs(a) != abs(b) else f"${a} > 0$"],
-        f"On a number line, the number farther left is smaller. The true comparison is {correct[1:-1]}.",
+        [
+            wrong,
+            f"${a} = {b}$",
+            (
+                f"${abs(a)} > {abs(b)}$"
+                if abs(a) < abs(b)
+                else f"${abs(a)} < {abs(b)}$"
+                if abs(a) > abs(b)
+                else f"${a} > 0$"
+            ),
+        ],
+        f"On a number line, the number farther left is smaller. The true comparison is {correct}.",
         rng,
     )
 
@@ -320,7 +343,7 @@ def gen_exponents(lesson, serial, rng):
     return question(
         lesson, serial, "easy", prompt, num(value),
         [num(base * exp), num(base ** (exp - 1)), num(value + base)],
-        f"${base}^{exp}$ means ${base}$ multiplied ${exp}$ times, which equals ${value}$.",
+        f"${base}^{exp}$ means ${exp}$ factors of ${base}$, which equals ${value}$.",
         rng,
     )
 
@@ -330,11 +353,11 @@ def gen_scientific(lesson, serial, rng):
     exp = 3 + serial // 8
     value = coeff * 10 ** exp
     prompt = f"Write ${value:,}$ in scientific notation."
-    correct = f"${coeff} \\times 10^{exp}$"
+    correct = f"${coeff} \\times 10^{{{exp}}}$"
     return question(
         lesson, serial, "medium", prompt, correct,
-        [f"${coeff} \\times 10^{exp-1}$", f"${coeff} \\times 10^{exp+1}$", f"${coeff * 10} \\times 10^{exp}$"],
-        f"${value:,} = {coeff} \\times 10^{exp}$.",
+        [f"${coeff} \\times 10^{{{exp-1}}}$", f"${coeff} \\times 10^{{{exp+1}}}$", f"${coeff * 10} \\times 10^{{{exp}}}$"],
+        f"${value:,} = {coeff} \\times 10^{{{exp}}}$.",
         rng,
     )
 
@@ -398,7 +421,11 @@ def gen_coordinate(lesson, serial, rng):
     return question(
         lesson, serial, "medium", prompt, frac(slope),
         [frac(Fraction(run, rise) if rise else Fraction(run, 1)), frac(slope + 1), frac(-slope if slope != 0 else Fraction(1, 2))],
-        f"Slope is rise over run: $\\frac{{{y2}-{y1}}}{{{x2}-{x1}}} = \\frac{{{rise}}}{{{run}}}$.",
+        "Slope is rise over run: $\\frac{"
+        + (f"{y2}-({y1})" if y1 < 0 else f"{y2}-{y1}")
+        + "}{"
+        + (f"{x2}-({x1})" if x1 < 0 else f"{x2}-{x1}")
+        + f"}} = \\frac{{{rise}}}{{{run}}}$.",
         rng,
     )
 
@@ -519,9 +546,11 @@ def gen_volume(lesson, serial, rng):
 
 def gen_similarity(lesson, serial, rng):
     a, b = rng.randint(2, 5), rng.randint(3, 7)
-    scale_from, scale_to = a, b
+    scale_from, scale_to = min(a, b), max(a, b)
+    if scale_from == scale_to:
+        scale_to = scale_from + 1
     small = rng.randint(4, 10)
-    # corresponding side
+    # corresponding side; ratio is written smaller:larger
     prompt = f"Two similar figures have side ratio ${scale_from}:{scale_to}$. A side on the smaller figure is ${small * scale_from}$. What is the corresponding side on the larger figure?"
     larger = small * scale_to
     return question(

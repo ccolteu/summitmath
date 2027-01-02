@@ -366,7 +366,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{20}{30}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{20}{30}$. Simplify: $\\frac{20}{30} = \\frac{2}{3}$."
     },
     {
       "id": "scientific-notation-g27",
@@ -562,7 +562,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "$76^4$ means $76$ multiplied $4$ times, which equals $33362176$."
+      "explanation": "$76^4$ means $4$ factors of $76$, which equals $33362176$."
     },
     {
       "id": "perimeter-area-g36",
@@ -642,11 +642,11 @@
         },
         {
           "id": "d",
-          "text": "$1 < 8$"
+          "text": "$1 > 8$"
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -8 < -1."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-8 < -1$."
     },
     {
       "id": "equations-g25",

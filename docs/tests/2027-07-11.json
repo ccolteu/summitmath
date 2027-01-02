@@ -114,7 +114,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Slope is rise over run: $\\frac{3-4}{-3--4} = \\frac{-1}{1}$."
+      "explanation": "Slope is rise over run: $\\frac{3-4}{-3-(-4)} = \\frac{-1}{1}$."
     },
     {
       "id": "probability-g16",
@@ -354,7 +354,7 @@
         },
         {
           "id": "b",
-          "text": "$7 < 9$"
+          "text": "$7 > 9$"
         },
         {
           "id": "c",
@@ -366,7 +366,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -9 < -7."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-9 < -7$."
     },
     {
       "id": "circles-g62",
@@ -822,27 +822,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $5:5$. A side on the smaller figure is $20$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $5:6$. A side on the smaller figure is $25$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$40$"
-        },
-        {
-          "id": "b",
           "text": "$25$"
         },
         {
+          "id": "b",
+          "text": "$55$"
+        },
+        {
           "id": "c",
-          "text": "$20$"
+          "text": "$30$"
         },
         {
           "id": "d",
-          "text": "$24$"
+          "text": "$36$"
         }
       ],
       "answerId": "c",
-      "explanation": "The scale factor is $\\frac{5}{5}$, so the larger side is $20 \\times \\frac{5}{5} = 20$."
+      "explanation": "The scale factor is $\\frac{6}{5}$, so the larger side is $25 \\times \\frac{6}{5} = 30$."
     },
     {
       "id": "multiply-divide-integers-g53",
@@ -882,23 +882,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$7 \\times 10^14$"
+          "text": "$7 \\times 10^{14}$"
         },
         {
           "id": "b",
-          "text": "$7 \\times 10^13$"
+          "text": "$7 \\times 10^{13}$"
         },
         {
           "id": "c",
-          "text": "$70 \\times 10^13$"
+          "text": "$70 \\times 10^{13}$"
         },
         {
           "id": "d",
-          "text": "$7 \\times 10^12$"
+          "text": "$7 \\times 10^{12}$"
         }
       ],
       "answerId": "b",
-      "explanation": "$70,000,000,000,000 = 7 \\times 10^13$."
+      "explanation": "$70,000,000,000,000 = 7 \\times 10^{13}$."
     },
     {
       "id": "exponents-roots-g35",
@@ -926,7 +926,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$37^4$ means $37$ multiplied $4$ times, which equals $1874161$."
+      "explanation": "$37^4$ means $4$ factors of $37$, which equals $1874161$."
     },
     {
       "id": "decimals-g58",

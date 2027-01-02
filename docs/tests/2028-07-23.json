@@ -366,7 +366,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{12}{20}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{12}{20}$. Simplify: $\\frac{12}{20} = \\frac{3}{5}$."
     },
     {
       "id": "decimals-g30",
@@ -478,7 +478,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -3 < -2."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-3 < -2$."
     },
     {
       "id": "order-of-operations-g74",
@@ -518,7 +518,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$-\\frac{1}{2}+1$"
+          "text": "$1$"
         },
         {
           "id": "b",
@@ -702,7 +702,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "$57^3$ means $57$ multiplied $3$ times, which equals $185193$."
+      "explanation": "$57^3$ means $3$ factors of $57$, which equals $185193$."
     },
     {
       "id": "multiply-divide-integers-g4",

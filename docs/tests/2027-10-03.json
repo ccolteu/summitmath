@@ -142,7 +142,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{25}{4}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{25}{4}$. Simplify: $\\frac{25}{4} = \\frac{25}{4}$."
     },
     {
       "id": "fractions-g66",
@@ -490,7 +490,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$8 < 11$"
+          "text": "$8 > 11$"
         },
         {
           "id": "b",
@@ -506,7 +506,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -11 < -8."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-11 < -8$."
     },
     {
       "id": "graphs-g80",
@@ -590,7 +590,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$69^3$ means $69$ multiplied $3$ times, which equals $328509$."
+      "explanation": "$69^3$ means $3$ factors of $69$, which equals $328509$."
     },
     {
       "id": "four-operations-g56",
@@ -830,7 +830,7 @@
         },
         {
           "id": "b",
-          "text": "$5 \\times 10^10$"
+          "text": "$5 \\times 10^{10}$"
         },
         {
           "id": "c",
@@ -882,7 +882,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$1:1+1$"
+          "text": "$2:1$"
         },
         {
           "id": "b",

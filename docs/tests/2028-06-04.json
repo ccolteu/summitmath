@@ -210,23 +210,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$5 \\times 10^11$"
+          "text": "$5 \\times 10^{11}$"
         },
         {
           "id": "b",
-          "text": "$50 \\times 10^12$"
+          "text": "$50 \\times 10^{12}$"
         },
         {
           "id": "c",
-          "text": "$5 \\times 10^13$"
+          "text": "$5 \\times 10^{13}$"
         },
         {
           "id": "d",
-          "text": "$5 \\times 10^12$"
+          "text": "$5 \\times 10^{12}$"
         }
       ],
       "answerId": "d",
-      "explanation": "$5,000,000,000,000 = 5 \\times 10^12$."
+      "explanation": "$5,000,000,000,000 = 5 \\times 10^{12}$."
     },
     {
       "id": "integers-g34",
@@ -254,7 +254,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -8 < -1."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-8 < -1$."
     },
     {
       "id": "simplifying-expressions-g75",
@@ -338,7 +338,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{4}{9}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{4}{9}$. Simplify: $\\frac{4}{9} = \\frac{4}{9}$."
     },
     {
       "id": "polygons-g49",
@@ -394,7 +394,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$64^4$ means $64$ multiplied $4$ times, which equals $16777216$."
+      "explanation": "$64^4$ means $4$ factors of $64$, which equals $16777216$."
     },
     {
       "id": "coordinate-plane-g25",
@@ -422,7 +422,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Slope is rise over run: $\\frac{-4--4}{-3--4} = \\frac{0}{1}$."
+      "explanation": "Slope is rise over run: $\\frac{-4-(-4)}{-3-(-4)} = \\frac{0}{1}$."
     },
     {
       "id": "add-subtract-integers-g57",

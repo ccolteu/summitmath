@@ -30,7 +30,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Taking $\\frac{3}{4}$ of a batch means multiply: $\\frac{2}{3} \\times \\frac{3}{4} = \\frac{6}{12} = \\frac{1}{2}$. Cancel first: the $3$ on the top and the $3$ on the bottom cut, leaving $\\frac{2}{1} \\times \\frac{1}{4} = \\frac{2}{4} = \\frac{1}{2}$. Choice $a$ adds. Choice $b$ divides $\\frac{2}{3}$ by $\\frac{3}{4}$. Choice $d$ repeats the fraction of a batch instead of the flour amount."
+      "explanation": "Taking $\\frac{3}{4}$ of a batch means multiply: $\\frac{2}{3} \\times \\frac{3}{4} = \\frac{6}{12} = \\frac{1}{2}$. Cancel first: the $3$ on the top and the $3$ on the bottom cut, leaving $\\frac{2}{1} \\times \\frac{1}{4} = \\frac{2}{4} = \\frac{1}{2}$. Choice $a$ adds the numerators and adds the denominators: $\\frac{2 + 3}{3 + 4} = \\frac{5}{7}$. Choice $b$ divides $\\frac{2}{3}$ by $\\frac{3}{4}$: $\\frac{2}{3} \\times \\frac{4}{3} = \\frac{8}{9}$. Choice $d$ repeats the fraction of a batch instead of the flour amount."
     },
     {
       "id": "parallel-lines-q5",
@@ -282,7 +282,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Vertical angles are equal, so $3x + 10 = 5x - 20$. Subtract $3x$: $10 = 2x - 20$. Add $20$: $30 = 2x$. Divide by $2$: $x = 15$. Check: $3(15) + 10 = 55$ and $5(15) - 20 = 55$. If the angles were treated as supplementary, you would solve $3x + 10 + 5x - 20 = 180$, which gives $x = 23.75$, not one of the choices that match vertical angles."
+      "explanation": "Vertical angles are equal, so $3x + 10 = 5x - 20$. Subtract $3x$: $10 = 2x - 20$. Add $20$: $30 = 2x$. Divide by $2$: $x = 15$. Check: $3(15) + 10 = 55$ and $5(15) - 20 = 55$. If the angles were treated as supplementary, you would solve $3x + 10 + 5x - 20 = 180$, which gives $x = 23.75$. That value is not among the choices."
     },
     {
       "id": "systems-q10",
@@ -730,7 +730,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Replace $x$ by $4$: $5 \\times 4 - 3 = 20 - 3 = 17$. The choice $23$ adds $3$ instead of subtracting. The choice $12$ computes $5 + 4 + 3$ or $5 \\times 4 - 8$ incorrectly."
+      "explanation": "Replace $x$ by $4$: $5 \\times 4 - 3 = 20 - 3 = 17$. The choice $23$ adds $3$ instead of subtracting. The choice $12$ adds instead of multiplying: $5 + 4 + 3 = 12$. The choice $2$ subtracts $5 - 3$ and ignores the $4$."
     },
     {
       "id": "mixed-numbers-q11",
@@ -758,7 +758,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Write the mixed numbers as improper fractions: $4\\frac{1}{5} = \\frac{21}{5}$ and $1\\frac{2}{3} = \\frac{5}{3}$. The least common denominator is $15$: $\\frac{63}{15} - \\frac{25}{15} = \\frac{38}{15} = 2\\frac{8}{15}$. You can also regroup: $4\\frac{1}{5} = 3\\frac{6}{5}$, then $\\frac{6}{5} - \\frac{2}{3}$ after writing both with denominator $15$. The choice $3\\frac{1}{2}$ subtracts the whole numbers and the fractions without regrouping, even though $\\frac{1}{5} < \\frac{2}{3}$."
+      "explanation": "Write the mixed numbers as improper fractions: $4\\frac{1}{5} = \\frac{21}{5}$ and $1\\frac{2}{3} = \\frac{5}{3}$. The least common denominator is $15$: $\\frac{63}{15} - \\frac{25}{15} = \\frac{38}{15} = 2\\frac{8}{15}$. You can also regroup: $4\\frac{1}{5} = 3\\frac{6}{5}$, then $3 - 1 = 2$ and $\\frac{6}{5} - \\frac{2}{3} = \\frac{18}{15} - \\frac{10}{15} = \\frac{8}{15}$, so the difference is $2\\frac{8}{15}$. The choice $3\\frac{1}{2}$ subtracts the wholes, $4 - 1 = 3$, and uses $\\frac{1}{2}$ for the fractional part. One way to write that fractional part is to treat $\\frac{2}{3}$ as $\\frac{1}{2}$ and ignore $\\frac{1}{5}$. Subtracting the fractions without regrouping does not give $\\frac{1}{2}$: $\\frac{1}{5} - \\frac{2}{3} = -\\frac{7}{15}$ and $\\frac{2}{3} - \\frac{1}{5} = \\frac{7}{15}$. The choice $2\\frac{1}{2}$ keeps the regrouped whole $2$ and uses $\\frac{1}{2}$ for the fractional part. The choice $3\\frac{8}{15}$ subtracts the wholes, $4 - 1 = 3$, and then uses the correct fractional difference $\\frac{8}{15}$ without regrouping the whole."
     },
     {
       "id": "fractions-q5",
@@ -842,7 +842,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Subtract $2x$ from both sides: $3x + 7 = 19$. Subtract $7$: $3x = 12$. Divide by $3$: $x = 4$. Check: $5 \\times 4 + 7 = 27$ and $2 \\times 4 + 19 = 27$. The choice $x = 3$ comes from $3x = 9$ after subtracting $7$ from $7$ instead of from $19$."
+      "explanation": "Subtract $2x$ from both sides: $3x + 7 = 19$. Subtract $7$: $3x = 12$. Divide by $3$: $x = 4$. Check: $5 \\times 4 + 7 = 27$ and $2 \\times 4 + 19 = 27$. The choice $x = 3$ matches $3x = 9$. After $3x + 7 = 19$, one way to get $3x = 9$ is $19 - 7 = 12$ and then $12 - 3 = 9$, subtracting the coefficient $3$ as well as the constant $7$."
     },
     {
       "id": "functions-q3",
@@ -898,7 +898,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Area uses the length factor twice. $1$ square foot $= 144$ square inches, because $12 \\times 12 = 144$. Then $2 \\times 144 = 288$ square inches. Multiplying by $12$ only once would treat area like length. $1,728$ would be $12 \\times 144$, which converts $1$ cubic foot, not $2$ square feet."
+      "explanation": "Area uses the length factor twice. $1$ square foot $= 144$ square inches, because $12 \\times 12 = 144$. Then $2 \\times 144 = 288$ square inches. The choice $24$ square inches multiplies by $12$ only once: $2 \\times 12 = 24$. The choice $144$ square inches converts $1$ square foot and ignores the $2$. The choice $1{,}728$ square inches uses $12 \\times 144$, which converts $1$ cubic foot, not $2$ square feet."
     },
     {
       "id": "graphs-q3",

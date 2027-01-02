@@ -198,7 +198,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{6}{42}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{6}{42}$. Simplify: $\\frac{6}{42} = \\frac{1}{7}$."
     },
     {
       "id": "scientific-notation-g80",
@@ -210,23 +210,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$20 \\times 10^13$"
+          "text": "$20 \\times 10^{13}$"
         },
         {
           "id": "b",
-          "text": "$2 \\times 10^14$"
+          "text": "$2 \\times 10^{14}$"
         },
         {
           "id": "c",
-          "text": "$2 \\times 10^12$"
+          "text": "$2 \\times 10^{12}$"
         },
         {
           "id": "d",
-          "text": "$2 \\times 10^13$"
+          "text": "$2 \\times 10^{13}$"
         }
       ],
       "answerId": "d",
-      "explanation": "$20,000,000,000,000 = 2 \\times 10^13$."
+      "explanation": "$20,000,000,000,000 = 2 \\times 10^{13}$."
     },
     {
       "id": "coordinate-plane-g83",
@@ -254,7 +254,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Slope is rise over run: $\\frac{-5--2}{2--1} = \\frac{-3}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{-5-(-2)}{2-(-1)} = \\frac{-3}{3}$."
     },
     {
       "id": "decimals-g36",
@@ -366,7 +366,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$28^4$ means $28$ multiplied $4$ times, which equals $614656$."
+      "explanation": "$28^4$ means $4$ factors of $28$, which equals $614656$."
     },
     {
       "id": "points-lines-angles-g46",
@@ -490,7 +490,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$\\frac{1}{12}+1$"
+          "text": "$12$"
         },
         {
           "id": "b",
@@ -726,11 +726,11 @@
         },
         {
           "id": "d",
-          "text": "$5\\frac{4}{6}$"
+          "text": "$5\\frac{2}{3}$"
         }
       ],
       "answerId": "d",
-      "explanation": "$6 \\times 5 = 30$, and $34 - 30 = 4$, so the mixed number is $5\\frac{4}{6}$."
+      "explanation": "$6 \\times 5 = 30$, and $34 - 30 = 4$, so the mixed number is $5\\frac{4}{6} = 5\\frac{2}{3}$."
     },
     {
       "id": "equations-g14",
@@ -926,7 +926,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -12 < -3."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-12 < -3$."
     },
     {
       "id": "add-subtract-fractions-g2",

@@ -78,7 +78,7 @@
         },
         {
           "id": "c",
-          "text": "$-\\frac{1}{2}+1$"
+          "text": "$1$"
         },
         {
           "id": "d",
@@ -138,7 +138,7 @@
         },
         {
           "id": "d",
-          "text": "$(2, 2)+1$"
+          "text": "$(0, 0)$"
         }
       ],
       "answerId": "c",
@@ -226,7 +226,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{20}{15}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{20}{15}$. Simplify: $\\frac{20}{15} = \\frac{4}{3}$."
     },
     {
       "id": "add-subtract-fractions-g28",
@@ -758,7 +758,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$74^2$ means $74$ multiplied $2$ times, which equals $5476$."
+      "explanation": "$74^2$ means $2$ factors of $74$, which equals $5476$."
     },
     {
       "id": "add-subtract-integers-g54",
@@ -954,7 +954,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -10 < -6."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-10 < -6$."
     }
   ]
 }

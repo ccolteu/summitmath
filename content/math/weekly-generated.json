@@ -5362,7 +5362,7 @@
         },
         {
           "id": "b",
-          "text": "$5(2 + 2) = 5\\times2\\times2$"
+          "text": "$5(2 + 2) = 5\\times2 + 2\\times2$"
         },
         {
           "id": "c",
@@ -6034,7 +6034,7 @@
         },
         {
           "id": "b",
-          "text": "$8(2 + 2) = 8\\times2\\times2$"
+          "text": "$8(2 + 2) = 8\\times2 + 2\\times2$"
         },
         {
           "id": "c",
@@ -6426,7 +6426,7 @@
         },
         {
           "id": "b",
-          "text": "$3(2 + 2) = 3\\times2\\times2$"
+          "text": "$3(2 + 2) = 3\\times2 + 2\\times2$"
         },
         {
           "id": "c",
@@ -15158,7 +15158,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$\\frac{1}{12}+1$"
+          "text": "$12$"
         },
         {
           "id": "b",
@@ -15278,7 +15278,7 @@
         },
         {
           "id": "c",
-          "text": "$\\frac{1}{6}+1$"
+          "text": "$6$"
         },
         {
           "id": "d",
@@ -15390,7 +15390,7 @@
         },
         {
           "id": "c",
-          "text": "$\\frac{1}{8}+1$"
+          "text": "$8$"
         },
         {
           "id": "d",
@@ -15694,7 +15694,7 @@
         },
         {
           "id": "b",
-          "text": "$\\frac{1}{14}+1$"
+          "text": "$14$"
         },
         {
           "id": "c",
@@ -16878,7 +16878,7 @@
         },
         {
           "id": "d",
-          "text": "$\\frac{2}{9}+1$"
+          "text": "$1$"
         }
       ],
       "answerId": "a",
@@ -17262,7 +17262,7 @@
         },
         {
           "id": "b",
-          "text": "$\\frac{2}{5}+1$"
+          "text": "$1$"
         },
         {
           "id": "c",
@@ -17798,7 +17798,7 @@
         },
         {
           "id": "c",
-          "text": "$\\frac{1}{3}+1$"
+          "text": "$1$"
         },
         {
           "id": "d",
@@ -18350,7 +18350,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$\\frac{4}{5}+1$"
+          "text": "$1$"
         },
         {
           "id": "b",
@@ -18718,7 +18718,7 @@
         },
         {
           "id": "b",
-          "text": "$\\frac{2}{5}+1$"
+          "text": "$1$"
         },
         {
           "id": "c",
@@ -18754,7 +18754,7 @@
         },
         {
           "id": "d",
-          "text": "$\\frac{2}{3}+1$"
+          "text": "$1$"
         }
       ],
       "answerId": "a",
@@ -18950,7 +18950,7 @@
         },
         {
           "id": "d",
-          "text": "$\\frac{4}{9}+1$"
+          "text": "$1$"
         }
       ],
       "answerId": "c",
@@ -19090,7 +19090,7 @@
         },
         {
           "id": "d",
-          "text": "$\\frac{2}{3}+1$"
+          "text": "$1$"
         }
       ],
       "answerId": "b",
@@ -19106,7 +19106,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$\\frac{4}{7}+1$"
+          "text": "$1$"
         },
         {
           "id": "b",
@@ -19254,7 +19254,7 @@
         },
         {
           "id": "c",
-          "text": "$\\frac{2}{7}+1$"
+          "text": "$1$"
         },
         {
           "id": "d",
@@ -19290,7 +19290,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{4}{8}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{4}{8}$. Simplify: $\\frac{4}{8} = \\frac{1}{2}$."
     },
     {
       "id": "multiply-divide-fractions-g2",
@@ -19318,7 +19318,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{8}{42}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{8}{42}$. Simplify: $\\frac{8}{42} = \\frac{4}{21}$."
     },
     {
       "id": "multiply-divide-fractions-g3",
@@ -19346,7 +19346,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{6}{21}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{6}{21}$. Simplify: $\\frac{6}{21} = \\frac{2}{7}$."
     },
     {
       "id": "multiply-divide-fractions-g4",
@@ -19374,7 +19374,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{12}{28}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{12}{28}$. Simplify: $\\frac{12}{28} = \\frac{3}{7}$."
     },
     {
       "id": "multiply-divide-fractions-g5",
@@ -19394,7 +19394,7 @@
         },
         {
           "id": "c",
-          "text": "$\\frac{1}{7}+1$"
+          "text": "$1$"
         },
         {
           "id": "d",
@@ -19402,7 +19402,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{4}{28}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{4}{28}$. Simplify: $\\frac{4}{28} = \\frac{1}{7}$."
     },
     {
       "id": "multiply-divide-fractions-g6",
@@ -19430,7 +19430,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{20}{15}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{20}{15}$. Simplify: $\\frac{20}{15} = \\frac{4}{3}$."
     },
     {
       "id": "multiply-divide-fractions-g7",
@@ -19458,7 +19458,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{12}{20}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{12}{20}$. Simplify: $\\frac{12}{20} = \\frac{3}{5}$."
     },
     {
       "id": "multiply-divide-fractions-g8",
@@ -19474,7 +19474,7 @@
         },
         {
           "id": "b",
-          "text": "$\\frac{5}{4}+1$"
+          "text": "$1$"
         },
         {
           "id": "c",
@@ -19486,7 +19486,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{10}{8}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{10}{8}$. Simplify: $\\frac{10}{8} = \\frac{5}{4}$."
     },
     {
       "id": "multiply-divide-fractions-g9",
@@ -19514,7 +19514,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{15}{8}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{15}{8}$. Simplify: $\\frac{15}{8} = \\frac{15}{8}$."
     },
     {
       "id": "multiply-divide-fractions-g10",
@@ -19534,7 +19534,7 @@
         },
         {
           "id": "c",
-          "text": "$\\frac{5}{3}+1$"
+          "text": "$1$"
         },
         {
           "id": "d",
@@ -19542,7 +19542,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{10}{6}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{10}{6}$. Simplify: $\\frac{10}{6} = \\frac{5}{3}$."
     },
     {
       "id": "multiply-divide-fractions-g11",
@@ -19558,7 +19558,7 @@
         },
         {
           "id": "b",
-          "text": "$\\frac{4}{5}+1$"
+          "text": "$1$"
         },
         {
           "id": "c",
@@ -19570,7 +19570,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{24}{30}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{24}{30}$. Simplify: $\\frac{24}{30} = \\frac{4}{5}$."
     },
     {
       "id": "multiply-divide-fractions-g12",
@@ -19598,7 +19598,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{1}{42}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{1}{42}$. Simplify: $\\frac{1}{42} = \\frac{1}{42}$."
     },
     {
       "id": "multiply-divide-fractions-g13",
@@ -19622,11 +19622,11 @@
         },
         {
           "id": "d",
-          "text": "$\\frac{1}{2}+1$"
+          "text": "$1$"
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{8}{16}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{8}{16}$. Simplify: $\\frac{8}{16} = \\frac{1}{2}$."
     },
     {
       "id": "multiply-divide-fractions-g14",
@@ -19654,7 +19654,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{9}{36}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{9}{36}$. Simplify: $\\frac{9}{36} = \\frac{1}{4}$."
     },
     {
       "id": "multiply-divide-fractions-g15",
@@ -19682,7 +19682,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{10}{42}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{10}{42}$. Simplify: $\\frac{10}{42} = \\frac{5}{21}$."
     },
     {
       "id": "multiply-divide-fractions-g16",
@@ -19710,7 +19710,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{6}{42}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{6}{42}$. Simplify: $\\frac{6}{42} = \\frac{1}{7}$."
     },
     {
       "id": "multiply-divide-fractions-g17",
@@ -19738,7 +19738,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{15}{12}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{15}{12}$. Simplify: $\\frac{15}{12} = \\frac{5}{4}$."
     },
     {
       "id": "multiply-divide-fractions-g18",
@@ -19766,7 +19766,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{12}{14}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{12}{14}$. Simplify: $\\frac{12}{14} = \\frac{6}{7}$."
     },
     {
       "id": "multiply-divide-fractions-g19",
@@ -19794,7 +19794,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{3}{35}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{3}{35}$. Simplify: $\\frac{3}{35} = \\frac{3}{35}$."
     },
     {
       "id": "multiply-divide-fractions-g20",
@@ -19822,7 +19822,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{15}{9}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{15}{9}$. Simplify: $\\frac{15}{9} = \\frac{5}{3}$."
     },
     {
       "id": "multiply-divide-fractions-g21",
@@ -19834,7 +19834,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$\\frac{3}{5}+1$"
+          "text": "$1$"
         },
         {
           "id": "b",
@@ -19850,7 +19850,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{9}{15}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{9}{15}$. Simplify: $\\frac{9}{15} = \\frac{3}{5}$."
     },
     {
       "id": "multiply-divide-fractions-g22",
@@ -19878,7 +19878,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{20}{30}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{20}{30}$. Simplify: $\\frac{20}{30} = \\frac{2}{3}$."
     },
     {
       "id": "multiply-divide-fractions-g23",
@@ -19906,7 +19906,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{36}{12}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{36}{12}$. Simplify: $\\frac{36}{12} = 3$."
     },
     {
       "id": "multiply-divide-fractions-g24",
@@ -19934,7 +19934,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{5}{8}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{5}{8}$. Simplify: $\\frac{5}{8} = \\frac{5}{8}$."
     },
     {
       "id": "multiply-divide-fractions-g25",
@@ -19962,7 +19962,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{6}{9}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{6}{9}$. Simplify: $\\frac{6}{9} = \\frac{2}{3}$."
     },
     {
       "id": "multiply-divide-fractions-g26",
@@ -19990,7 +19990,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{6}{15}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{6}{15}$. Simplify: $\\frac{6}{15} = \\frac{2}{5}$."
     },
     {
       "id": "multiply-divide-fractions-g27",
@@ -20018,7 +20018,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{12}{42}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{12}{42}$. Simplify: $\\frac{12}{42} = \\frac{2}{7}$."
     },
     {
       "id": "multiply-divide-fractions-g28",
@@ -20046,7 +20046,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{12}{6}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{12}{6}$. Simplify: $\\frac{12}{6} = 2$."
     },
     {
       "id": "multiply-divide-fractions-g30",
@@ -20074,7 +20074,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{6}{18}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{6}{18}$. Simplify: $\\frac{6}{18} = \\frac{1}{3}$."
     },
     {
       "id": "multiply-divide-fractions-g31",
@@ -20090,7 +20090,7 @@
         },
         {
           "id": "b",
-          "text": "$\\frac{1}{2}+1$"
+          "text": "$1$"
         },
         {
           "id": "c",
@@ -20102,7 +20102,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{12}{24}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{12}{24}$. Simplify: $\\frac{12}{24} = \\frac{1}{2}$."
     },
     {
       "id": "multiply-divide-fractions-g32",
@@ -20130,7 +20130,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{4}{6}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{4}{6}$. Simplify: $\\frac{4}{6} = \\frac{2}{3}$."
     },
     {
       "id": "multiply-divide-fractions-g33",
@@ -20158,7 +20158,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{18}{24}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{18}{24}$. Simplify: $\\frac{18}{24} = \\frac{3}{4}$."
     },
     {
       "id": "multiply-divide-fractions-g34",
@@ -20186,7 +20186,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{4}{8}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{4}{8}$. Simplify: $\\frac{4}{8} = \\frac{1}{2}$."
     },
     {
       "id": "multiply-divide-fractions-g35",
@@ -20214,7 +20214,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{2}{30}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{2}{30}$. Simplify: $\\frac{2}{30} = \\frac{1}{15}$."
     },
     {
       "id": "multiply-divide-fractions-g36",
@@ -20242,7 +20242,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{10}{24}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{10}{24}$. Simplify: $\\frac{10}{24} = \\frac{5}{12}$."
     },
     {
       "id": "multiply-divide-fractions-g37",
@@ -20270,7 +20270,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{36}{20}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{36}{20}$. Simplify: $\\frac{36}{20} = \\frac{9}{5}$."
     },
     {
       "id": "multiply-divide-fractions-g38",
@@ -20298,7 +20298,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{6}{42}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{6}{42}$. Simplify: $\\frac{6}{42} = \\frac{1}{7}$."
     },
     {
       "id": "multiply-divide-fractions-g39",
@@ -20326,7 +20326,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{4}{9}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{4}{9}$. Simplify: $\\frac{4}{9} = \\frac{4}{9}$."
     },
     {
       "id": "multiply-divide-fractions-g40",
@@ -20354,7 +20354,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{10}{20}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{10}{20}$. Simplify: $\\frac{10}{20} = \\frac{1}{2}$."
     },
     {
       "id": "multiply-divide-fractions-g41",
@@ -20382,7 +20382,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{6}{21}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{6}{21}$. Simplify: $\\frac{6}{21} = \\frac{2}{7}$."
     },
     {
       "id": "multiply-divide-fractions-g42",
@@ -20410,7 +20410,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{5}{21}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{5}{21}$. Simplify: $\\frac{5}{21} = \\frac{5}{21}$."
     },
     {
       "id": "multiply-divide-fractions-g43",
@@ -20438,7 +20438,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{6}{20}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{6}{20}$. Simplify: $\\frac{6}{20} = \\frac{3}{10}$."
     },
     {
       "id": "multiply-divide-fractions-g44",
@@ -20466,7 +20466,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{12}{20}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{12}{20}$. Simplify: $\\frac{12}{20} = \\frac{3}{5}$."
     },
     {
       "id": "multiply-divide-fractions-g45",
@@ -20494,7 +20494,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{5}{12}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{5}{12}$. Simplify: $\\frac{5}{12} = \\frac{5}{12}$."
     },
     {
       "id": "multiply-divide-fractions-g46",
@@ -20522,7 +20522,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{8}{49}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{8}{49}$. Simplify: $\\frac{8}{49} = \\frac{8}{49}$."
     },
     {
       "id": "multiply-divide-fractions-g47",
@@ -20534,7 +20534,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$\\frac{1}{5}+1$"
+          "text": "$1$"
         },
         {
           "id": "b",
@@ -20550,7 +20550,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{6}{30}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{6}{30}$. Simplify: $\\frac{6}{30} = \\frac{1}{5}$."
     },
     {
       "id": "multiply-divide-fractions-g48",
@@ -20578,7 +20578,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{24}{18}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{24}{18}$. Simplify: $\\frac{24}{18} = \\frac{4}{3}$."
     },
     {
       "id": "multiply-divide-fractions-g49",
@@ -20606,7 +20606,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{15}{49}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{15}{49}$. Simplify: $\\frac{15}{49} = \\frac{15}{49}$."
     },
     {
       "id": "multiply-divide-fractions-g50",
@@ -20634,7 +20634,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{4}{15}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{4}{15}$. Simplify: $\\frac{4}{15} = \\frac{4}{15}$."
     },
     {
       "id": "multiply-divide-fractions-g51",
@@ -20662,7 +20662,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{18}{14}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{18}{14}$. Simplify: $\\frac{18}{14} = \\frac{9}{7}$."
     },
     {
       "id": "multiply-divide-fractions-g52",
@@ -20690,7 +20690,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{20}{8}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{20}{8}$. Simplify: $\\frac{20}{8} = \\frac{5}{2}$."
     },
     {
       "id": "multiply-divide-fractions-g54",
@@ -20718,7 +20718,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{3}{25}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{3}{25}$. Simplify: $\\frac{3}{25} = \\frac{3}{25}$."
     },
     {
       "id": "multiply-divide-fractions-g55",
@@ -20734,7 +20734,7 @@
         },
         {
           "id": "b",
-          "text": "$\\frac{5}{3}+1$"
+          "text": "$1$"
         },
         {
           "id": "c",
@@ -20746,7 +20746,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{30}{18}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{30}{18}$. Simplify: $\\frac{30}{18} = \\frac{5}{3}$."
     },
     {
       "id": "multiply-divide-fractions-g57",
@@ -20774,7 +20774,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{3}{16}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{3}{16}$. Simplify: $\\frac{3}{16} = \\frac{3}{16}$."
     },
     {
       "id": "multiply-divide-fractions-g58",
@@ -20802,7 +20802,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{2}{30}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{2}{30}$. Simplify: $\\frac{2}{30} = \\frac{1}{15}$."
     },
     {
       "id": "multiply-divide-fractions-g59",
@@ -20830,7 +20830,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{10}{9}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{10}{9}$. Simplify: $\\frac{10}{9} = \\frac{10}{9}$."
     },
     {
       "id": "multiply-divide-fractions-g60",
@@ -20858,7 +20858,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{12}{25}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{12}{25}$. Simplify: $\\frac{12}{25} = \\frac{12}{25}$."
     },
     {
       "id": "multiply-divide-fractions-g61",
@@ -20886,7 +20886,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{9}{10}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{9}{10}$. Simplify: $\\frac{9}{10} = \\frac{9}{10}$."
     },
     {
       "id": "multiply-divide-fractions-g62",
@@ -20914,7 +20914,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{6}{10}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{6}{10}$. Simplify: $\\frac{6}{10} = \\frac{3}{5}$."
     },
     {
       "id": "multiply-divide-fractions-g63",
@@ -20942,7 +20942,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{2}{15}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{2}{15}$. Simplify: $\\frac{2}{15} = \\frac{2}{15}$."
     },
     {
       "id": "multiply-divide-fractions-g64",
@@ -20970,7 +20970,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{1}{15}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{1}{15}$. Simplify: $\\frac{1}{15} = \\frac{1}{15}$."
     },
     {
       "id": "multiply-divide-fractions-g65",
@@ -20998,7 +20998,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{6}{8}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{6}{8}$. Simplify: $\\frac{6}{8} = \\frac{3}{4}$."
     },
     {
       "id": "multiply-divide-fractions-g66",
@@ -21026,7 +21026,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{2}{21}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{2}{21}$. Simplify: $\\frac{2}{21} = \\frac{2}{21}$."
     },
     {
       "id": "multiply-divide-fractions-g67",
@@ -21054,7 +21054,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{10}{10}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{10}{10}$. Simplify: $\\frac{10}{10} = 1$."
     },
     {
       "id": "multiply-divide-fractions-g68",
@@ -21082,7 +21082,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{5}{15}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{5}{15}$. Simplify: $\\frac{5}{15} = \\frac{1}{3}$."
     },
     {
       "id": "multiply-divide-fractions-g69",
@@ -21110,7 +21110,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{5}{49}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{5}{49}$. Simplify: $\\frac{5}{49} = \\frac{5}{49}$."
     },
     {
       "id": "multiply-divide-fractions-g70",
@@ -21138,7 +21138,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{10}{12}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{10}{12}$. Simplify: $\\frac{10}{12} = \\frac{5}{6}$."
     },
     {
       "id": "multiply-divide-fractions-g71",
@@ -21166,7 +21166,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{6}{35}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{6}{35}$. Simplify: $\\frac{6}{35} = \\frac{6}{35}$."
     },
     {
       "id": "multiply-divide-fractions-g72",
@@ -21194,7 +21194,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{6}{35}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{6}{35}$. Simplify: $\\frac{6}{35} = \\frac{6}{35}$."
     },
     {
       "id": "multiply-divide-fractions-g73",
@@ -21222,7 +21222,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{5}{25}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{5}{25}$. Simplify: $\\frac{5}{25} = \\frac{1}{5}$."
     },
     {
       "id": "multiply-divide-fractions-g74",
@@ -21250,7 +21250,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{15}{12}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{15}{12}$. Simplify: $\\frac{15}{12} = \\frac{5}{4}$."
     },
     {
       "id": "multiply-divide-fractions-g75",
@@ -21278,7 +21278,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{12}{24}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{12}{24}$. Simplify: $\\frac{12}{24} = \\frac{1}{2}$."
     },
     {
       "id": "multiply-divide-fractions-g76",
@@ -21306,7 +21306,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{3}{28}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{3}{28}$. Simplify: $\\frac{3}{28} = \\frac{3}{28}$."
     },
     {
       "id": "multiply-divide-fractions-g77",
@@ -21334,7 +21334,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{30}{15}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{30}{15}$. Simplify: $\\frac{30}{15} = 2$."
     },
     {
       "id": "multiply-divide-fractions-g78",
@@ -21362,7 +21362,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{12}{20}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{12}{20}$. Simplify: $\\frac{12}{20} = \\frac{3}{5}$."
     },
     {
       "id": "multiply-divide-fractions-g79",
@@ -21390,7 +21390,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{6}{35}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{6}{35}$. Simplify: $\\frac{6}{35} = \\frac{6}{35}$."
     },
     {
       "id": "multiply-divide-fractions-g80",
@@ -21418,7 +21418,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{6}{21}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{6}{21}$. Simplify: $\\frac{6}{21} = \\frac{2}{7}$."
     },
     {
       "id": "multiply-divide-fractions-g81",
@@ -21446,7 +21446,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{12}{28}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{12}{28}$. Simplify: $\\frac{12}{28} = \\frac{3}{7}$."
     },
     {
       "id": "multiply-divide-fractions-g82",
@@ -21474,7 +21474,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{4}{30}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{4}{30}$. Simplify: $\\frac{4}{30} = \\frac{2}{15}$."
     },
     {
       "id": "multiply-divide-fractions-g83",
@@ -21502,7 +21502,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{6}{30}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{6}{30}$. Simplify: $\\frac{6}{30} = \\frac{1}{5}$."
     },
     {
       "id": "multiply-divide-fractions-g84",
@@ -21530,7 +21530,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{6}{14}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{6}{14}$. Simplify: $\\frac{6}{14} = \\frac{3}{7}$."
     },
     {
       "id": "multiply-divide-fractions-g85",
@@ -21558,7 +21558,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{24}{15}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{24}{15}$. Simplify: $\\frac{24}{15} = \\frac{8}{5}$."
     },
     {
       "id": "multiply-divide-fractions-g86",
@@ -21586,7 +21586,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{30}{42}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{30}{42}$. Simplify: $\\frac{30}{42} = \\frac{5}{7}$."
     },
     {
       "id": "multiply-divide-fractions-g87",
@@ -21614,7 +21614,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply numerators and denominators: $\\frac{25}{4}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{25}{4}$. Simplify: $\\frac{25}{4} = \\frac{25}{4}$."
     },
     {
       "id": "multiply-divide-fractions-g88",
@@ -21642,7 +21642,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{25}{18}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{25}{18}$. Simplify: $\\frac{25}{18} = \\frac{25}{18}$."
     },
     {
       "id": "multiply-divide-fractions-g89",
@@ -21670,7 +21670,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{5}{36}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{5}{36}$. Simplify: $\\frac{5}{36} = \\frac{5}{36}$."
     },
     {
       "id": "mixed-numbers-g1",
@@ -21750,11 +21750,11 @@
         },
         {
           "id": "d",
-          "text": "$4\\frac{3}{9}$"
+          "text": "$4\\frac{1}{3}$"
         }
       ],
       "answerId": "d",
-      "explanation": "$9 \\times 4 = 36$, and $39 - 36 = 3$, so the mixed number is $4\\frac{3}{9}$."
+      "explanation": "$9 \\times 4 = 36$, and $39 - 36 = 3$, so the mixed number is $4\\frac{3}{9} = 4\\frac{1}{3}$."
     },
     {
       "id": "mixed-numbers-g4",
@@ -21854,7 +21854,7 @@
         },
         {
           "id": "b",
-          "text": "$7\\frac{2}{4}$"
+          "text": "$7\\frac{1}{2}$"
         },
         {
           "id": "c",
@@ -21866,7 +21866,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$4 \\times 7 = 28$, and $30 - 28 = 2$, so the mixed number is $7\\frac{2}{4}$."
+      "explanation": "$4 \\times 7 = 28$, and $30 - 28 = 2$, so the mixed number is $7\\frac{2}{4} = 7\\frac{1}{2}$."
     },
     {
       "id": "mixed-numbers-g8",
@@ -21886,7 +21886,7 @@
         },
         {
           "id": "c",
-          "text": "$5\\frac{6}{9}$"
+          "text": "$5\\frac{2}{3}$"
         },
         {
           "id": "d",
@@ -21894,7 +21894,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$9 \\times 5 = 45$, and $51 - 45 = 6$, so the mixed number is $5\\frac{6}{9}$."
+      "explanation": "$9 \\times 5 = 45$, and $51 - 45 = 6$, so the mixed number is $5\\frac{6}{9} = 5\\frac{2}{3}$."
     },
     {
       "id": "mixed-numbers-g9",
@@ -21946,11 +21946,11 @@
         },
         {
           "id": "d",
-          "text": "$3\\frac{3}{6}$"
+          "text": "$3\\frac{1}{2}$"
         }
       ],
       "answerId": "d",
-      "explanation": "$6 \\times 3 = 18$, and $21 - 18 = 3$, so the mixed number is $3\\frac{3}{6}$."
+      "explanation": "$6 \\times 3 = 18$, and $21 - 18 = 3$, so the mixed number is $3\\frac{3}{6} = 3\\frac{1}{2}$."
     },
     {
       "id": "mixed-numbers-g11",
@@ -21994,7 +21994,7 @@
         },
         {
           "id": "b",
-          "text": "$4\\frac{4}{6}$"
+          "text": "$4\\frac{2}{3}$"
         },
         {
           "id": "c",
@@ -22006,7 +22006,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$6 \\times 4 = 24$, and $28 - 24 = 4$, so the mixed number is $4\\frac{4}{6}$."
+      "explanation": "$6 \\times 4 = 24$, and $28 - 24 = 4$, so the mixed number is $4\\frac{4}{6} = 4\\frac{2}{3}$."
     },
     {
       "id": "mixed-numbers-g13",
@@ -22030,11 +22030,11 @@
         },
         {
           "id": "d",
-          "text": "$5\\frac{2}{8}$"
+          "text": "$5\\frac{1}{4}$"
         }
       ],
       "answerId": "d",
-      "explanation": "$8 \\times 5 = 40$, and $42 - 40 = 2$, so the mixed number is $5\\frac{2}{8}$."
+      "explanation": "$8 \\times 5 = 40$, and $42 - 40 = 2$, so the mixed number is $5\\frac{2}{8} = 5\\frac{1}{4}$."
     },
     {
       "id": "mixed-numbers-g14",
@@ -22190,7 +22190,7 @@
         },
         {
           "id": "b",
-          "text": "$5\\frac{3}{6}$"
+          "text": "$5\\frac{1}{2}$"
         },
         {
           "id": "c",
@@ -22202,7 +22202,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$6 \\times 5 = 30$, and $33 - 30 = 3$, so the mixed number is $5\\frac{3}{6}$."
+      "explanation": "$6 \\times 5 = 30$, and $33 - 30 = 3$, so the mixed number is $5\\frac{3}{6} = 5\\frac{1}{2}$."
     },
     {
       "id": "mixed-numbers-g20",
@@ -22226,11 +22226,11 @@
         },
         {
           "id": "d",
-          "text": "$3\\frac{4}{8}$"
+          "text": "$3\\frac{1}{2}$"
         }
       ],
       "answerId": "d",
-      "explanation": "$8 \\times 3 = 24$, and $28 - 24 = 4$, so the mixed number is $3\\frac{4}{8}$."
+      "explanation": "$8 \\times 3 = 24$, and $28 - 24 = 4$, so the mixed number is $3\\frac{4}{8} = 3\\frac{1}{2}$."
     },
     {
       "id": "mixed-numbers-g21",
@@ -22586,7 +22586,7 @@
         },
         {
           "id": "c",
-          "text": "$5\\frac{2}{4}$"
+          "text": "$5\\frac{1}{2}$"
         },
         {
           "id": "d",
@@ -22594,7 +22594,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$4 \\times 5 = 20$, and $22 - 20 = 2$, so the mixed number is $5\\frac{2}{4}$."
+      "explanation": "$4 \\times 5 = 20$, and $22 - 20 = 2$, so the mixed number is $5\\frac{2}{4} = 5\\frac{1}{2}$."
     },
     {
       "id": "mixed-numbers-g35",
@@ -22614,7 +22614,7 @@
         },
         {
           "id": "c",
-          "text": "$7\\frac{2}{8}$"
+          "text": "$7\\frac{1}{4}$"
         },
         {
           "id": "d",
@@ -22622,7 +22622,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$8 \\times 7 = 56$, and $58 - 56 = 2$, so the mixed number is $7\\frac{2}{8}$."
+      "explanation": "$8 \\times 7 = 56$, and $58 - 56 = 2$, so the mixed number is $7\\frac{2}{8} = 7\\frac{1}{4}$."
     },
     {
       "id": "mixed-numbers-g36",
@@ -22642,7 +22642,7 @@
         },
         {
           "id": "c",
-          "text": "$2\\frac{6}{8}$"
+          "text": "$2\\frac{3}{4}$"
         },
         {
           "id": "d",
@@ -22650,7 +22650,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$8 \\times 2 = 16$, and $22 - 16 = 6$, so the mixed number is $2\\frac{6}{8}$."
+      "explanation": "$8 \\times 2 = 16$, and $22 - 16 = 6$, so the mixed number is $2\\frac{6}{8} = 2\\frac{3}{4}$."
     },
     {
       "id": "mixed-numbers-g37",
@@ -22666,7 +22666,7 @@
         },
         {
           "id": "b",
-          "text": "$8\\frac{6}{8}$"
+          "text": "$8\\frac{3}{4}$"
         },
         {
           "id": "c",
@@ -22678,7 +22678,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$8 \\times 8 = 64$, and $70 - 64 = 6$, so the mixed number is $8\\frac{6}{8}$."
+      "explanation": "$8 \\times 8 = 64$, and $70 - 64 = 6$, so the mixed number is $8\\frac{6}{8} = 8\\frac{3}{4}$."
     },
     {
       "id": "mixed-numbers-g38",
@@ -22726,7 +22726,7 @@
         },
         {
           "id": "c",
-          "text": "$8\\frac{2}{6}$"
+          "text": "$8\\frac{1}{3}$"
         },
         {
           "id": "d",
@@ -22734,7 +22734,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$6 \\times 8 = 48$, and $50 - 48 = 2$, so the mixed number is $8\\frac{2}{6}$."
+      "explanation": "$6 \\times 8 = 48$, and $50 - 48 = 2$, so the mixed number is $8\\frac{2}{6} = 8\\frac{1}{3}$."
     },
     {
       "id": "mixed-numbers-g40",
@@ -22870,11 +22870,11 @@
         },
         {
           "id": "d",
-          "text": "$7\\frac{6}{9}$"
+          "text": "$7\\frac{2}{3}$"
         }
       ],
       "answerId": "d",
-      "explanation": "$9 \\times 7 = 63$, and $69 - 63 = 6$, so the mixed number is $7\\frac{6}{9}$."
+      "explanation": "$9 \\times 7 = 63$, and $69 - 63 = 6$, so the mixed number is $7\\frac{6}{9} = 7\\frac{2}{3}$."
     },
     {
       "id": "mixed-numbers-g47",
@@ -22974,7 +22974,7 @@
         },
         {
           "id": "b",
-          "text": "$2\\frac{2}{8}$"
+          "text": "$2\\frac{1}{4}$"
         },
         {
           "id": "c",
@@ -22986,7 +22986,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$8 \\times 2 = 16$, and $18 - 16 = 2$, so the mixed number is $2\\frac{2}{8}$."
+      "explanation": "$8 \\times 2 = 16$, and $18 - 16 = 2$, so the mixed number is $2\\frac{2}{8} = 2\\frac{1}{4}$."
     },
     {
       "id": "mixed-numbers-g51",
@@ -23066,11 +23066,11 @@
         },
         {
           "id": "d",
-          "text": "$5\\frac{4}{6}$"
+          "text": "$5\\frac{2}{3}$"
         }
       ],
       "answerId": "d",
-      "explanation": "$6 \\times 5 = 30$, and $34 - 30 = 4$, so the mixed number is $5\\frac{4}{6}$."
+      "explanation": "$6 \\times 5 = 30$, and $34 - 30 = 4$, so the mixed number is $5\\frac{4}{6} = 5\\frac{2}{3}$."
     },
     {
       "id": "mixed-numbers-g55",
@@ -23110,7 +23110,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$2\\frac{3}{9}$"
+          "text": "$2\\frac{1}{3}$"
         },
         {
           "id": "b",
@@ -23126,7 +23126,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "$9 \\times 2 = 18$, and $21 - 18 = 3$, so the mixed number is $2\\frac{3}{9}$."
+      "explanation": "$9 \\times 2 = 18$, and $21 - 18 = 3$, so the mixed number is $2\\frac{3}{9} = 2\\frac{1}{3}$."
     },
     {
       "id": "mixed-numbers-g57",
@@ -23146,7 +23146,7 @@
         },
         {
           "id": "c",
-          "text": "$7\\frac{2}{6}$"
+          "text": "$7\\frac{1}{3}$"
         },
         {
           "id": "d",
@@ -23154,7 +23154,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$6 \\times 7 = 42$, and $44 - 42 = 2$, so the mixed number is $7\\frac{2}{6}$."
+      "explanation": "$6 \\times 7 = 42$, and $44 - 42 = 2$, so the mixed number is $7\\frac{2}{6} = 7\\frac{1}{3}$."
     },
     {
       "id": "mixed-numbers-g58",
@@ -23282,7 +23282,7 @@
         },
         {
           "id": "b",
-          "text": "$7\\frac{4}{8}$"
+          "text": "$7\\frac{1}{2}$"
         },
         {
           "id": "c",
@@ -23294,7 +23294,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$8 \\times 7 = 56$, and $60 - 56 = 4$, so the mixed number is $7\\frac{4}{8}$."
+      "explanation": "$8 \\times 7 = 56$, and $60 - 56 = 4$, so the mixed number is $7\\frac{4}{8} = 7\\frac{1}{2}$."
     },
     {
       "id": "mixed-numbers-g65",
@@ -23558,7 +23558,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$3\\frac{2}{4}$"
+          "text": "$3\\frac{1}{2}$"
         },
         {
           "id": "b",
@@ -23574,7 +23574,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "$4 \\times 3 = 12$, and $14 - 12 = 2$, so the mixed number is $3\\frac{2}{4}$."
+      "explanation": "$4 \\times 3 = 12$, and $14 - 12 = 2$, so the mixed number is $3\\frac{2}{4} = 3\\frac{1}{2}$."
     },
     {
       "id": "mixed-numbers-g77",
@@ -23674,7 +23674,7 @@
         },
         {
           "id": "b",
-          "text": "$5\\frac{6}{8}$"
+          "text": "$5\\frac{3}{4}$"
         },
         {
           "id": "c",
@@ -23686,7 +23686,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$8 \\times 5 = 40$, and $46 - 40 = 6$, so the mixed number is $5\\frac{6}{8}$."
+      "explanation": "$8 \\times 5 = 40$, and $46 - 40 = 6$, so the mixed number is $5\\frac{6}{8} = 5\\frac{3}{4}$."
     },
     {
       "id": "mixed-numbers-g81",
@@ -23794,11 +23794,11 @@
         },
         {
           "id": "d",
-          "text": "$4\\frac{2}{8}$"
+          "text": "$4\\frac{1}{4}$"
         }
       ],
       "answerId": "d",
-      "explanation": "$8 \\times 4 = 32$, and $34 - 32 = 2$, so the mixed number is $4\\frac{2}{8}$."
+      "explanation": "$8 \\times 4 = 32$, and $34 - 32 = 2$, so the mixed number is $4\\frac{2}{8} = 4\\frac{1}{4}$."
     },
     {
       "id": "mixed-numbers-g86",
@@ -23814,7 +23814,7 @@
         },
         {
           "id": "b",
-          "text": "$8\\frac{6}{9}$"
+          "text": "$8\\frac{2}{3}$"
         },
         {
           "id": "c",
@@ -23826,7 +23826,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$9 \\times 8 = 72$, and $78 - 72 = 6$, so the mixed number is $8\\frac{6}{9}$."
+      "explanation": "$9 \\times 8 = 72$, and $78 - 72 = 6$, so the mixed number is $8\\frac{6}{9} = 8\\frac{2}{3}$."
     },
     {
       "id": "mixed-numbers-g88",
@@ -24094,7 +24094,7 @@
         },
         {
           "id": "b",
-          "text": "$4.1+1$"
+          "text": "$5.1$"
         },
         {
           "id": "c",
@@ -25266,7 +25266,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$5.7+1$"
+          "text": "$5.1$"
         },
         {
           "id": "b",
@@ -25970,7 +25970,7 @@
         },
         {
           "id": "b",
-          "text": "$7.9+1$"
+          "text": "$5.1$"
         },
         {
           "id": "c",
@@ -26502,7 +26502,7 @@
         },
         {
           "id": "b",
-          "text": "$1 < 12$"
+          "text": "$1 > 12$"
         },
         {
           "id": "c",
@@ -26514,7 +26514,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -12 < -1."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-12 < -1$."
     },
     {
       "id": "integers-g2",
@@ -26538,11 +26538,11 @@
         },
         {
           "id": "d",
-          "text": "$8 < 10$"
+          "text": "$8 > 10$"
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -10 < -8."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-10 < -8$."
     },
     {
       "id": "integers-g3",
@@ -26570,7 +26570,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -3 < -2."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-3 < -2$."
     },
     {
       "id": "integers-g4",
@@ -26598,7 +26598,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -6 < -3."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-6 < -3$."
     },
     {
       "id": "integers-g5",
@@ -26610,7 +26610,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$5 < 7$"
+          "text": "$5 > 7$"
         },
         {
           "id": "b",
@@ -26626,7 +26626,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -7 < -5."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-7 < -5$."
     },
     {
       "id": "integers-g6",
@@ -26654,7 +26654,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -7 < -6."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-7 < -6$."
     },
     {
       "id": "integers-g7",
@@ -26666,7 +26666,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$10 < 12$"
+          "text": "$10 > 12$"
         },
         {
           "id": "b",
@@ -26682,7 +26682,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -12 < -10."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-12 < -10$."
     },
     {
       "id": "integers-g8",
@@ -26710,7 +26710,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -9 < -7."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-9 < -7$."
     },
     {
       "id": "integers-g9",
@@ -26722,7 +26722,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$5 < 10$"
+          "text": "$5 > 10$"
         },
         {
           "id": "b",
@@ -26738,7 +26738,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -10 < -5."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-10 < -5$."
     },
     {
       "id": "integers-g10",
@@ -26762,11 +26762,11 @@
         },
         {
           "id": "d",
-          "text": "$7 < 12$"
+          "text": "$7 > 12$"
         }
       ],
       "answerId": "a",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -12 < -7."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-12 < -7$."
     },
     {
       "id": "integers-g11",
@@ -26790,11 +26790,11 @@
         },
         {
           "id": "d",
-          "text": "$6 < 10$"
+          "text": "$6 > 10$"
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -10 < -6."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-10 < -6$."
     },
     {
       "id": "integers-g12",
@@ -26814,7 +26814,7 @@
         },
         {
           "id": "c",
-          "text": "$6 < 9$"
+          "text": "$6 > 9$"
         },
         {
           "id": "d",
@@ -26822,7 +26822,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -9 < -6."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-9 < -6$."
     },
     {
       "id": "integers-g13",
@@ -26850,7 +26850,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -12 < -11."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-12 < -11$."
     },
     {
       "id": "integers-g14",
@@ -26878,7 +26878,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -11 < -2."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-11 < -2$."
     },
     {
       "id": "integers-g15",
@@ -26906,7 +26906,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -6 < -2."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-6 < -2$."
     },
     {
       "id": "integers-g16",
@@ -26918,7 +26918,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$2 < 5$"
+          "text": "$2 > 5$"
         },
         {
           "id": "b",
@@ -26934,7 +26934,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -5 < -2."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-5 < -2$."
     },
     {
       "id": "integers-g17",
@@ -26946,7 +26946,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$1 < 10$"
+          "text": "$1 > 10$"
         },
         {
           "id": "b",
@@ -26962,7 +26962,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -10 < -1."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-10 < -1$."
     },
     {
       "id": "integers-g18",
@@ -26990,7 +26990,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -5 < -3."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-5 < -3$."
     },
     {
       "id": "integers-g19",
@@ -27002,7 +27002,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$3 < 4$"
+          "text": "$3 > 4$"
         },
         {
           "id": "b",
@@ -27018,7 +27018,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -4 < -3."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-4 < -3$."
     },
     {
       "id": "integers-g20",
@@ -27034,7 +27034,7 @@
         },
         {
           "id": "b",
-          "text": "$4 < 7$"
+          "text": "$4 > 7$"
         },
         {
           "id": "c",
@@ -27046,7 +27046,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -7 < -4."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-7 < -4$."
     },
     {
       "id": "integers-g21",
@@ -27074,7 +27074,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -12 < -7."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-12 < -7$."
     },
     {
       "id": "integers-g22",
@@ -27098,11 +27098,11 @@
         },
         {
           "id": "d",
-          "text": "$7 < 10$"
+          "text": "$7 > 10$"
         }
       ],
       "answerId": "a",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -10 < -7."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-10 < -7$."
     },
     {
       "id": "integers-g23",
@@ -27130,7 +27130,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -8 < -4."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-8 < -4$."
     },
     {
       "id": "integers-g24",
@@ -27150,7 +27150,7 @@
         },
         {
           "id": "c",
-          "text": "$4 < 8$"
+          "text": "$4 > 8$"
         },
         {
           "id": "d",
@@ -27158,7 +27158,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -8 < -4."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-8 < -4$."
     },
     {
       "id": "integers-g25",
@@ -27186,7 +27186,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -12 < -8."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-12 < -8$."
     },
     {
       "id": "integers-g26",
@@ -27214,7 +27214,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -12 < -4."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-12 < -4$."
     },
     {
       "id": "integers-g27",
@@ -27234,7 +27234,7 @@
         },
         {
           "id": "c",
-          "text": "$3 < 6$"
+          "text": "$3 > 6$"
         },
         {
           "id": "d",
@@ -27242,7 +27242,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -6 < -3."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-6 < -3$."
     },
     {
       "id": "integers-g28",
@@ -27270,7 +27270,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -4 < -3."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-4 < -3$."
     },
     {
       "id": "integers-g29",
@@ -27298,7 +27298,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -8 < -2."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-8 < -2$."
     },
     {
       "id": "integers-g30",
@@ -27326,7 +27326,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -12 < -3."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-12 < -3$."
     },
     {
       "id": "integers-g31",
@@ -27354,7 +27354,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -11 < -7."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-11 < -7$."
     },
     {
       "id": "integers-g33",
@@ -27366,7 +27366,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$7 < 8$"
+          "text": "$7 > 8$"
         },
         {
           "id": "b",
@@ -27382,7 +27382,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -8 < -7."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-8 < -7$."
     },
     {
       "id": "integers-g34",
@@ -27410,7 +27410,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -8 < -1."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-8 < -1$."
     },
     {
       "id": "integers-g35",
@@ -27438,7 +27438,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -7 < -2."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-7 < -2$."
     },
     {
       "id": "integers-g36",
@@ -27450,7 +27450,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$3 < 9$"
+          "text": "$3 > 9$"
         },
         {
           "id": "b",
@@ -27466,7 +27466,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -9 < -3."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-9 < -3$."
     },
     {
       "id": "integers-g40",
@@ -27490,11 +27490,11 @@
         },
         {
           "id": "d",
-          "text": "$9 < 10$"
+          "text": "$9 > 10$"
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -10 < -9."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-10 < -9$."
     },
     {
       "id": "integers-g41",
@@ -27510,7 +27510,7 @@
         },
         {
           "id": "b",
-          "text": "$4 < 5$"
+          "text": "$4 > 5$"
         },
         {
           "id": "c",
@@ -27522,7 +27522,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -5 < -4."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-5 < -4$."
     },
     {
       "id": "integers-g42",
@@ -27534,7 +27534,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$8 < 11$"
+          "text": "$8 > 11$"
         },
         {
           "id": "b",
@@ -27550,7 +27550,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -11 < -8."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-11 < -8$."
     },
     {
       "id": "integers-g44",
@@ -27578,7 +27578,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -11 < -10."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-11 < -10$."
     },
     {
       "id": "integers-g45",
@@ -27606,7 +27606,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -9 < -5."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-9 < -5$."
     },
     {
       "id": "integers-g46",
@@ -27634,7 +27634,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -2 < -1."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-2 < -1$."
     },
     {
       "id": "integers-g49",
@@ -27662,7 +27662,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -12 < -2."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-12 < -2$."
     },
     {
       "id": "integers-g50",
@@ -27674,7 +27674,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$4 < 6$"
+          "text": "$4 > 6$"
         },
         {
           "id": "b",
@@ -27690,7 +27690,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -6 < -4."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-6 < -4$."
     },
     {
       "id": "integers-g52",
@@ -27718,7 +27718,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -10 < -2."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-10 < -2$."
     },
     {
       "id": "integers-g53",
@@ -27746,7 +27746,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -7 < -1."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-7 < -1$."
     },
     {
       "id": "integers-g54",
@@ -27770,11 +27770,11 @@
         },
         {
           "id": "d",
-          "text": "$2 < 7$"
+          "text": "$2 > 7$"
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -7 < -2."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-7 < -2$."
     },
     {
       "id": "integers-g55",
@@ -27786,7 +27786,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$1 < 4$"
+          "text": "$1 > 4$"
         },
         {
           "id": "b",
@@ -27802,7 +27802,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -4 < -1."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-4 < -1$."
     },
     {
       "id": "integers-g56",
@@ -27814,7 +27814,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$4 < 10$"
+          "text": "$4 > 10$"
         },
         {
           "id": "b",
@@ -27830,7 +27830,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -10 < -4."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-10 < -4$."
     },
     {
       "id": "integers-g57",
@@ -27850,7 +27850,7 @@
         },
         {
           "id": "c",
-          "text": "$4 < 9$"
+          "text": "$4 > 9$"
         },
         {
           "id": "d",
@@ -27858,7 +27858,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -9 < -4."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-9 < -4$."
     },
     {
       "id": "integers-g58",
@@ -27886,7 +27886,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -12 < -1."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-12 < -1$."
     },
     {
       "id": "integers-g59",
@@ -27902,7 +27902,7 @@
         },
         {
           "id": "b",
-          "text": "$2 < 3$"
+          "text": "$2 > 3$"
         },
         {
           "id": "c",
@@ -27914,7 +27914,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -3 < -2."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-3 < -2$."
     },
     {
       "id": "integers-g61",
@@ -27930,7 +27930,7 @@
         },
         {
           "id": "b",
-          "text": "$5 < 12$"
+          "text": "$5 > 12$"
         },
         {
           "id": "c",
@@ -27942,7 +27942,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -12 < -5."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-12 < -5$."
     },
     {
       "id": "integers-g62",
@@ -27958,7 +27958,7 @@
         },
         {
           "id": "b",
-          "text": "$1 < 7$"
+          "text": "$1 > 7$"
         },
         {
           "id": "c",
@@ -27970,7 +27970,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -7 < -1."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-7 < -1$."
     },
     {
       "id": "integers-g63",
@@ -27994,11 +27994,11 @@
         },
         {
           "id": "d",
-          "text": "$2 < 8$"
+          "text": "$2 > 8$"
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -8 < -2."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-8 < -2$."
     },
     {
       "id": "integers-g65",
@@ -28026,7 +28026,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -9 < -1."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-9 < -1$."
     },
     {
       "id": "integers-g68",
@@ -28054,7 +28054,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -7 < -4."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-7 < -4$."
     },
     {
       "id": "integers-g69",
@@ -28082,7 +28082,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -5 < -2."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-5 < -2$."
     },
     {
       "id": "integers-g70",
@@ -28110,7 +28110,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -10 < -1."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-10 < -1$."
     },
     {
       "id": "integers-g72",
@@ -28138,7 +28138,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -11 < -1."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-11 < -1$."
     },
     {
       "id": "integers-g74",
@@ -28166,7 +28166,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -4 < -2."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-4 < -2$."
     },
     {
       "id": "integers-g76",
@@ -28194,7 +28194,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -9 < -3."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-9 < -3$."
     },
     {
       "id": "integers-g77",
@@ -28222,7 +28222,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -10 < -6."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-10 < -6$."
     },
     {
       "id": "integers-g79",
@@ -28250,7 +28250,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -11 < -9."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-11 < -9$."
     },
     {
       "id": "integers-g80",
@@ -28278,7 +28278,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -9 < -2."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-9 < -2$."
     },
     {
       "id": "integers-g82",
@@ -28290,7 +28290,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$5 < 11$"
+          "text": "$5 > 11$"
         },
         {
           "id": "b",
@@ -28306,7 +28306,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -11 < -5."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-11 < -5$."
     },
     {
       "id": "integers-g83",
@@ -28334,7 +28334,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -10 < -3."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-10 < -3$."
     },
     {
       "id": "integers-g85",
@@ -28362,7 +28362,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -12 < -9."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-12 < -9$."
     },
     {
       "id": "integers-g86",
@@ -28374,7 +28374,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$9 < 11$"
+          "text": "$9 > 11$"
         },
         {
           "id": "b",
@@ -28390,7 +28390,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -11 < -9."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-11 < -9$."
     },
     {
       "id": "integers-g87",
@@ -28418,7 +28418,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -11 < -3."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-11 < -3$."
     },
     {
       "id": "integers-g94",
@@ -28446,7 +28446,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -3 < -1."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-3 < -1$."
     },
     {
       "id": "integers-g96",
@@ -28470,11 +28470,11 @@
         },
         {
           "id": "d",
-          "text": "$4 < 11$"
+          "text": "$4 > 11$"
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -11 < -4."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-11 < -4$."
     },
     {
       "id": "integers-g100",
@@ -28498,11 +28498,11 @@
         },
         {
           "id": "d",
-          "text": "$1 < 8$"
+          "text": "$1 > 8$"
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -8 < -1."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-8 < -1$."
     },
     {
       "id": "integers-g103",
@@ -28530,7 +28530,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -6 < -1."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-6 < -1$."
     },
     {
       "id": "integers-g104",
@@ -28558,7 +28558,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -10 < -5."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-10 < -5$."
     },
     {
       "id": "integers-g107",
@@ -28578,7 +28578,7 @@
         },
         {
           "id": "c",
-          "text": "$10 < 11$"
+          "text": "$10 > 11$"
         },
         {
           "id": "d",
@@ -28586,7 +28586,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -11 < -10."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-11 < -10$."
     },
     {
       "id": "integers-g112",
@@ -28614,7 +28614,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -12 < -6."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-12 < -6$."
     },
     {
       "id": "integers-g118",
@@ -28642,7 +28642,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -7 < -5."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-7 < -5$."
     },
     {
       "id": "integers-g119",
@@ -28666,11 +28666,11 @@
         },
         {
           "id": "d",
-          "text": "$1 < 9$"
+          "text": "$1 > 9$"
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -9 < -1."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-9 < -1$."
     },
     {
       "id": "integers-g121",
@@ -28690,7 +28690,7 @@
         },
         {
           "id": "c",
-          "text": "$5 < 6$"
+          "text": "$5 > 6$"
         },
         {
           "id": "d",
@@ -28698,7 +28698,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -6 < -5."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-6 < -5$."
     },
     {
       "id": "integers-g122",
@@ -28726,7 +28726,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -11 < -5."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-11 < -5$."
     },
     {
       "id": "integers-g123",
@@ -28742,7 +28742,7 @@
         },
         {
           "id": "b",
-          "text": "$6 < 11$"
+          "text": "$6 > 11$"
         },
         {
           "id": "c",
@@ -28754,7 +28754,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -11 < -6."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-11 < -6$."
     },
     {
       "id": "integers-g124",
@@ -28782,7 +28782,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -9 < -4."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-9 < -4$."
     },
     {
       "id": "integers-g125",
@@ -28798,7 +28798,7 @@
         },
         {
           "id": "b",
-          "text": "$7 < 9$"
+          "text": "$7 > 9$"
         },
         {
           "id": "c",
@@ -28810,7 +28810,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -9 < -7."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-9 < -7$."
     },
     {
       "id": "integers-g127",
@@ -28834,11 +28834,11 @@
         },
         {
           "id": "d",
-          "text": "$2 < 9$"
+          "text": "$2 > 9$"
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -9 < -2."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-9 < -2$."
     },
     {
       "id": "integers-g132",
@@ -28858,7 +28858,7 @@
         },
         {
           "id": "c",
-          "text": "$3 < 5$"
+          "text": "$3 > 5$"
         },
         {
           "id": "d",
@@ -28866,7 +28866,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -5 < -3."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-5 < -3$."
     },
     {
       "id": "integers-g141",
@@ -28890,11 +28890,11 @@
         },
         {
           "id": "d",
-          "text": "$3 < 8$"
+          "text": "$3 > 8$"
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -8 < -3."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-8 < -3$."
     },
     {
       "id": "add-subtract-integers-g1",
@@ -33762,7 +33762,7 @@
         },
         {
           "id": "d",
-          "text": "$1:1+1$"
+          "text": "$2:1$"
         }
       ],
       "answerId": "c",
@@ -33890,7 +33890,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$1:1+1$"
+          "text": "$2:1$"
         },
         {
           "id": "b",
@@ -34122,7 +34122,7 @@
         },
         {
           "id": "c",
-          "text": "$1:1+1$"
+          "text": "$2:1$"
         },
         {
           "id": "d",
@@ -34154,7 +34154,7 @@
         },
         {
           "id": "d",
-          "text": "$1:1+1$"
+          "text": "$2:1$"
         }
       ],
       "answerId": "c",
@@ -34514,7 +34514,7 @@
         },
         {
           "id": "c",
-          "text": "$1:1+1$"
+          "text": "$2:1$"
         },
         {
           "id": "d",
@@ -34826,7 +34826,7 @@
         },
         {
           "id": "d",
-          "text": "$1:1+1$"
+          "text": "$2:1$"
         }
       ],
       "answerId": "c",
@@ -35010,7 +35010,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$1:1+1$"
+          "text": "$2:1$"
         },
         {
           "id": "b",
@@ -35262,7 +35262,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$1:1+1$"
+          "text": "$2:1$"
         },
         {
           "id": "b",
@@ -35326,7 +35326,7 @@
         },
         {
           "id": "c",
-          "text": "$1:1+1$"
+          "text": "$2:1$"
         },
         {
           "id": "d",
@@ -35766,7 +35766,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$1:1+1$"
+          "text": "$2:1$"
         },
         {
           "id": "b",
@@ -35794,7 +35794,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$1:1+1$"
+          "text": "$2:1$"
         },
         {
           "id": "b",
@@ -40962,7 +40962,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$3^3$ means $3$ multiplied $3$ times, which equals $27$."
+      "explanation": "$3^3$ means $3$ factors of $3$, which equals $27$."
     },
     {
       "id": "exponents-roots-g2",
@@ -40990,7 +40990,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$4^4$ means $4$ multiplied $4$ times, which equals $256$."
+      "explanation": "$4^4$ means $4$ factors of $4$, which equals $256$."
     },
     {
       "id": "exponents-roots-g3",
@@ -41018,7 +41018,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$5^2$ means $5$ multiplied $2$ times, which equals $25$."
+      "explanation": "$5^2$ means $2$ factors of $5$, which equals $25$."
     },
     {
       "id": "exponents-roots-g4",
@@ -41046,7 +41046,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$6^3$ means $6$ multiplied $3$ times, which equals $216$."
+      "explanation": "$6^3$ means $3$ factors of $6$, which equals $216$."
     },
     {
       "id": "exponents-roots-g5",
@@ -41074,7 +41074,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$7^4$ means $7$ multiplied $4$ times, which equals $2401$."
+      "explanation": "$7^4$ means $4$ factors of $7$, which equals $2401$."
     },
     {
       "id": "exponents-roots-g6",
@@ -41102,7 +41102,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$8^2$ means $8$ multiplied $2$ times, which equals $64$."
+      "explanation": "$8^2$ means $2$ factors of $8$, which equals $64$."
     },
     {
       "id": "exponents-roots-g7",
@@ -41130,7 +41130,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$9^3$ means $9$ multiplied $3$ times, which equals $729$."
+      "explanation": "$9^3$ means $3$ factors of $9$, which equals $729$."
     },
     {
       "id": "exponents-roots-g8",
@@ -41158,7 +41158,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$10^4$ means $10$ multiplied $4$ times, which equals $10000$."
+      "explanation": "$10^4$ means $4$ factors of $10$, which equals $10000$."
     },
     {
       "id": "exponents-roots-g9",
@@ -41186,7 +41186,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$11^2$ means $11$ multiplied $2$ times, which equals $121$."
+      "explanation": "$11^2$ means $2$ factors of $11$, which equals $121$."
     },
     {
       "id": "exponents-roots-g10",
@@ -41214,7 +41214,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$12^3$ means $12$ multiplied $3$ times, which equals $1728$."
+      "explanation": "$12^3$ means $3$ factors of $12$, which equals $1728$."
     },
     {
       "id": "exponents-roots-g11",
@@ -41242,7 +41242,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$13^4$ means $13$ multiplied $4$ times, which equals $28561$."
+      "explanation": "$13^4$ means $4$ factors of $13$, which equals $28561$."
     },
     {
       "id": "exponents-roots-g12",
@@ -41270,7 +41270,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$14^2$ means $14$ multiplied $2$ times, which equals $196$."
+      "explanation": "$14^2$ means $2$ factors of $14$, which equals $196$."
     },
     {
       "id": "exponents-roots-g13",
@@ -41298,7 +41298,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$15^3$ means $15$ multiplied $3$ times, which equals $3375$."
+      "explanation": "$15^3$ means $3$ factors of $15$, which equals $3375$."
     },
     {
       "id": "exponents-roots-g14",
@@ -41326,7 +41326,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "$16^4$ means $16$ multiplied $4$ times, which equals $65536$."
+      "explanation": "$16^4$ means $4$ factors of $16$, which equals $65536$."
     },
     {
       "id": "exponents-roots-g15",
@@ -41354,7 +41354,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "$17^2$ means $17$ multiplied $2$ times, which equals $289$."
+      "explanation": "$17^2$ means $2$ factors of $17$, which equals $289$."
     },
     {
       "id": "exponents-roots-g16",
@@ -41382,7 +41382,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$18^3$ means $18$ multiplied $3$ times, which equals $5832$."
+      "explanation": "$18^3$ means $3$ factors of $18$, which equals $5832$."
     },
     {
       "id": "exponents-roots-g17",
@@ -41410,7 +41410,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$19^4$ means $19$ multiplied $4$ times, which equals $130321$."
+      "explanation": "$19^4$ means $4$ factors of $19$, which equals $130321$."
     },
     {
       "id": "exponents-roots-g18",
@@ -41438,7 +41438,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$20^2$ means $20$ multiplied $2$ times, which equals $400$."
+      "explanation": "$20^2$ means $2$ factors of $20$, which equals $400$."
     },
     {
       "id": "exponents-roots-g19",
@@ -41466,7 +41466,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$21^3$ means $21$ multiplied $3$ times, which equals $9261$."
+      "explanation": "$21^3$ means $3$ factors of $21$, which equals $9261$."
     },
     {
       "id": "exponents-roots-g20",
@@ -41494,7 +41494,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "$22^4$ means $22$ multiplied $4$ times, which equals $234256$."
+      "explanation": "$22^4$ means $4$ factors of $22$, which equals $234256$."
     },
     {
       "id": "exponents-roots-g21",
@@ -41522,7 +41522,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$23^2$ means $23$ multiplied $2$ times, which equals $529$."
+      "explanation": "$23^2$ means $2$ factors of $23$, which equals $529$."
     },
     {
       "id": "exponents-roots-g22",
@@ -41550,7 +41550,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$24^3$ means $24$ multiplied $3$ times, which equals $13824$."
+      "explanation": "$24^3$ means $3$ factors of $24$, which equals $13824$."
     },
     {
       "id": "exponents-roots-g23",
@@ -41578,7 +41578,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$25^4$ means $25$ multiplied $4$ times, which equals $390625$."
+      "explanation": "$25^4$ means $4$ factors of $25$, which equals $390625$."
     },
     {
       "id": "exponents-roots-g24",
@@ -41606,7 +41606,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$26^2$ means $26$ multiplied $2$ times, which equals $676$."
+      "explanation": "$26^2$ means $2$ factors of $26$, which equals $676$."
     },
     {
       "id": "exponents-roots-g25",
@@ -41634,7 +41634,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "$27^3$ means $27$ multiplied $3$ times, which equals $19683$."
+      "explanation": "$27^3$ means $3$ factors of $27$, which equals $19683$."
     },
     {
       "id": "exponents-roots-g26",
@@ -41662,7 +41662,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$28^4$ means $28$ multiplied $4$ times, which equals $614656$."
+      "explanation": "$28^4$ means $4$ factors of $28$, which equals $614656$."
     },
     {
       "id": "exponents-roots-g27",
@@ -41690,7 +41690,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$29^2$ means $29$ multiplied $2$ times, which equals $841$."
+      "explanation": "$29^2$ means $2$ factors of $29$, which equals $841$."
     },
     {
       "id": "exponents-roots-g28",
@@ -41718,7 +41718,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$30^3$ means $30$ multiplied $3$ times, which equals $27000$."
+      "explanation": "$30^3$ means $3$ factors of $30$, which equals $27000$."
     },
     {
       "id": "exponents-roots-g29",
@@ -41746,7 +41746,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$31^4$ means $31$ multiplied $4$ times, which equals $923521$."
+      "explanation": "$31^4$ means $4$ factors of $31$, which equals $923521$."
     },
     {
       "id": "exponents-roots-g30",
@@ -41774,7 +41774,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$32^2$ means $32$ multiplied $2$ times, which equals $1024$."
+      "explanation": "$32^2$ means $2$ factors of $32$, which equals $1024$."
     },
     {
       "id": "exponents-roots-g31",
@@ -41802,7 +41802,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "$33^3$ means $33$ multiplied $3$ times, which equals $35937$."
+      "explanation": "$33^3$ means $3$ factors of $33$, which equals $35937$."
     },
     {
       "id": "exponents-roots-g32",
@@ -41830,7 +41830,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$34^4$ means $34$ multiplied $4$ times, which equals $1336336$."
+      "explanation": "$34^4$ means $4$ factors of $34$, which equals $1336336$."
     },
     {
       "id": "exponents-roots-g33",
@@ -41858,7 +41858,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$35^2$ means $35$ multiplied $2$ times, which equals $1225$."
+      "explanation": "$35^2$ means $2$ factors of $35$, which equals $1225$."
     },
     {
       "id": "exponents-roots-g34",
@@ -41886,7 +41886,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "$36^3$ means $36$ multiplied $3$ times, which equals $46656$."
+      "explanation": "$36^3$ means $3$ factors of $36$, which equals $46656$."
     },
     {
       "id": "exponents-roots-g35",
@@ -41914,7 +41914,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$37^4$ means $37$ multiplied $4$ times, which equals $1874161$."
+      "explanation": "$37^4$ means $4$ factors of $37$, which equals $1874161$."
     },
     {
       "id": "exponents-roots-g36",
@@ -41942,7 +41942,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "$38^2$ means $38$ multiplied $2$ times, which equals $1444$."
+      "explanation": "$38^2$ means $2$ factors of $38$, which equals $1444$."
     },
     {
       "id": "exponents-roots-g37",
@@ -41970,7 +41970,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$39^3$ means $39$ multiplied $3$ times, which equals $59319$."
+      "explanation": "$39^3$ means $3$ factors of $39$, which equals $59319$."
     },
     {
       "id": "exponents-roots-g38",
@@ -41998,7 +41998,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "$40^4$ means $40$ multiplied $4$ times, which equals $2560000$."
+      "explanation": "$40^4$ means $4$ factors of $40$, which equals $2560000$."
     },
     {
       "id": "exponents-roots-g39",
@@ -42026,7 +42026,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$41^2$ means $41$ multiplied $2$ times, which equals $1681$."
+      "explanation": "$41^2$ means $2$ factors of $41$, which equals $1681$."
     },
     {
       "id": "exponents-roots-g40",
@@ -42054,7 +42054,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$42^3$ means $42$ multiplied $3$ times, which equals $74088$."
+      "explanation": "$42^3$ means $3$ factors of $42$, which equals $74088$."
     },
     {
       "id": "exponents-roots-g41",
@@ -42082,7 +42082,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "$43^4$ means $43$ multiplied $4$ times, which equals $3418801$."
+      "explanation": "$43^4$ means $4$ factors of $43$, which equals $3418801$."
     },
     {
       "id": "exponents-roots-g42",
@@ -42110,7 +42110,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$44^2$ means $44$ multiplied $2$ times, which equals $1936$."
+      "explanation": "$44^2$ means $2$ factors of $44$, which equals $1936$."
     },
     {
       "id": "exponents-roots-g43",
@@ -42138,7 +42138,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$45^3$ means $45$ multiplied $3$ times, which equals $91125$."
+      "explanation": "$45^3$ means $3$ factors of $45$, which equals $91125$."
     },
     {
       "id": "exponents-roots-g44",
@@ -42166,7 +42166,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$46^4$ means $46$ multiplied $4$ times, which equals $4477456$."
+      "explanation": "$46^4$ means $4$ factors of $46$, which equals $4477456$."
     },
     {
       "id": "exponents-roots-g45",
@@ -42194,7 +42194,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "$47^2$ means $47$ multiplied $2$ times, which equals $2209$."
+      "explanation": "$47^2$ means $2$ factors of $47$, which equals $2209$."
     },
     {
       "id": "exponents-roots-g46",
@@ -42222,7 +42222,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "$48^3$ means $48$ multiplied $3$ times, which equals $110592$."
+      "explanation": "$48^3$ means $3$ factors of $48$, which equals $110592$."
     },
     {
       "id": "exponents-roots-g47",
@@ -42250,7 +42250,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$49^4$ means $49$ multiplied $4$ times, which equals $5764801$."
+      "explanation": "$49^4$ means $4$ factors of $49$, which equals $5764801$."
     },
     {
       "id": "exponents-roots-g48",
@@ -42278,7 +42278,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$50^2$ means $50$ multiplied $2$ times, which equals $2500$."
+      "explanation": "$50^2$ means $2$ factors of $50$, which equals $2500$."
     },
     {
       "id": "exponents-roots-g49",
@@ -42306,7 +42306,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$51^3$ means $51$ multiplied $3$ times, which equals $132651$."
+      "explanation": "$51^3$ means $3$ factors of $51$, which equals $132651$."
     },
     {
       "id": "exponents-roots-g50",
@@ -42334,7 +42334,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$52^4$ means $52$ multiplied $4$ times, which equals $7311616$."
+      "explanation": "$52^4$ means $4$ factors of $52$, which equals $7311616$."
     },
     {
       "id": "exponents-roots-g51",
@@ -42362,7 +42362,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$53^2$ means $53$ multiplied $2$ times, which equals $2809$."
+      "explanation": "$53^2$ means $2$ factors of $53$, which equals $2809$."
     },
     {
       "id": "exponents-roots-g52",
@@ -42390,7 +42390,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$54^3$ means $54$ multiplied $3$ times, which equals $157464$."
+      "explanation": "$54^3$ means $3$ factors of $54$, which equals $157464$."
     },
     {
       "id": "exponents-roots-g53",
@@ -42418,7 +42418,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$55^4$ means $55$ multiplied $4$ times, which equals $9150625$."
+      "explanation": "$55^4$ means $4$ factors of $55$, which equals $9150625$."
     },
     {
       "id": "exponents-roots-g54",
@@ -42446,7 +42446,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$56^2$ means $56$ multiplied $2$ times, which equals $3136$."
+      "explanation": "$56^2$ means $2$ factors of $56$, which equals $3136$."
     },
     {
       "id": "exponents-roots-g55",
@@ -42474,7 +42474,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "$57^3$ means $57$ multiplied $3$ times, which equals $185193$."
+      "explanation": "$57^3$ means $3$ factors of $57$, which equals $185193$."
     },
     {
       "id": "exponents-roots-g56",
@@ -42502,7 +42502,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$58^4$ means $58$ multiplied $4$ times, which equals $11316496$."
+      "explanation": "$58^4$ means $4$ factors of $58$, which equals $11316496$."
     },
     {
       "id": "exponents-roots-g57",
@@ -42530,7 +42530,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "$59^2$ means $59$ multiplied $2$ times, which equals $3481$."
+      "explanation": "$59^2$ means $2$ factors of $59$, which equals $3481$."
     },
     {
       "id": "exponents-roots-g58",
@@ -42558,7 +42558,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$60^3$ means $60$ multiplied $3$ times, which equals $216000$."
+      "explanation": "$60^3$ means $3$ factors of $60$, which equals $216000$."
     },
     {
       "id": "exponents-roots-g59",
@@ -42586,7 +42586,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$61^4$ means $61$ multiplied $4$ times, which equals $13845841$."
+      "explanation": "$61^4$ means $4$ factors of $61$, which equals $13845841$."
     },
     {
       "id": "exponents-roots-g60",
@@ -42614,7 +42614,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$62^2$ means $62$ multiplied $2$ times, which equals $3844$."
+      "explanation": "$62^2$ means $2$ factors of $62$, which equals $3844$."
     },
     {
       "id": "exponents-roots-g61",
@@ -42642,7 +42642,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "$63^3$ means $63$ multiplied $3$ times, which equals $250047$."
+      "explanation": "$63^3$ means $3$ factors of $63$, which equals $250047$."
     },
     {
       "id": "exponents-roots-g62",
@@ -42670,7 +42670,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$64^4$ means $64$ multiplied $4$ times, which equals $16777216$."
+      "explanation": "$64^4$ means $4$ factors of $64$, which equals $16777216$."
     },
     {
       "id": "exponents-roots-g63",
@@ -42698,7 +42698,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$65^2$ means $65$ multiplied $2$ times, which equals $4225$."
+      "explanation": "$65^2$ means $2$ factors of $65$, which equals $4225$."
     },
     {
       "id": "exponents-roots-g64",
@@ -42726,7 +42726,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$66^3$ means $66$ multiplied $3$ times, which equals $287496$."
+      "explanation": "$66^3$ means $3$ factors of $66$, which equals $287496$."
     },
     {
       "id": "exponents-roots-g65",
@@ -42754,7 +42754,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$67^4$ means $67$ multiplied $4$ times, which equals $20151121$."
+      "explanation": "$67^4$ means $4$ factors of $67$, which equals $20151121$."
     },
     {
       "id": "exponents-roots-g66",
@@ -42782,7 +42782,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$68^2$ means $68$ multiplied $2$ times, which equals $4624$."
+      "explanation": "$68^2$ means $2$ factors of $68$, which equals $4624$."
     },
     {
       "id": "exponents-roots-g67",
@@ -42810,7 +42810,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$69^3$ means $69$ multiplied $3$ times, which equals $328509$."
+      "explanation": "$69^3$ means $3$ factors of $69$, which equals $328509$."
     },
     {
       "id": "exponents-roots-g68",
@@ -42838,7 +42838,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$70^4$ means $70$ multiplied $4$ times, which equals $24010000$."
+      "explanation": "$70^4$ means $4$ factors of $70$, which equals $24010000$."
     },
     {
       "id": "exponents-roots-g69",
@@ -42866,7 +42866,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$71^2$ means $71$ multiplied $2$ times, which equals $5041$."
+      "explanation": "$71^2$ means $2$ factors of $71$, which equals $5041$."
     },
     {
       "id": "exponents-roots-g70",
@@ -42894,7 +42894,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "$72^3$ means $72$ multiplied $3$ times, which equals $373248$."
+      "explanation": "$72^3$ means $3$ factors of $72$, which equals $373248$."
     },
     {
       "id": "exponents-roots-g71",
@@ -42922,7 +42922,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "$73^4$ means $73$ multiplied $4$ times, which equals $28398241$."
+      "explanation": "$73^4$ means $4$ factors of $73$, which equals $28398241$."
     },
     {
       "id": "exponents-roots-g72",
@@ -42950,7 +42950,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$74^2$ means $74$ multiplied $2$ times, which equals $5476$."
+      "explanation": "$74^2$ means $2$ factors of $74$, which equals $5476$."
     },
     {
       "id": "exponents-roots-g73",
@@ -42978,7 +42978,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$75^3$ means $75$ multiplied $3$ times, which equals $421875$."
+      "explanation": "$75^3$ means $3$ factors of $75$, which equals $421875$."
     },
     {
       "id": "exponents-roots-g74",
@@ -43006,7 +43006,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "$76^4$ means $76$ multiplied $4$ times, which equals $33362176$."
+      "explanation": "$76^4$ means $4$ factors of $76$, which equals $33362176$."
     },
     {
       "id": "exponents-roots-g75",
@@ -43034,7 +43034,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$77^2$ means $77$ multiplied $2$ times, which equals $5929$."
+      "explanation": "$77^2$ means $2$ factors of $77$, which equals $5929$."
     },
     {
       "id": "exponents-roots-g76",
@@ -43062,7 +43062,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$78^3$ means $78$ multiplied $3$ times, which equals $474552$."
+      "explanation": "$78^3$ means $3$ factors of $78$, which equals $474552$."
     },
     {
       "id": "exponents-roots-g77",
@@ -43090,7 +43090,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$79^4$ means $79$ multiplied $4$ times, which equals $38950081$."
+      "explanation": "$79^4$ means $4$ factors of $79$, which equals $38950081$."
     },
     {
       "id": "exponents-roots-g78",
@@ -43118,7 +43118,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "$80^2$ means $80$ multiplied $2$ times, which equals $6400$."
+      "explanation": "$80^2$ means $2$ factors of $80$, which equals $6400$."
     },
     {
       "id": "exponents-roots-g79",
@@ -43146,7 +43146,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$81^3$ means $81$ multiplied $3$ times, which equals $531441$."
+      "explanation": "$81^3$ means $3$ factors of $81$, which equals $531441$."
     },
     {
       "id": "exponents-roots-g80",
@@ -43174,7 +43174,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$82^4$ means $82$ multiplied $4$ times, which equals $45212176$."
+      "explanation": "$82^4$ means $4$ factors of $82$, which equals $45212176$."
     },
     {
       "id": "exponents-roots-g81",
@@ -43202,7 +43202,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$83^2$ means $83$ multiplied $2$ times, which equals $6889$."
+      "explanation": "$83^2$ means $2$ factors of $83$, which equals $6889$."
     },
     {
       "id": "exponents-roots-g82",
@@ -43230,7 +43230,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$84^3$ means $84$ multiplied $3$ times, which equals $592704$."
+      "explanation": "$84^3$ means $3$ factors of $84$, which equals $592704$."
     },
     {
       "id": "exponents-roots-g83",
@@ -43258,7 +43258,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$85^4$ means $85$ multiplied $4$ times, which equals $52200625$."
+      "explanation": "$85^4$ means $4$ factors of $85$, which equals $52200625$."
     },
     {
       "id": "exponents-roots-g84",
@@ -43286,7 +43286,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$86^2$ means $86$ multiplied $2$ times, which equals $7396$."
+      "explanation": "$86^2$ means $2$ factors of $86$, which equals $7396$."
     },
     {
       "id": "exponents-roots-g85",
@@ -43314,7 +43314,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$87^3$ means $87$ multiplied $3$ times, which equals $658503$."
+      "explanation": "$87^3$ means $3$ factors of $87$, which equals $658503$."
     },
     {
       "id": "exponents-roots-g86",
@@ -43342,7 +43342,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$88^4$ means $88$ multiplied $4$ times, which equals $59969536$."
+      "explanation": "$88^4$ means $4$ factors of $88$, which equals $59969536$."
     },
     {
       "id": "scientific-notation-g1",
@@ -44670,7 +44670,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$2 \\times 10^10$"
+          "text": "$2 \\times 10^{10}$"
         },
         {
           "id": "b",
@@ -44706,7 +44706,7 @@
         },
         {
           "id": "c",
-          "text": "$3 \\times 10^10$"
+          "text": "$3 \\times 10^{10}$"
         },
         {
           "id": "d",
@@ -44734,7 +44734,7 @@
         },
         {
           "id": "c",
-          "text": "$4 \\times 10^10$"
+          "text": "$4 \\times 10^{10}$"
         },
         {
           "id": "d",
@@ -44758,7 +44758,7 @@
         },
         {
           "id": "b",
-          "text": "$5 \\times 10^10$"
+          "text": "$5 \\times 10^{10}$"
         },
         {
           "id": "c",
@@ -44782,7 +44782,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$6 \\times 10^10$"
+          "text": "$6 \\times 10^{10}$"
         },
         {
           "id": "b",
@@ -44814,7 +44814,7 @@
         },
         {
           "id": "b",
-          "text": "$7 \\times 10^10$"
+          "text": "$7 \\times 10^{10}$"
         },
         {
           "id": "c",
@@ -44846,7 +44846,7 @@
         },
         {
           "id": "c",
-          "text": "$8 \\times 10^10$"
+          "text": "$8 \\times 10^{10}$"
         },
         {
           "id": "d",
@@ -44878,7 +44878,7 @@
         },
         {
           "id": "d",
-          "text": "$9 \\times 10^10$"
+          "text": "$9 \\times 10^{10}$"
         }
       ],
       "answerId": "a",
@@ -44894,11 +44894,11 @@
       "choices": [
         {
           "id": "a",
-          "text": "$2 \\times 10^10$"
+          "text": "$2 \\times 10^{10}$"
         },
         {
           "id": "b",
-          "text": "$2 \\times 10^11$"
+          "text": "$2 \\times 10^{11}$"
         },
         {
           "id": "c",
@@ -44906,11 +44906,11 @@
         },
         {
           "id": "d",
-          "text": "$20 \\times 10^10$"
+          "text": "$20 \\times 10^{10}$"
         }
       ],
       "answerId": "a",
-      "explanation": "$20,000,000,000 = 2 \\times 10^10$."
+      "explanation": "$20,000,000,000 = 2 \\times 10^{10}$."
     },
     {
       "id": "scientific-notation-g57",
@@ -44922,15 +44922,15 @@
       "choices": [
         {
           "id": "a",
-          "text": "$3 \\times 10^11$"
+          "text": "$3 \\times 10^{11}$"
         },
         {
           "id": "b",
-          "text": "$3 \\times 10^10$"
+          "text": "$3 \\times 10^{10}$"
         },
         {
           "id": "c",
-          "text": "$30 \\times 10^10$"
+          "text": "$30 \\times 10^{10}$"
         },
         {
           "id": "d",
@@ -44938,7 +44938,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$30,000,000,000 = 3 \\times 10^10$."
+      "explanation": "$30,000,000,000 = 3 \\times 10^{10}$."
     },
     {
       "id": "scientific-notation-g58",
@@ -44954,19 +44954,19 @@
         },
         {
           "id": "b",
-          "text": "$4 \\times 10^10$"
+          "text": "$4 \\times 10^{10}$"
         },
         {
           "id": "c",
-          "text": "$40 \\times 10^10$"
+          "text": "$40 \\times 10^{10}$"
         },
         {
           "id": "d",
-          "text": "$4 \\times 10^11$"
+          "text": "$4 \\times 10^{11}$"
         }
       ],
       "answerId": "b",
-      "explanation": "$40,000,000,000 = 4 \\times 10^10$."
+      "explanation": "$40,000,000,000 = 4 \\times 10^{10}$."
     },
     {
       "id": "scientific-notation-g59",
@@ -44978,11 +44978,11 @@
       "choices": [
         {
           "id": "a",
-          "text": "$5 \\times 10^11$"
+          "text": "$5 \\times 10^{11}$"
         },
         {
           "id": "b",
-          "text": "$50 \\times 10^10$"
+          "text": "$50 \\times 10^{10}$"
         },
         {
           "id": "c",
@@ -44990,11 +44990,11 @@
         },
         {
           "id": "d",
-          "text": "$5 \\times 10^10$"
+          "text": "$5 \\times 10^{10}$"
         }
       ],
       "answerId": "d",
-      "explanation": "$50,000,000,000 = 5 \\times 10^10$."
+      "explanation": "$50,000,000,000 = 5 \\times 10^{10}$."
     },
     {
       "id": "scientific-notation-g60",
@@ -45006,11 +45006,11 @@
       "choices": [
         {
           "id": "a",
-          "text": "$6 \\times 10^11$"
+          "text": "$6 \\times 10^{11}$"
         },
         {
           "id": "b",
-          "text": "$60 \\times 10^10$"
+          "text": "$60 \\times 10^{10}$"
         },
         {
           "id": "c",
@@ -45018,11 +45018,11 @@
         },
         {
           "id": "d",
-          "text": "$6 \\times 10^10$"
+          "text": "$6 \\times 10^{10}$"
         }
       ],
       "answerId": "d",
-      "explanation": "$60,000,000,000 = 6 \\times 10^10$."
+      "explanation": "$60,000,000,000 = 6 \\times 10^{10}$."
     },
     {
       "id": "scientific-notation-g61",
@@ -45034,7 +45034,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$70 \\times 10^10$"
+          "text": "$70 \\times 10^{10}$"
         },
         {
           "id": "b",
@@ -45042,15 +45042,15 @@
         },
         {
           "id": "c",
-          "text": "$7 \\times 10^10$"
+          "text": "$7 \\times 10^{10}$"
         },
         {
           "id": "d",
-          "text": "$7 \\times 10^11$"
+          "text": "$7 \\times 10^{11}$"
         }
       ],
       "answerId": "c",
-      "explanation": "$70,000,000,000 = 7 \\times 10^10$."
+      "explanation": "$70,000,000,000 = 7 \\times 10^{10}$."
     },
     {
       "id": "scientific-notation-g62",
@@ -45066,19 +45066,19 @@
         },
         {
           "id": "b",
-          "text": "$80 \\times 10^10$"
+          "text": "$80 \\times 10^{10}$"
         },
         {
           "id": "c",
-          "text": "$8 \\times 10^10$"
+          "text": "$8 \\times 10^{10}$"
         },
         {
           "id": "d",
-          "text": "$8 \\times 10^11$"
+          "text": "$8 \\times 10^{11}$"
         }
       ],
       "answerId": "c",
-      "explanation": "$80,000,000,000 = 8 \\times 10^10$."
+      "explanation": "$80,000,000,000 = 8 \\times 10^{10}$."
     },
     {
       "id": "scientific-notation-g63",
@@ -45090,11 +45090,11 @@
       "choices": [
         {
           "id": "a",
-          "text": "$9 \\times 10^11$"
+          "text": "$9 \\times 10^{11}$"
         },
         {
           "id": "b",
-          "text": "$9 \\times 10^10$"
+          "text": "$9 \\times 10^{10}$"
         },
         {
           "id": "c",
@@ -45102,11 +45102,11 @@
         },
         {
           "id": "d",
-          "text": "$90 \\times 10^10$"
+          "text": "$90 \\times 10^{10}$"
         }
       ],
       "answerId": "b",
-      "explanation": "$90,000,000,000 = 9 \\times 10^10$."
+      "explanation": "$90,000,000,000 = 9 \\times 10^{10}$."
     },
     {
       "id": "scientific-notation-g64",
@@ -45118,23 +45118,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$2 \\times 10^11$"
+          "text": "$2 \\times 10^{11}$"
         },
         {
           "id": "b",
-          "text": "$20 \\times 10^11$"
+          "text": "$20 \\times 10^{11}$"
         },
         {
           "id": "c",
-          "text": "$2 \\times 10^12$"
+          "text": "$2 \\times 10^{12}$"
         },
         {
           "id": "d",
-          "text": "$2 \\times 10^10$"
+          "text": "$2 \\times 10^{10}$"
         }
       ],
       "answerId": "a",
-      "explanation": "$200,000,000,000 = 2 \\times 10^11$."
+      "explanation": "$200,000,000,000 = 2 \\times 10^{11}$."
     },
     {
       "id": "scientific-notation-g65",
@@ -45146,23 +45146,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$3 \\times 10^12$"
+          "text": "$3 \\times 10^{12}$"
         },
         {
           "id": "b",
-          "text": "$30 \\times 10^11$"
+          "text": "$30 \\times 10^{11}$"
         },
         {
           "id": "c",
-          "text": "$3 \\times 10^10$"
+          "text": "$3 \\times 10^{10}$"
         },
         {
           "id": "d",
-          "text": "$3 \\times 10^11$"
+          "text": "$3 \\times 10^{11}$"
         }
       ],
       "answerId": "d",
-      "explanation": "$300,000,000,000 = 3 \\times 10^11$."
+      "explanation": "$300,000,000,000 = 3 \\times 10^{11}$."
     },
     {
       "id": "scientific-notation-g66",
@@ -45174,23 +45174,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$4 \\times 10^12$"
+          "text": "$4 \\times 10^{12}$"
         },
         {
           "id": "b",
-          "text": "$40 \\times 10^11$"
+          "text": "$40 \\times 10^{11}$"
         },
         {
           "id": "c",
-          "text": "$4 \\times 10^10$"
+          "text": "$4 \\times 10^{10}$"
         },
         {
           "id": "d",
-          "text": "$4 \\times 10^11$"
+          "text": "$4 \\times 10^{11}$"
         }
       ],
       "answerId": "d",
-      "explanation": "$400,000,000,000 = 4 \\times 10^11$."
+      "explanation": "$400,000,000,000 = 4 \\times 10^{11}$."
     },
     {
       "id": "scientific-notation-g67",
@@ -45202,23 +45202,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$5 \\times 10^11$"
+          "text": "$5 \\times 10^{11}$"
         },
         {
           "id": "b",
-          "text": "$5 \\times 10^12$"
+          "text": "$5 \\times 10^{12}$"
         },
         {
           "id": "c",
-          "text": "$50 \\times 10^11$"
+          "text": "$50 \\times 10^{11}$"
         },
         {
           "id": "d",
-          "text": "$5 \\times 10^10$"
+          "text": "$5 \\times 10^{10}$"
         }
       ],
       "answerId": "a",
-      "explanation": "$500,000,000,000 = 5 \\times 10^11$."
+      "explanation": "$500,000,000,000 = 5 \\times 10^{11}$."
     },
     {
       "id": "scientific-notation-g68",
@@ -45230,23 +45230,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$6 \\times 10^10$"
+          "text": "$6 \\times 10^{10}$"
         },
         {
           "id": "b",
-          "text": "$6 \\times 10^11$"
+          "text": "$6 \\times 10^{11}$"
         },
         {
           "id": "c",
-          "text": "$6 \\times 10^12$"
+          "text": "$6 \\times 10^{12}$"
         },
         {
           "id": "d",
-          "text": "$60 \\times 10^11$"
+          "text": "$60 \\times 10^{11}$"
         }
       ],
       "answerId": "b",
-      "explanation": "$600,000,000,000 = 6 \\times 10^11$."
+      "explanation": "$600,000,000,000 = 6 \\times 10^{11}$."
     },
     {
       "id": "scientific-notation-g69",
@@ -45258,23 +45258,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$7 \\times 10^10$"
+          "text": "$7 \\times 10^{10}$"
         },
         {
           "id": "b",
-          "text": "$7 \\times 10^11$"
+          "text": "$7 \\times 10^{11}$"
         },
         {
           "id": "c",
-          "text": "$7 \\times 10^12$"
+          "text": "$7 \\times 10^{12}$"
         },
         {
           "id": "d",
-          "text": "$70 \\times 10^11$"
+          "text": "$70 \\times 10^{11}$"
         }
       ],
       "answerId": "b",
-      "explanation": "$700,000,000,000 = 7 \\times 10^11$."
+      "explanation": "$700,000,000,000 = 7 \\times 10^{11}$."
     },
     {
       "id": "scientific-notation-g70",
@@ -45286,23 +45286,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$8 \\times 10^11$"
+          "text": "$8 \\times 10^{11}$"
         },
         {
           "id": "b",
-          "text": "$8 \\times 10^10$"
+          "text": "$8 \\times 10^{10}$"
         },
         {
           "id": "c",
-          "text": "$80 \\times 10^11$"
+          "text": "$80 \\times 10^{11}$"
         },
         {
           "id": "d",
-          "text": "$8 \\times 10^12$"
+          "text": "$8 \\times 10^{12}$"
         }
       ],
       "answerId": "a",
-      "explanation": "$800,000,000,000 = 8 \\times 10^11$."
+      "explanation": "$800,000,000,000 = 8 \\times 10^{11}$."
     },
     {
       "id": "scientific-notation-g71",
@@ -45314,23 +45314,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$9 \\times 10^12$"
+          "text": "$9 \\times 10^{12}$"
         },
         {
           "id": "b",
-          "text": "$9 \\times 10^11$"
+          "text": "$9 \\times 10^{11}$"
         },
         {
           "id": "c",
-          "text": "$9 \\times 10^10$"
+          "text": "$9 \\times 10^{10}$"
         },
         {
           "id": "d",
-          "text": "$90 \\times 10^11$"
+          "text": "$90 \\times 10^{11}$"
         }
       ],
       "answerId": "b",
-      "explanation": "$900,000,000,000 = 9 \\times 10^11$."
+      "explanation": "$900,000,000,000 = 9 \\times 10^{11}$."
     },
     {
       "id": "scientific-notation-g72",
@@ -45342,23 +45342,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$2 \\times 10^11$"
+          "text": "$2 \\times 10^{11}$"
         },
         {
           "id": "b",
-          "text": "$2 \\times 10^12$"
+          "text": "$2 \\times 10^{12}$"
         },
         {
           "id": "c",
-          "text": "$2 \\times 10^13$"
+          "text": "$2 \\times 10^{13}$"
         },
         {
           "id": "d",
-          "text": "$20 \\times 10^12$"
+          "text": "$20 \\times 10^{12}$"
         }
       ],
       "answerId": "b",
-      "explanation": "$2,000,000,000,000 = 2 \\times 10^12$."
+      "explanation": "$2,000,000,000,000 = 2 \\times 10^{12}$."
     },
     {
       "id": "scientific-notation-g73",
@@ -45370,23 +45370,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$3 \\times 10^13$"
+          "text": "$3 \\times 10^{13}$"
         },
         {
           "id": "b",
-          "text": "$30 \\times 10^12$"
+          "text": "$30 \\times 10^{12}$"
         },
         {
           "id": "c",
-          "text": "$3 \\times 10^11$"
+          "text": "$3 \\times 10^{11}$"
         },
         {
           "id": "d",
-          "text": "$3 \\times 10^12$"
+          "text": "$3 \\times 10^{12}$"
         }
       ],
       "answerId": "d",
-      "explanation": "$3,000,000,000,000 = 3 \\times 10^12$."
+      "explanation": "$3,000,000,000,000 = 3 \\times 10^{12}$."
     },
     {
       "id": "scientific-notation-g74",
@@ -45398,23 +45398,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$4 \\times 10^11$"
+          "text": "$4 \\times 10^{11}$"
         },
         {
           "id": "b",
-          "text": "$40 \\times 10^12$"
+          "text": "$40 \\times 10^{12}$"
         },
         {
           "id": "c",
-          "text": "$4 \\times 10^13$"
+          "text": "$4 \\times 10^{13}$"
         },
         {
           "id": "d",
-          "text": "$4 \\times 10^12$"
+          "text": "$4 \\times 10^{12}$"
         }
       ],
       "answerId": "d",
-      "explanation": "$4,000,000,000,000 = 4 \\times 10^12$."
+      "explanation": "$4,000,000,000,000 = 4 \\times 10^{12}$."
     },
     {
       "id": "scientific-notation-g75",
@@ -45426,23 +45426,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$5 \\times 10^11$"
+          "text": "$5 \\times 10^{11}$"
         },
         {
           "id": "b",
-          "text": "$50 \\times 10^12$"
+          "text": "$50 \\times 10^{12}$"
         },
         {
           "id": "c",
-          "text": "$5 \\times 10^13$"
+          "text": "$5 \\times 10^{13}$"
         },
         {
           "id": "d",
-          "text": "$5 \\times 10^12$"
+          "text": "$5 \\times 10^{12}$"
         }
       ],
       "answerId": "d",
-      "explanation": "$5,000,000,000,000 = 5 \\times 10^12$."
+      "explanation": "$5,000,000,000,000 = 5 \\times 10^{12}$."
     },
     {
       "id": "scientific-notation-g76",
@@ -45454,23 +45454,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$6 \\times 10^11$"
+          "text": "$6 \\times 10^{11}$"
         },
         {
           "id": "b",
-          "text": "$6 \\times 10^12$"
+          "text": "$6 \\times 10^{12}$"
         },
         {
           "id": "c",
-          "text": "$6 \\times 10^13$"
+          "text": "$6 \\times 10^{13}$"
         },
         {
           "id": "d",
-          "text": "$60 \\times 10^12$"
+          "text": "$60 \\times 10^{12}$"
         }
       ],
       "answerId": "b",
-      "explanation": "$6,000,000,000,000 = 6 \\times 10^12$."
+      "explanation": "$6,000,000,000,000 = 6 \\times 10^{12}$."
     },
     {
       "id": "scientific-notation-g77",
@@ -45482,23 +45482,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$70 \\times 10^12$"
+          "text": "$70 \\times 10^{12}$"
         },
         {
           "id": "b",
-          "text": "$7 \\times 10^11$"
+          "text": "$7 \\times 10^{11}$"
         },
         {
           "id": "c",
-          "text": "$7 \\times 10^12$"
+          "text": "$7 \\times 10^{12}$"
         },
         {
           "id": "d",
-          "text": "$7 \\times 10^13$"
+          "text": "$7 \\times 10^{13}$"
         }
       ],
       "answerId": "c",
-      "explanation": "$7,000,000,000,000 = 7 \\times 10^12$."
+      "explanation": "$7,000,000,000,000 = 7 \\times 10^{12}$."
     },
     {
       "id": "scientific-notation-g78",
@@ -45510,23 +45510,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$80 \\times 10^12$"
+          "text": "$80 \\times 10^{12}$"
         },
         {
           "id": "b",
-          "text": "$8 \\times 10^12$"
+          "text": "$8 \\times 10^{12}$"
         },
         {
           "id": "c",
-          "text": "$8 \\times 10^11$"
+          "text": "$8 \\times 10^{11}$"
         },
         {
           "id": "d",
-          "text": "$8 \\times 10^13$"
+          "text": "$8 \\times 10^{13}$"
         }
       ],
       "answerId": "b",
-      "explanation": "$8,000,000,000,000 = 8 \\times 10^12$."
+      "explanation": "$8,000,000,000,000 = 8 \\times 10^{12}$."
     },
     {
       "id": "scientific-notation-g79",
@@ -45538,23 +45538,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$90 \\times 10^12$"
+          "text": "$90 \\times 10^{12}$"
         },
         {
           "id": "b",
-          "text": "$9 \\times 10^13$"
+          "text": "$9 \\times 10^{13}$"
         },
         {
           "id": "c",
-          "text": "$9 \\times 10^12$"
+          "text": "$9 \\times 10^{12}$"
         },
         {
           "id": "d",
-          "text": "$9 \\times 10^11$"
+          "text": "$9 \\times 10^{11}$"
         }
       ],
       "answerId": "c",
-      "explanation": "$9,000,000,000,000 = 9 \\times 10^12$."
+      "explanation": "$9,000,000,000,000 = 9 \\times 10^{12}$."
     },
     {
       "id": "scientific-notation-g80",
@@ -45566,23 +45566,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$20 \\times 10^13$"
+          "text": "$20 \\times 10^{13}$"
         },
         {
           "id": "b",
-          "text": "$2 \\times 10^14$"
+          "text": "$2 \\times 10^{14}$"
         },
         {
           "id": "c",
-          "text": "$2 \\times 10^12$"
+          "text": "$2 \\times 10^{12}$"
         },
         {
           "id": "d",
-          "text": "$2 \\times 10^13$"
+          "text": "$2 \\times 10^{13}$"
         }
       ],
       "answerId": "d",
-      "explanation": "$20,000,000,000,000 = 2 \\times 10^13$."
+      "explanation": "$20,000,000,000,000 = 2 \\times 10^{13}$."
     },
     {
       "id": "scientific-notation-g81",
@@ -45594,23 +45594,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$30 \\times 10^13$"
+          "text": "$30 \\times 10^{13}$"
         },
         {
           "id": "b",
-          "text": "$3 \\times 10^13$"
+          "text": "$3 \\times 10^{13}$"
         },
         {
           "id": "c",
-          "text": "$3 \\times 10^12$"
+          "text": "$3 \\times 10^{12}$"
         },
         {
           "id": "d",
-          "text": "$3 \\times 10^14$"
+          "text": "$3 \\times 10^{14}$"
         }
       ],
       "answerId": "b",
-      "explanation": "$30,000,000,000,000 = 3 \\times 10^13$."
+      "explanation": "$30,000,000,000,000 = 3 \\times 10^{13}$."
     },
     {
       "id": "scientific-notation-g82",
@@ -45622,23 +45622,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$4 \\times 10^13$"
+          "text": "$4 \\times 10^{13}$"
         },
         {
           "id": "b",
-          "text": "$4 \\times 10^12$"
+          "text": "$4 \\times 10^{12}$"
         },
         {
           "id": "c",
-          "text": "$4 \\times 10^14$"
+          "text": "$4 \\times 10^{14}$"
         },
         {
           "id": "d",
-          "text": "$40 \\times 10^13$"
+          "text": "$40 \\times 10^{13}$"
         }
       ],
       "answerId": "a",
-      "explanation": "$40,000,000,000,000 = 4 \\times 10^13$."
+      "explanation": "$40,000,000,000,000 = 4 \\times 10^{13}$."
     },
     {
       "id": "scientific-notation-g83",
@@ -45650,23 +45650,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$50 \\times 10^13$"
+          "text": "$50 \\times 10^{13}$"
         },
         {
           "id": "b",
-          "text": "$5 \\times 10^13$"
+          "text": "$5 \\times 10^{13}$"
         },
         {
           "id": "c",
-          "text": "$5 \\times 10^14$"
+          "text": "$5 \\times 10^{14}$"
         },
         {
           "id": "d",
-          "text": "$5 \\times 10^12$"
+          "text": "$5 \\times 10^{12}$"
         }
       ],
       "answerId": "b",
-      "explanation": "$50,000,000,000,000 = 5 \\times 10^13$."
+      "explanation": "$50,000,000,000,000 = 5 \\times 10^{13}$."
     },
     {
       "id": "scientific-notation-g84",
@@ -45678,23 +45678,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$6 \\times 10^12$"
+          "text": "$6 \\times 10^{12}$"
         },
         {
           "id": "b",
-          "text": "$60 \\times 10^13$"
+          "text": "$60 \\times 10^{13}$"
         },
         {
           "id": "c",
-          "text": "$6 \\times 10^14$"
+          "text": "$6 \\times 10^{14}$"
         },
         {
           "id": "d",
-          "text": "$6 \\times 10^13$"
+          "text": "$6 \\times 10^{13}$"
         }
       ],
       "answerId": "d",
-      "explanation": "$60,000,000,000,000 = 6 \\times 10^13$."
+      "explanation": "$60,000,000,000,000 = 6 \\times 10^{13}$."
     },
     {
       "id": "scientific-notation-g85",
@@ -45706,23 +45706,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$7 \\times 10^14$"
+          "text": "$7 \\times 10^{14}$"
         },
         {
           "id": "b",
-          "text": "$7 \\times 10^13$"
+          "text": "$7 \\times 10^{13}$"
         },
         {
           "id": "c",
-          "text": "$70 \\times 10^13$"
+          "text": "$70 \\times 10^{13}$"
         },
         {
           "id": "d",
-          "text": "$7 \\times 10^12$"
+          "text": "$7 \\times 10^{12}$"
         }
       ],
       "answerId": "b",
-      "explanation": "$70,000,000,000,000 = 7 \\times 10^13$."
+      "explanation": "$70,000,000,000,000 = 7 \\times 10^{13}$."
     },
     {
       "id": "scientific-notation-g86",
@@ -45734,23 +45734,23 @@
       "choices": [
         {
           "id": "a",
-          "text": "$8 \\times 10^13$"
+          "text": "$8 \\times 10^{13}$"
         },
         {
           "id": "b",
-          "text": "$8 \\times 10^14$"
+          "text": "$8 \\times 10^{14}$"
         },
         {
           "id": "c",
-          "text": "$8 \\times 10^12$"
+          "text": "$8 \\times 10^{12}$"
         },
         {
           "id": "d",
-          "text": "$80 \\times 10^13$"
+          "text": "$80 \\times 10^{13}$"
         }
       ],
       "answerId": "a",
-      "explanation": "$80,000,000,000,000 = 8 \\times 10^13$."
+      "explanation": "$80,000,000,000,000 = 8 \\times 10^{13}$."
     },
     {
       "id": "expressions-g1",
@@ -55410,7 +55410,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Slope is rise over run: $\\frac{0--1}{6-3} = \\frac{1}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{0-(-1)}{6-3} = \\frac{1}{3}$."
     },
     {
       "id": "coordinate-plane-g2",
@@ -55438,7 +55438,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Slope is rise over run: $\\frac{-3-0}{0--2} = \\frac{-3}{2}$."
+      "explanation": "Slope is rise over run: $\\frac{-3-0}{0-(-2)} = \\frac{-3}{2}$."
     },
     {
       "id": "coordinate-plane-g3",
@@ -55466,7 +55466,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Slope is rise over run: $\\frac{0--1}{3-2} = \\frac{1}{1}$."
+      "explanation": "Slope is rise over run: $\\frac{0-(-1)}{3-2} = \\frac{1}{1}$."
     },
     {
       "id": "coordinate-plane-g4",
@@ -55494,7 +55494,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Slope is rise over run: $\\frac{1--1}{7-4} = \\frac{2}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{1-(-1)}{7-4} = \\frac{2}{3}$."
     },
     {
       "id": "coordinate-plane-g5",
@@ -55522,7 +55522,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Slope is rise over run: $\\frac{0--2}{1--3} = \\frac{2}{4}$."
+      "explanation": "Slope is rise over run: $\\frac{0-(-2)}{1-(-3)} = \\frac{2}{4}$."
     },
     {
       "id": "coordinate-plane-g6",
@@ -55550,7 +55550,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Slope is rise over run: $\\frac{-2--2}{7-3} = \\frac{0}{4}$."
+      "explanation": "Slope is rise over run: $\\frac{-2-(-2)}{7-3} = \\frac{0}{4}$."
     },
     {
       "id": "coordinate-plane-g7",
@@ -55578,7 +55578,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Slope is rise over run: $\\frac{0--4}{4-1} = \\frac{4}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{0-(-4)}{4-1} = \\frac{4}{3}$."
     },
     {
       "id": "coordinate-plane-g8",
@@ -55606,7 +55606,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Slope is rise over run: $\\frac{2-3}{0--4} = \\frac{-1}{4}$."
+      "explanation": "Slope is rise over run: $\\frac{2-3}{0-(-4)} = \\frac{-1}{4}$."
     },
     {
       "id": "coordinate-plane-g9",
@@ -55634,7 +55634,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Slope is rise over run: $\\frac{-1-3}{-3--4} = \\frac{-4}{1}$."
+      "explanation": "Slope is rise over run: $\\frac{-1-3}{-3-(-4)} = \\frac{-4}{1}$."
     },
     {
       "id": "coordinate-plane-g10",
@@ -55662,7 +55662,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Slope is rise over run: $\\frac{5-4}{3--1} = \\frac{1}{4}$."
+      "explanation": "Slope is rise over run: $\\frac{5-4}{3-(-1)} = \\frac{1}{4}$."
     },
     {
       "id": "coordinate-plane-g11",
@@ -55746,7 +55746,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Slope is rise over run: $\\frac{-4--3}{0--4} = \\frac{-1}{4}$."
+      "explanation": "Slope is rise over run: $\\frac{-4-(-3)}{0-(-4)} = \\frac{-1}{4}$."
     },
     {
       "id": "coordinate-plane-g14",
@@ -55830,7 +55830,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Slope is rise over run: $\\frac{-4--3}{5-2} = \\frac{-1}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{-4-(-3)}{5-2} = \\frac{-1}{3}$."
     },
     {
       "id": "coordinate-plane-g17",
@@ -55858,7 +55858,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Slope is rise over run: $\\frac{3-4}{-3--4} = \\frac{-1}{1}$."
+      "explanation": "Slope is rise over run: $\\frac{3-4}{-3-(-4)} = \\frac{-1}{1}$."
     },
     {
       "id": "coordinate-plane-g18",
@@ -55914,7 +55914,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Slope is rise over run: $\\frac{-5--1}{4-0} = \\frac{-4}{4}$."
+      "explanation": "Slope is rise over run: $\\frac{-5-(-1)}{4-0} = \\frac{-4}{4}$."
     },
     {
       "id": "coordinate-plane-g20",
@@ -55942,7 +55942,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Slope is rise over run: $\\frac{-1-0}{2--1} = \\frac{-1}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{-1-0}{2-(-1)} = \\frac{-1}{3}$."
     },
     {
       "id": "coordinate-plane-g21",
@@ -55998,7 +55998,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Slope is rise over run: $\\frac{-2-0}{-1--4} = \\frac{-2}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{-2-0}{-1-(-4)} = \\frac{-2}{3}$."
     },
     {
       "id": "coordinate-plane-g23",
@@ -56026,7 +56026,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Slope is rise over run: $\\frac{-1--3}{5-1} = \\frac{2}{4}$."
+      "explanation": "Slope is rise over run: $\\frac{-1-(-3)}{5-1} = \\frac{2}{4}$."
     },
     {
       "id": "coordinate-plane-g24",
@@ -56082,7 +56082,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Slope is rise over run: $\\frac{-4--4}{-3--4} = \\frac{0}{1}$."
+      "explanation": "Slope is rise over run: $\\frac{-4-(-4)}{-3-(-4)} = \\frac{0}{1}$."
     },
     {
       "id": "coordinate-plane-g26",
@@ -56110,7 +56110,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Slope is rise over run: $\\frac{-1--2}{4-2} = \\frac{1}{2}$."
+      "explanation": "Slope is rise over run: $\\frac{-1-(-2)}{4-2} = \\frac{1}{2}$."
     },
     {
       "id": "coordinate-plane-g27",
@@ -56138,7 +56138,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Slope is rise over run: $\\frac{-6--4}{-1--4} = \\frac{-2}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{-6-(-4)}{-1-(-4)} = \\frac{-2}{3}$."
     },
     {
       "id": "coordinate-plane-g28",
@@ -56166,7 +56166,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Slope is rise over run: $\\frac{-5--4}{3--1} = \\frac{-1}{4}$."
+      "explanation": "Slope is rise over run: $\\frac{-5-(-4)}{3-(-1)} = \\frac{-1}{4}$."
     },
     {
       "id": "coordinate-plane-g29",
@@ -56222,7 +56222,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Slope is rise over run: $\\frac{4-2}{2--1} = \\frac{2}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{4-2}{2-(-1)} = \\frac{2}{3}$."
     },
     {
       "id": "coordinate-plane-g31",
@@ -56278,7 +56278,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Slope is rise over run: $\\frac{0-3}{0--4} = \\frac{-3}{4}$."
+      "explanation": "Slope is rise over run: $\\frac{0-3}{0-(-4)} = \\frac{-3}{4}$."
     },
     {
       "id": "coordinate-plane-g33",
@@ -56306,7 +56306,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Slope is rise over run: $\\frac{-4--1}{-1--4} = \\frac{-3}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{-4-(-1)}{-1-(-4)} = \\frac{-3}{3}$."
     },
     {
       "id": "coordinate-plane-g34",
@@ -56334,7 +56334,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Slope is rise over run: $\\frac{-7--3}{5-3} = \\frac{-4}{2}$."
+      "explanation": "Slope is rise over run: $\\frac{-7-(-3)}{5-3} = \\frac{-4}{2}$."
     },
     {
       "id": "coordinate-plane-g35",
@@ -56362,7 +56362,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Slope is rise over run: $\\frac{-5--2}{2--2} = \\frac{-3}{4}$."
+      "explanation": "Slope is rise over run: $\\frac{-5-(-2)}{2-(-2)} = \\frac{-3}{4}$."
     },
     {
       "id": "coordinate-plane-g36",
@@ -56390,7 +56390,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Slope is rise over run: $\\frac{-4--3}{5-1} = \\frac{-1}{4}$."
+      "explanation": "Slope is rise over run: $\\frac{-4-(-3)}{5-1} = \\frac{-1}{4}$."
     },
     {
       "id": "coordinate-plane-g37",
@@ -56418,7 +56418,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Slope is rise over run: $\\frac{-3--4}{-2--4} = \\frac{1}{2}$."
+      "explanation": "Slope is rise over run: $\\frac{-3-(-4)}{-2-(-4)} = \\frac{1}{2}$."
     },
     {
       "id": "coordinate-plane-g38",
@@ -56446,7 +56446,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Slope is rise over run: $\\frac{-6--4}{6-3} = \\frac{-2}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{-6-(-4)}{6-3} = \\frac{-2}{3}$."
     },
     {
       "id": "coordinate-plane-g39",
@@ -56474,7 +56474,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Slope is rise over run: $\\frac{1-4}{0--3} = \\frac{-3}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{1-4}{0-(-3)} = \\frac{-3}{3}$."
     },
     {
       "id": "coordinate-plane-g40",
@@ -56530,7 +56530,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Slope is rise over run: $\\frac{-1--4}{6-4} = \\frac{3}{2}$."
+      "explanation": "Slope is rise over run: $\\frac{-1-(-4)}{6-4} = \\frac{3}{2}$."
     },
     {
       "id": "coordinate-plane-g42",
@@ -56558,7 +56558,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Slope is rise over run: $\\frac{0-4}{-2--3} = \\frac{-4}{1}$."
+      "explanation": "Slope is rise over run: $\\frac{0-4}{-2-(-3)} = \\frac{-4}{1}$."
     },
     {
       "id": "coordinate-plane-g43",
@@ -56586,7 +56586,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Slope is rise over run: $\\frac{-2--4}{-1--4} = \\frac{2}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{-2-(-4)}{-1-(-4)} = \\frac{2}{3}$."
     },
     {
       "id": "coordinate-plane-g44",
@@ -56642,7 +56642,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Slope is rise over run: $\\frac{3-1}{0--1} = \\frac{2}{1}$."
+      "explanation": "Slope is rise over run: $\\frac{3-1}{0-(-1)} = \\frac{2}{1}$."
     },
     {
       "id": "coordinate-plane-g46",
@@ -56670,7 +56670,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Slope is rise over run: $\\frac{-5--1}{3--1} = \\frac{-4}{4}$."
+      "explanation": "Slope is rise over run: $\\frac{-5-(-1)}{3-(-1)} = \\frac{-4}{4}$."
     },
     {
       "id": "coordinate-plane-g47",
@@ -56698,7 +56698,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Slope is rise over run: $\\frac{0--1}{5-4} = \\frac{1}{1}$."
+      "explanation": "Slope is rise over run: $\\frac{0-(-1)}{5-4} = \\frac{1}{1}$."
     },
     {
       "id": "coordinate-plane-g48",
@@ -56726,7 +56726,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Slope is rise over run: $\\frac{5-4}{-2--3} = \\frac{1}{1}$."
+      "explanation": "Slope is rise over run: $\\frac{5-4}{-2-(-3)} = \\frac{1}{1}$."
     },
     {
       "id": "coordinate-plane-g49",
@@ -56746,7 +56746,7 @@
         },
         {
           "id": "c",
-          "text": "$-\\frac{1}{2}+1$"
+          "text": "$1$"
         },
         {
           "id": "d",
@@ -56782,7 +56782,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Slope is rise over run: $\\frac{0-0}{1--2} = \\frac{0}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{0-0}{1-(-2)} = \\frac{0}{3}$."
     },
     {
       "id": "coordinate-plane-g51",
@@ -56810,7 +56810,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Slope is rise over run: $\\frac{0--3}{0--1} = \\frac{3}{1}$."
+      "explanation": "Slope is rise over run: $\\frac{0-(-3)}{0-(-1)} = \\frac{3}{1}$."
     },
     {
       "id": "coordinate-plane-g52",
@@ -56838,7 +56838,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Slope is rise over run: $\\frac{-1--1}{5-1} = \\frac{0}{4}$."
+      "explanation": "Slope is rise over run: $\\frac{-1-(-1)}{5-1} = \\frac{0}{4}$."
     },
     {
       "id": "coordinate-plane-g53",
@@ -56866,7 +56866,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Slope is rise over run: $\\frac{1-4}{1--3} = \\frac{-3}{4}$."
+      "explanation": "Slope is rise over run: $\\frac{1-4}{1-(-3)} = \\frac{-3}{4}$."
     },
     {
       "id": "coordinate-plane-g54",
@@ -56922,7 +56922,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Slope is rise over run: $\\frac{-6--3}{4-1} = \\frac{-3}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{-6-(-3)}{4-1} = \\frac{-3}{3}$."
     },
     {
       "id": "coordinate-plane-g56",
@@ -57006,7 +57006,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Slope is rise over run: $\\frac{2-2}{-1--2} = \\frac{0}{1}$."
+      "explanation": "Slope is rise over run: $\\frac{2-2}{-1-(-2)} = \\frac{0}{1}$."
     },
     {
       "id": "coordinate-plane-g59",
@@ -57034,7 +57034,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Slope is rise over run: $\\frac{-8--4}{4-1} = \\frac{-4}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{-8-(-4)}{4-1} = \\frac{-4}{3}$."
     },
     {
       "id": "coordinate-plane-g60",
@@ -57062,7 +57062,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Slope is rise over run: $\\frac{2-3}{0--3} = \\frac{-1}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{2-3}{0-(-3)} = \\frac{-1}{3}$."
     },
     {
       "id": "coordinate-plane-g61",
@@ -57090,7 +57090,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Slope is rise over run: $\\frac{-2-1}{-3--4} = \\frac{-3}{1}$."
+      "explanation": "Slope is rise over run: $\\frac{-2-1}{-3-(-4)} = \\frac{-3}{1}$."
     },
     {
       "id": "coordinate-plane-g62",
@@ -57146,7 +57146,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Slope is rise over run: $\\frac{6-2}{1--1} = \\frac{4}{2}$."
+      "explanation": "Slope is rise over run: $\\frac{6-2}{1-(-1)} = \\frac{4}{2}$."
     },
     {
       "id": "coordinate-plane-g64",
@@ -57202,7 +57202,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Slope is rise over run: $\\frac{-5--4}{3-2} = \\frac{-1}{1}$."
+      "explanation": "Slope is rise over run: $\\frac{-5-(-4)}{3-2} = \\frac{-1}{1}$."
     },
     {
       "id": "coordinate-plane-g66",
@@ -57230,7 +57230,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Slope is rise over run: $\\frac{2--2}{-2--3} = \\frac{4}{1}$."
+      "explanation": "Slope is rise over run: $\\frac{2-(-2)}{-2-(-3)} = \\frac{4}{1}$."
     },
     {
       "id": "coordinate-plane-g67",
@@ -57258,7 +57258,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Slope is rise over run: $\\frac{-2--3}{-2--3} = \\frac{1}{1}$."
+      "explanation": "Slope is rise over run: $\\frac{-2-(-3)}{-2-(-3)} = \\frac{1}{1}$."
     },
     {
       "id": "coordinate-plane-g68",
@@ -57282,11 +57282,11 @@
         },
         {
           "id": "d",
-          "text": "$-\\frac{1}{2}+1$"
+          "text": "$1$"
         }
       ],
       "answerId": "b",
-      "explanation": "Slope is rise over run: $\\frac{-5--3}{1--3} = \\frac{-2}{4}$."
+      "explanation": "Slope is rise over run: $\\frac{-5-(-3)}{1-(-3)} = \\frac{-2}{4}$."
     },
     {
       "id": "coordinate-plane-g69",
@@ -57314,7 +57314,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Slope is rise over run: $\\frac{3-3}{-2--4} = \\frac{0}{2}$."
+      "explanation": "Slope is rise over run: $\\frac{3-3}{-2-(-4)} = \\frac{0}{2}$."
     },
     {
       "id": "coordinate-plane-g70",
@@ -57342,7 +57342,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Slope is rise over run: $\\frac{1--1}{6-2} = \\frac{2}{4}$."
+      "explanation": "Slope is rise over run: $\\frac{1-(-1)}{6-2} = \\frac{2}{4}$."
     },
     {
       "id": "coordinate-plane-g71",
@@ -57370,7 +57370,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Slope is rise over run: $\\frac{-7--4}{-2--4} = \\frac{-3}{2}$."
+      "explanation": "Slope is rise over run: $\\frac{-7-(-4)}{-2-(-4)} = \\frac{-3}{2}$."
     },
     {
       "id": "coordinate-plane-g72",
@@ -57398,7 +57398,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Slope is rise over run: $\\frac{-4-0}{2--2} = \\frac{-4}{4}$."
+      "explanation": "Slope is rise over run: $\\frac{-4-0}{2-(-2)} = \\frac{-4}{4}$."
     },
     {
       "id": "coordinate-plane-g73",
@@ -57426,7 +57426,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Slope is rise over run: $\\frac{-5--4}{1-0} = \\frac{-1}{1}$."
+      "explanation": "Slope is rise over run: $\\frac{-5-(-4)}{1-0} = \\frac{-1}{1}$."
     },
     {
       "id": "coordinate-plane-g74",
@@ -57454,7 +57454,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Slope is rise over run: $\\frac{-6--3}{-1--4} = \\frac{-3}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{-6-(-3)}{-1-(-4)} = \\frac{-3}{3}$."
     },
     {
       "id": "coordinate-plane-g76",
@@ -57538,7 +57538,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Slope is rise over run: $\\frac{-5--2}{6-2} = \\frac{-3}{4}$."
+      "explanation": "Slope is rise over run: $\\frac{-5-(-2)}{6-2} = \\frac{-3}{4}$."
     },
     {
       "id": "coordinate-plane-g79",
@@ -57566,7 +57566,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Slope is rise over run: $\\frac{2-1}{2--2} = \\frac{1}{4}$."
+      "explanation": "Slope is rise over run: $\\frac{2-1}{2-(-2)} = \\frac{1}{4}$."
     },
     {
       "id": "coordinate-plane-g80",
@@ -57594,7 +57594,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Slope is rise over run: $\\frac{1--3}{3-0} = \\frac{4}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{1-(-3)}{3-0} = \\frac{4}{3}$."
     },
     {
       "id": "coordinate-plane-g81",
@@ -57650,7 +57650,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Slope is rise over run: $\\frac{2--1}{1--2} = \\frac{3}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{2-(-1)}{1-(-2)} = \\frac{3}{3}$."
     },
     {
       "id": "coordinate-plane-g83",
@@ -57678,7 +57678,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Slope is rise over run: $\\frac{-5--2}{2--1} = \\frac{-3}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{-5-(-2)}{2-(-1)} = \\frac{-3}{3}$."
     },
     {
       "id": "coordinate-plane-g84",
@@ -57690,7 +57690,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$-\\frac{1}{2}+1$"
+          "text": "$1$"
         },
         {
           "id": "b",
@@ -57734,7 +57734,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Slope is rise over run: $\\frac{-2--2}{6-3} = \\frac{0}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{-2-(-2)}{6-3} = \\frac{0}{3}$."
     },
     {
       "id": "coordinate-plane-g86",
@@ -57762,7 +57762,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Slope is rise over run: $\\frac{-4--4}{5-4} = \\frac{0}{1}$."
+      "explanation": "Slope is rise over run: $\\frac{-4-(-4)}{5-4} = \\frac{0}{1}$."
     },
     {
       "id": "coordinate-plane-g87",
@@ -57814,7 +57814,7 @@
         },
         {
           "id": "d",
-          "text": "$(2, 2)+1$"
+          "text": "$(0, 0)$"
         }
       ],
       "answerId": "c",
@@ -57830,7 +57830,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$(3, 3)+1$"
+          "text": "$(0, 0)$"
         },
         {
           "id": "b",
@@ -57870,7 +57870,7 @@
         },
         {
           "id": "d",
-          "text": "$(4, 4)+1$"
+          "text": "$(0, 0)$"
         }
       ],
       "answerId": "c",
@@ -57886,7 +57886,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$(5, 5)+1$"
+          "text": "$(0, 0)$"
         },
         {
           "id": "b",
@@ -57926,7 +57926,7 @@
         },
         {
           "id": "d",
-          "text": "$(6, 6)+1$"
+          "text": "$(0, 0)$"
         }
       ],
       "answerId": "b",
@@ -57942,7 +57942,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$(7, 7)+1$"
+          "text": "$(0, 0)$"
         },
         {
           "id": "b",
@@ -57970,7 +57970,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$(8, 8)+1$"
+          "text": "$(0, 0)$"
         },
         {
           "id": "b",
@@ -63546,11 +63546,11 @@
         },
         {
           "id": "b",
-          "text": "$45^\\circ+1$"
+          "text": "$90^\\circ$"
         },
         {
           "id": "c",
-          "text": "$45^\\circ+2$"
+          "text": "$180^\\circ$"
         },
         {
           "id": "d",
@@ -65562,7 +65562,7 @@
         },
         {
           "id": "b",
-          "text": "$40^\\circ+1$"
+          "text": "$90^\\circ$"
         },
         {
           "id": "c",
@@ -65710,7 +65710,7 @@
         },
         {
           "id": "d",
-          "text": "$45^\\circ+1$"
+          "text": "$90^\\circ$"
         }
       ],
       "answerId": "a",
@@ -66790,7 +66790,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$85^\\circ+1$"
+          "text": "$90^\\circ$"
         },
         {
           "id": "b",
@@ -66942,7 +66942,7 @@
         },
         {
           "id": "d",
-          "text": "$90^\\circ+1$"
+          "text": "$180^\\circ$"
         }
       ],
       "answerId": "c",
@@ -79498,27 +79498,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $4:4$. A side on the smaller figure is $32$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $4:5$. A side on the smaller figure is $36$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$37$"
-        },
-        {
-          "id": "b",
-          "text": "$32$"
-        },
-        {
-          "id": "c",
           "text": "$36$"
         },
         {
+          "id": "b",
+          "text": "$45$"
+        },
+        {
+          "id": "c",
+          "text": "$81$"
+        },
+        {
           "id": "d",
-          "text": "$64$"
+          "text": "$50$"
         }
       ],
       "answerId": "b",
-      "explanation": "The scale factor is $\\frac{4}{4}$, so the larger side is $32 \\times \\frac{4}{4} = 32$."
+      "explanation": "The scale factor is $\\frac{5}{4}$, so the larger side is $36 \\times \\frac{5}{4} = 45$."
     },
     {
       "id": "congruence-similarity-g3",
@@ -79638,27 +79638,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $5:3$. A side on the smaller figure is $30$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $3:5$. A side on the smaller figure is $33$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$48$"
+          "text": "$33$"
         },
         {
           "id": "b",
-          "text": "$30$"
+          "text": "$88$"
         },
         {
           "id": "c",
-          "text": "$21$"
+          "text": "$60$"
         },
         {
           "id": "d",
-          "text": "$18$"
+          "text": "$55$"
         }
       ],
       "answerId": "d",
-      "explanation": "The scale factor is $\\frac{3}{5}$, so the larger side is $30 \\times \\frac{3}{5} = 18$."
+      "explanation": "The scale factor is $\\frac{5}{3}$, so the larger side is $33 \\times \\frac{5}{3} = 55$."
     },
     {
       "id": "congruence-similarity-g8",
@@ -79694,27 +79694,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $5:3$. A side on the smaller figure is $40$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $3:5$. A side on the smaller figure is $42$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$40$"
+          "text": "$42$"
         },
         {
           "id": "b",
-          "text": "$24$"
+          "text": "$70$"
         },
         {
           "id": "c",
-          "text": "$27$"
+          "text": "$112$"
         },
         {
           "id": "d",
-          "text": "$64$"
+          "text": "$75$"
         }
       ],
       "answerId": "b",
-      "explanation": "The scale factor is $\\frac{3}{5}$, so the larger side is $40 \\times \\frac{3}{5} = 24$."
+      "explanation": "The scale factor is $\\frac{5}{3}$, so the larger side is $42 \\times \\frac{5}{3} = 70$."
     },
     {
       "id": "congruence-similarity-g10",
@@ -79862,27 +79862,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $5:5$. A side on the smaller figure is $35$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $5:6$. A side on the smaller figure is $40$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$35$"
+          "text": "$48$"
         },
         {
           "id": "b",
-          "text": "$70$"
+          "text": "$40$"
         },
         {
           "id": "c",
-          "text": "$39$"
+          "text": "$88$"
         },
         {
           "id": "d",
-          "text": "$40$"
+          "text": "$54$"
         }
       ],
       "answerId": "a",
-      "explanation": "The scale factor is $\\frac{5}{5}$, so the larger side is $35 \\times \\frac{5}{5} = 35$."
+      "explanation": "The scale factor is $\\frac{6}{5}$, so the larger side is $40 \\times \\frac{6}{5} = 48$."
     },
     {
       "id": "congruence-similarity-g18",
@@ -79946,27 +79946,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $3:3$. A side on the smaller figure is $12$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $3:4$. A side on the smaller figure is $21$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$12$"
+          "text": "$28$"
         },
         {
           "id": "b",
-          "text": "$15$"
+          "text": "$21$"
         },
         {
           "id": "c",
-          "text": "$24$"
+          "text": "$49$"
         },
         {
           "id": "d",
-          "text": "$16$"
+          "text": "$32$"
         }
       ],
       "answerId": "a",
-      "explanation": "The scale factor is $\\frac{3}{3}$, so the larger side is $12 \\times \\frac{3}{3} = 12$."
+      "explanation": "The scale factor is $\\frac{4}{3}$, so the larger side is $21 \\times \\frac{4}{3} = 28$."
     },
     {
       "id": "congruence-similarity-g21",
@@ -79974,27 +79974,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $5:4$. A side on the smaller figure is $45$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $4:5$. A side on the smaller figure is $48$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$81$"
+          "text": "$48$"
         },
         {
           "id": "b",
-          "text": "$40$"
+          "text": "$108$"
         },
         {
           "id": "c",
-          "text": "$36$"
+          "text": "$60$"
         },
         {
           "id": "d",
-          "text": "$45$"
+          "text": "$65$"
         }
       ],
       "answerId": "c",
-      "explanation": "The scale factor is $\\frac{4}{5}$, so the larger side is $45 \\times \\frac{4}{5} = 36$."
+      "explanation": "The scale factor is $\\frac{5}{4}$, so the larger side is $48 \\times \\frac{5}{4} = 60$."
     },
     {
       "id": "congruence-similarity-g22",
@@ -80030,27 +80030,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $4:3$. A side on the smaller figure is $24$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $3:4$. A side on the smaller figure is $33$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$24$"
+          "text": "$33$"
         },
         {
           "id": "b",
-          "text": "$21$"
+          "text": "$77$"
         },
         {
           "id": "c",
-          "text": "$42$"
+          "text": "$48$"
         },
         {
           "id": "d",
-          "text": "$18$"
+          "text": "$44$"
         }
       ],
       "answerId": "d",
-      "explanation": "The scale factor is $\\frac{3}{4}$, so the larger side is $24 \\times \\frac{3}{4} = 18$."
+      "explanation": "The scale factor is $\\frac{4}{3}$, so the larger side is $33 \\times \\frac{4}{3} = 44$."
     },
     {
       "id": "congruence-similarity-g25",
@@ -80282,27 +80282,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $3:3$. A side on the smaller figure is $27$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $3:4$. A side on the smaller figure is $36$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$54$"
+          "text": "$36$"
         },
         {
           "id": "b",
-          "text": "$31$"
+          "text": "$84$"
         },
         {
           "id": "c",
-          "text": "$30$"
+          "text": "$52$"
         },
         {
           "id": "d",
-          "text": "$27$"
+          "text": "$48$"
         }
       ],
       "answerId": "d",
-      "explanation": "The scale factor is $\\frac{3}{3}$, so the larger side is $27 \\times \\frac{3}{3} = 27$."
+      "explanation": "The scale factor is $\\frac{4}{3}$, so the larger side is $36 \\times \\frac{4}{3} = 48$."
     },
     {
       "id": "congruence-similarity-g36",
@@ -80338,27 +80338,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $3:3$. A side on the smaller figure is $18$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $3:4$. A side on the smaller figure is $39$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$36$"
+          "text": "$39$"
         },
         {
           "id": "b",
-          "text": "$21$"
+          "text": "$91$"
         },
         {
           "id": "c",
-          "text": "$22$"
+          "text": "$56$"
         },
         {
           "id": "d",
-          "text": "$18$"
+          "text": "$52$"
         }
       ],
       "answerId": "d",
-      "explanation": "The scale factor is $\\frac{3}{3}$, so the larger side is $18 \\times \\frac{3}{3} = 18$."
+      "explanation": "The scale factor is $\\frac{4}{3}$, so the larger side is $39 \\times \\frac{4}{3} = 52$."
     },
     {
       "id": "congruence-similarity-g38",
@@ -80478,27 +80478,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $5:5$. A side on the smaller figure is $20$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $5:6$. A side on the smaller figure is $25$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$40$"
-        },
-        {
-          "id": "b",
           "text": "$25$"
         },
         {
+          "id": "b",
+          "text": "$55$"
+        },
+        {
           "id": "c",
-          "text": "$20$"
+          "text": "$30$"
         },
         {
           "id": "d",
-          "text": "$24$"
+          "text": "$36$"
         }
       ],
       "answerId": "c",
-      "explanation": "The scale factor is $\\frac{5}{5}$, so the larger side is $20 \\times \\frac{5}{5} = 20$."
+      "explanation": "The scale factor is $\\frac{6}{5}$, so the larger side is $25 \\times \\frac{6}{5} = 30$."
     },
     {
       "id": "congruence-similarity-g44",
@@ -80534,27 +80534,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $4:3$. A side on the smaller figure is $40$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $3:4$. A side on the smaller figure is $42$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$40$"
+          "text": "$42$"
         },
         {
           "id": "b",
-          "text": "$30$"
+          "text": "$56$"
         },
         {
           "id": "c",
-          "text": "$70$"
+          "text": "$98$"
         },
         {
           "id": "d",
-          "text": "$33$"
+          "text": "$60$"
         }
       ],
       "answerId": "b",
-      "explanation": "The scale factor is $\\frac{3}{4}$, so the larger side is $40 \\times \\frac{3}{4} = 30$."
+      "explanation": "The scale factor is $\\frac{4}{3}$, so the larger side is $42 \\times \\frac{4}{3} = 56$."
     },
     {
       "id": "congruence-similarity-g47",
@@ -80590,27 +80590,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $4:4$. A side on the smaller figure is $36$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $4:5$. A side on the smaller figure is $44$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$72$"
+          "text": "$44$"
         },
         {
           "id": "b",
-          "text": "$36$"
+          "text": "$55$"
         },
         {
           "id": "c",
-          "text": "$41$"
+          "text": "$99$"
         },
         {
           "id": "d",
-          "text": "$40$"
+          "text": "$60$"
         }
       ],
       "answerId": "b",
-      "explanation": "The scale factor is $\\frac{4}{4}$, so the larger side is $36 \\times \\frac{4}{4} = 36$."
+      "explanation": "The scale factor is $\\frac{5}{4}$, so the larger side is $44 \\times \\frac{5}{4} = 55$."
     },
     {
       "id": "congruence-similarity-g49",
@@ -80646,27 +80646,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $4:4$. A side on the smaller figure is $40$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $4:5$. A side on the smaller figure is $52$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$40$"
+          "text": "$65$"
         },
         {
           "id": "b",
-          "text": "$80$"
+          "text": "$52$"
         },
         {
           "id": "c",
-          "text": "$45$"
+          "text": "$117$"
         },
         {
           "id": "d",
-          "text": "$44$"
+          "text": "$70$"
         }
       ],
       "answerId": "a",
-      "explanation": "The scale factor is $\\frac{4}{4}$, so the larger side is $40 \\times \\frac{4}{4} = 40$."
+      "explanation": "The scale factor is $\\frac{5}{4}$, so the larger side is $52 \\times \\frac{5}{4} = 65$."
     },
     {
       "id": "congruence-similarity-g52",
@@ -80758,27 +80758,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $5:4$. A side on the smaller figure is $35$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $4:5$. A side on the smaller figure is $56$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$28$"
+          "text": "$70$"
         },
         {
           "id": "b",
-          "text": "$63$"
+          "text": "$56$"
         },
         {
           "id": "c",
-          "text": "$35$"
+          "text": "$126$"
         },
         {
           "id": "d",
-          "text": "$32$"
+          "text": "$75$"
         }
       ],
       "answerId": "a",
-      "explanation": "The scale factor is $\\frac{4}{5}$, so the larger side is $35 \\times \\frac{4}{5} = 28$."
+      "explanation": "The scale factor is $\\frac{5}{4}$, so the larger side is $56 \\times \\frac{5}{4} = 70$."
     },
     {
       "id": "congruence-similarity-g57",
@@ -80842,27 +80842,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $5:4$. A side on the smaller figure is $30$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $4:5$. A side on the smaller figure is $60$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$28$"
+          "text": "$60$"
         },
         {
           "id": "b",
-          "text": "$24$"
+          "text": "$75$"
         },
         {
           "id": "c",
-          "text": "$30$"
+          "text": "$135$"
         },
         {
           "id": "d",
-          "text": "$54$"
+          "text": "$80$"
         }
       ],
       "answerId": "b",
-      "explanation": "The scale factor is $\\frac{4}{5}$, so the larger side is $30 \\times \\frac{4}{5} = 24$."
+      "explanation": "The scale factor is $\\frac{5}{4}$, so the larger side is $60 \\times \\frac{5}{4} = 75$."
     },
     {
       "id": "congruence-similarity-g61",
@@ -80870,27 +80870,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $5:4$. A side on the smaller figure is $40$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $4:5$. A side on the smaller figure is $64$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$32$"
+          "text": "$80$"
         },
         {
           "id": "b",
-          "text": "$72$"
+          "text": "$64$"
         },
         {
           "id": "c",
-          "text": "$36$"
+          "text": "$144$"
         },
         {
           "id": "d",
-          "text": "$40$"
+          "text": "$85$"
         }
       ],
       "answerId": "a",
-      "explanation": "The scale factor is $\\frac{4}{5}$, so the larger side is $40 \\times \\frac{4}{5} = 32$."
+      "explanation": "The scale factor is $\\frac{5}{4}$, so the larger side is $64 \\times \\frac{5}{4} = 80$."
     },
     {
       "id": "congruence-similarity-g62",
@@ -81094,27 +81094,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $5:4$. A side on the smaller figure is $50$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $4:5$. A side on the smaller figure is $68$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$90$"
+          "text": "$68$"
         },
         {
           "id": "b",
-          "text": "$44$"
+          "text": "$153$"
         },
         {
           "id": "c",
-          "text": "$50$"
+          "text": "$90$"
         },
         {
           "id": "d",
-          "text": "$40$"
+          "text": "$85$"
         }
       ],
       "answerId": "d",
-      "explanation": "The scale factor is $\\frac{4}{5}$, so the larger side is $50 \\times \\frac{4}{5} = 40$."
+      "explanation": "The scale factor is $\\frac{5}{4}$, so the larger side is $68 \\times \\frac{5}{4} = 85$."
     },
     {
       "id": "congruence-similarity-g74",
@@ -81122,27 +81122,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $5:5$. A side on the smaller figure is $25$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $5:6$. A side on the smaller figure is $55$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$25$"
+          "text": "$66$"
         },
         {
           "id": "b",
-          "text": "$50$"
+          "text": "$55$"
         },
         {
           "id": "c",
-          "text": "$29$"
+          "text": "$121$"
         },
         {
           "id": "d",
-          "text": "$30$"
+          "text": "$72$"
         }
       ],
       "answerId": "a",
-      "explanation": "The scale factor is $\\frac{5}{5}$, so the larger side is $25 \\times \\frac{5}{5} = 25$."
+      "explanation": "The scale factor is $\\frac{6}{5}$, so the larger side is $55 \\times \\frac{6}{5} = 66$."
     },
     {
       "id": "congruence-similarity-g82",
@@ -81150,27 +81150,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $5:4$. A side on the smaller figure is $25$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $4:5$. A side on the smaller figure is $28$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$20$"
+          "text": "$35$"
         },
         {
           "id": "b",
-          "text": "$24$"
+          "text": "$28$"
         },
         {
           "id": "c",
-          "text": "$25$"
+          "text": "$63$"
         },
         {
           "id": "d",
-          "text": "$45$"
+          "text": "$40$"
         }
       ],
       "answerId": "a",
-      "explanation": "The scale factor is $\\frac{4}{5}$, so the larger side is $25 \\times \\frac{4}{5} = 20$."
+      "explanation": "The scale factor is $\\frac{5}{4}$, so the larger side is $28 \\times \\frac{5}{4} = 35$."
     },
     {
       "id": "congruence-similarity-g83",
@@ -81234,7 +81234,7 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $5:3$. A side on the smaller figure is $45$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $3:5$. A side on the smaller figure is $45$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
@@ -81242,19 +81242,19 @@
         },
         {
           "id": "b",
-          "text": "$27$"
+          "text": "$75$"
         },
         {
           "id": "c",
-          "text": "$72$"
+          "text": "$120$"
         },
         {
           "id": "d",
-          "text": "$30$"
+          "text": "$80$"
         }
       ],
       "answerId": "b",
-      "explanation": "The scale factor is $\\frac{3}{5}$, so the larger side is $45 \\times \\frac{3}{5} = 27$."
+      "explanation": "The scale factor is $\\frac{5}{3}$, so the larger side is $45 \\times \\frac{5}{3} = 75$."
     },
     {
       "id": "congruence-similarity-g88",
@@ -81318,27 +81318,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $5:5$. A side on the smaller figure is $30$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $5:6$. A side on the smaller figure is $60$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$30$"
+          "text": "$72$"
         },
         {
           "id": "b",
-          "text": "$35$"
-        },
-        {
-          "id": "c",
           "text": "$60$"
         },
         {
+          "id": "c",
+          "text": "$132$"
+        },
+        {
           "id": "d",
-          "text": "$34$"
+          "text": "$78$"
         }
       ],
       "answerId": "a",
-      "explanation": "The scale factor is $\\frac{5}{5}$, so the larger side is $30 \\times \\frac{5}{5} = 30$."
+      "explanation": "The scale factor is $\\frac{6}{5}$, so the larger side is $60 \\times \\frac{6}{5} = 72$."
     },
     {
       "id": "congruence-similarity-g95",
@@ -81374,27 +81374,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $4:3$. A side on the smaller figure is $20$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $3:4$. A side on the smaller figure is $45$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$35$"
+          "text": "$45$"
         },
         {
           "id": "b",
-          "text": "$20$"
+          "text": "$105$"
         },
         {
           "id": "c",
-          "text": "$18$"
+          "text": "$64$"
         },
         {
           "id": "d",
-          "text": "$15$"
+          "text": "$60$"
         }
       ],
       "answerId": "d",
-      "explanation": "The scale factor is $\\frac{3}{4}$, so the larger side is $20 \\times \\frac{3}{4} = 15$."
+      "explanation": "The scale factor is $\\frac{4}{3}$, so the larger side is $45 \\times \\frac{4}{3} = 60$."
     },
     {
       "id": "congruence-similarity-g97",
@@ -81402,27 +81402,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $5:5$. A side on the smaller figure is $45$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $5:6$. A side on the smaller figure is $65$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$49$"
+          "text": "$65$"
         },
         {
           "id": "b",
-          "text": "$45$"
+          "text": "$78$"
         },
         {
           "id": "c",
-          "text": "$50$"
+          "text": "$143$"
         },
         {
           "id": "d",
-          "text": "$90$"
+          "text": "$84$"
         }
       ],
       "answerId": "b",
-      "explanation": "The scale factor is $\\frac{5}{5}$, so the larger side is $45 \\times \\frac{5}{5} = 45$."
+      "explanation": "The scale factor is $\\frac{6}{5}$, so the larger side is $65 \\times \\frac{6}{5} = 78$."
     },
     {
       "id": "congruence-similarity-g98",
@@ -81542,27 +81542,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $4:4$. A side on the smaller figure is $24$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $4:5$. A side on the smaller figure is $24$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$24$"
+          "text": "$30$"
         },
         {
           "id": "b",
-          "text": "$29$"
+          "text": "$24$"
         },
         {
           "id": "c",
-          "text": "$48$"
+          "text": "$54$"
         },
         {
           "id": "d",
-          "text": "$28$"
+          "text": "$35$"
         }
       ],
       "answerId": "a",
-      "explanation": "The scale factor is $\\frac{4}{4}$, so the larger side is $24 \\times \\frac{4}{4} = 24$."
+      "explanation": "The scale factor is $\\frac{5}{4}$, so the larger side is $24 \\times \\frac{5}{4} = 30$."
     },
     {
       "id": "congruence-similarity-g107",
@@ -81738,27 +81738,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $5:4$. A side on the smaller figure is $20$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $4:5$. A side on the smaller figure is $72$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$16$"
+          "text": "$90$"
         },
         {
           "id": "b",
-          "text": "$36$"
+          "text": "$72$"
         },
         {
           "id": "c",
-          "text": "$20$"
+          "text": "$162$"
         },
         {
           "id": "d",
-          "text": "$21$"
+          "text": "$95$"
         }
       ],
       "answerId": "a",
-      "explanation": "The scale factor is $\\frac{4}{5}$, so the larger side is $20 \\times \\frac{4}{5} = 16$."
+      "explanation": "The scale factor is $\\frac{5}{4}$, so the larger side is $72 \\times \\frac{5}{4} = 90$."
     },
     {
       "id": "congruence-similarity-g119",
@@ -81850,27 +81850,27 @@
       "lessonTitle": "Congruence, Similarity, and Moving a Figure",
       "unitId": "geometry",
       "difficulty": "medium",
-      "prompt": "Two similar figures have side ratio $3:3$. A side on the smaller figure is $24$. What is the corresponding side on the larger figure?",
+      "prompt": "Two similar figures have side ratio $3:4$. A side on the smaller figure is $48$. What is the corresponding side on the larger figure?",
       "choices": [
         {
           "id": "a",
-          "text": "$27$"
-        },
-        {
-          "id": "b",
-          "text": "$24$"
-        },
-        {
-          "id": "c",
           "text": "$48$"
         },
         {
+          "id": "b",
+          "text": "$64$"
+        },
+        {
+          "id": "c",
+          "text": "$112$"
+        },
+        {
           "id": "d",
-          "text": "$28$"
+          "text": "$68$"
         }
       ],
       "answerId": "b",
-      "explanation": "The scale factor is $\\frac{3}{3}$, so the larger side is $24 \\times \\frac{3}{3} = 24$."
+      "explanation": "The scale factor is $\\frac{4}{3}$, so the larger side is $48 \\times \\frac{4}{3} = 64$."
     },
     {
       "id": "mean-median-mode-g1",

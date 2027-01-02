@@ -338,7 +338,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$75^3$ means $75$ multiplied $3$ times, which equals $421875$."
+      "explanation": "$75^3$ means $3$ factors of $75$, which equals $421875$."
     },
     {
       "id": "triangles-g88",
@@ -506,7 +506,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{30}{42}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{30}{42}$. Simplify: $\\frac{30}{42} = \\frac{5}{7}$."
     },
     {
       "id": "scientific-notation-g22",
@@ -674,7 +674,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -11 < -1."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-11 < -1$."
     },
     {
       "id": "expressions-g85",
@@ -758,7 +758,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Slope is rise over run: $\\frac{-1-3}{-3--4} = \\frac{-4}{1}$."
+      "explanation": "Slope is rise over run: $\\frac{-1-3}{-3-(-4)} = \\frac{-4}{1}$."
     },
     {
       "id": "add-subtract-integers-g6",

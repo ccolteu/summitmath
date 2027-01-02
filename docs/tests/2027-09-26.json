@@ -466,7 +466,7 @@
         },
         {
           "id": "b",
-          "text": "$4 < 7$"
+          "text": "$4 > 7$"
         },
         {
           "id": "c",
@@ -478,7 +478,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -7 < -4."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-7 < -4$."
     },
     {
       "id": "triangles-g72",
@@ -610,7 +610,7 @@
         },
         {
           "id": "c",
-          "text": "$3 \\times 10^10$"
+          "text": "$3 \\times 10^{10}$"
         },
         {
           "id": "d",
@@ -786,7 +786,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Slope is rise over run: $\\frac{-3--4}{-2--4} = \\frac{1}{2}$."
+      "explanation": "Slope is rise over run: $\\frac{-3-(-4)}{-2-(-4)} = \\frac{1}{2}$."
     },
     {
       "id": "points-lines-angles-g45",
@@ -898,7 +898,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply numerators and denominators: $\\frac{5}{49}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{5}{49}$. Simplify: $\\frac{5}{49} = \\frac{5}{49}$."
     },
     {
       "id": "congruence-similarity-g3",
@@ -954,7 +954,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$12^3$ means $12$ multiplied $3$ times, which equals $1728$."
+      "explanation": "$12^3$ means $3$ factors of $12$, which equals $1728$."
     }
   ]
 }

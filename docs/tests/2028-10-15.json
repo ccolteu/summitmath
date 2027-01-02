@@ -114,7 +114,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "$53^2$ means $53$ multiplied $2$ times, which equals $2809$."
+      "explanation": "$53^2$ means $2$ factors of $53$, which equals $2809$."
     },
     {
       "id": "add-subtract-integers-g50",
@@ -394,7 +394,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Slope is rise over run: $\\frac{2--2}{-2--3} = \\frac{4}{1}$."
+      "explanation": "Slope is rise over run: $\\frac{2-(-2)}{-2-(-3)} = \\frac{4}{1}$."
     },
     {
       "id": "order-of-operations-g72",
@@ -446,7 +446,7 @@
         },
         {
           "id": "d",
-          "text": "$1:1+1$"
+          "text": "$2:1$"
         }
       ],
       "answerId": "c",
@@ -814,7 +814,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -7 < -2."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-7 < -2$."
     },
     {
       "id": "mixed-numbers-g25",
@@ -954,7 +954,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{10}{24}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{10}{24}$. Simplify: $\\frac{10}{24} = \\frac{5}{12}$."
     }
   ]
 }

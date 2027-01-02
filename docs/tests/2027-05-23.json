@@ -198,7 +198,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Slope is rise over run: $\\frac{-2--4}{-1--4} = \\frac{2}{3}$."
+      "explanation": "Slope is rise over run: $\\frac{-2-(-4)}{-1-(-4)} = \\frac{2}{3}$."
     },
     {
       "id": "four-operations-g92",
@@ -266,7 +266,7 @@
       "choices": [
         {
           "id": "a",
-          "text": "$2 \\times 10^10$"
+          "text": "$2 \\times 10^{10}$"
         },
         {
           "id": "b",
@@ -338,7 +338,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Multiply numerators and denominators: $\\frac{12}{25}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{12}{25}$. Simplify: $\\frac{12}{25} = \\frac{12}{25}$."
     },
     {
       "id": "factors-primes-g108",
@@ -522,7 +522,7 @@
         },
         {
           "id": "b",
-          "text": "$\\frac{2}{5}+1$"
+          "text": "$1$"
         },
         {
           "id": "c",
@@ -786,7 +786,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "$36^3$ means $36$ multiplied $3$ times, which equals $46656$."
+      "explanation": "$36^3$ means $3$ factors of $36$, which equals $46656$."
     },
     {
       "id": "order-of-operations-g63",
@@ -898,7 +898,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -3 < -1."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-3 < -1$."
     },
     {
       "id": "inequalities-g48",

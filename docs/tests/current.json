@@ -170,7 +170,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Distribute: $3(2x - 4) = 6x - 12$. Then add $5$: $6x - 12 + 5 = 6x - 7$. The choice $6x - 12$ forgets to add $5$. Distributing $3$ only to $2x$ would give $6x - 4$."
+      "explanation": "Distribute: $3(2x - 4) = 6x - 12$. Then add $5$: $6x - 12 + 5 = 6x - 7$. The choice $6x - 12$ forgets to add $5$. The choice $6x + 1$ distributes $3$ only onto $2x$ and then adds $5$: $6x - 4 + 5 = 6x + 1$. The choice $5x - 7$ adds the coefficients instead of multiplying: $2x + 3x = 5x$, then $5x - 12 + 5 = 5x - 7$."
     },
     {
       "id": "gcf-lcm-q6",
@@ -198,7 +198,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "The next time they leave together is the least common multiple of $8$ and $12$. As in the previous method, $\\mathrm{LCM}(8, 12) = 24$. Check: $24$ is a multiple of both $8$ and $12$, and no smaller positive number is. Choice $a$ is the GCF, which answers a sharing question, not a “when do they meet again” question. Choice $b$ is $8 + 12$. Choice $d$ is $8 \\times 12$."
+      "explanation": "The next time they leave together is the least common multiple of $8$ and $12$. $\\mathrm{LCM}(8, 12) = 24$. Check: $24$ is a multiple of both $8$ and $12$, and no smaller positive number is. Choice $a$ is the GCF, which answers a sharing question, not a “when do they meet again” question. Choice $b$ is $8 + 12$. Choice $d$ is $8 \\times 12$."
     },
     {
       "id": "circles-q1",
@@ -254,7 +254,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "The base is a square of area $6 \\times 6 = 36$. Volume of a pyramid $= \\frac{1}{3} \\times ($area of the base$) \\times$ height $= \\frac{1}{3} \\times 36 \\times 5 = 60$. The choice $180$ is the prism volume $36 \\times 5$, without the $\\frac{1}{3}$. The choice $90$ uses $\\frac{1}{2}$ instead of $\\frac{1}{3}$. The choice $30$ halves the correct volume."
+      "explanation": "The base is a square of area $6 \\times 6 = 36$. Volume of a pyramid is $\\frac{1}{3}$ times the area of the base times the height: $\\frac{1}{3} \\times 36 \\times 5 = 60$. The choice $180$ is the prism volume $36 \\times 5$, without the $\\frac{1}{3}$. The choice $90$ uses $\\frac{1}{2}$ instead of $\\frac{1}{3}$. The choice $30$ halves the correct volume."
     },
     {
       "id": "four-operations-q10",
@@ -310,7 +310,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Change to improper fractions: $1\\frac{1}{4} = \\frac{5}{4}$ and $2\\frac{1}{2} = \\frac{5}{2}$. The LCD is $4$, so $\\frac{5}{2} = \\frac{10}{4}$. Then $\\frac{5}{4} + \\frac{10}{4} = \\frac{15}{4} = 3\\frac{3}{4}$. Choice $a$ adds the wholes and then adds the fractions with unlike denominators. Choice $c$ forgets part of the second fraction. Choice $d$ adds an extra whole."
+      "explanation": "Change to improper fractions: $1\\frac{1}{4} = \\frac{5}{4}$ and $2\\frac{1}{2} = \\frac{5}{2}$. The LCD is $4$, so $\\frac{5}{2} = \\frac{10}{4}$. Then $\\frac{5}{4} + \\frac{10}{4} = \\frac{15}{4} = 3\\frac{3}{4}$. Choice $a$ adds the wholes and then adds numerators and denominators: $\\frac{1}{4} + \\frac{1}{2}$ written as $\\frac{2}{6}$. Choice $c$ adds the wholes and only $\\frac{1}{4}$. Choice $d$ keeps $\\frac{1}{4}$, drops $\\frac{1}{2}$, and adds an extra whole: $1 + 2 + 1 = 4$ with fraction $\\frac{1}{4}$."
     },
     {
       "id": "scientific-notation-q8",
@@ -506,7 +506,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "The interior angles of a triangle add to $180^\\circ$. The third angle is $180^\\circ - 50^\\circ - 60^\\circ = 70^\\circ$. The choice $110^\\circ$ subtracts only $50^\\circ$ from $160^\\circ$ or otherwise misses one angle."
+      "explanation": "The interior angles of a triangle add to $180^\\circ$. The third angle is $180^\\circ - 50^\\circ - 60^\\circ = 70^\\circ$. The choice $110^\\circ$ adds the two given angles: $50^\\circ + 60^\\circ = 110^\\circ$. The choice $120^\\circ$ subtracts only $60^\\circ$ from $180^\\circ$."
     },
     {
       "id": "probability-q2",
@@ -814,7 +814,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The distributive property also says $a(b - c) = ab - ac$ when $b - c$ makes sense. So $9 \\times (50 - 2) = 9 \\times 50 - 9 \\times 2 = 450 - 18 = 432$. Check: $50 - 2 = 48$, and $9 \\times 48 = 432$. Choice $a$ subtracts $2$ without multiplying it by $9$. Choice $c$ adds the second product, which would match $9 \\times (50 + 2)$. Choice $d$ subtracts correctly but then adds the results."
+      "explanation": "The distributive property also says $a(b - c) = ab - ac$ when $b - c$ makes sense. So $9 \\times (50 - 2) = 9 \\times 50 - 9 \\times 2 = 450 - 18 = 432$. Check: $50 - 2 = 48$, and $9 \\times 48 = 432$. Choice $a$ subtracts $2$ without multiplying it by $9$. Choice $c$ adds the second product, which would match $9 \\times (50 + 2)$. Choice $d$ writes $450 - 18 = 468$, but $450 - 18 = 432$. The value $468$ is $450 + 18$."
     },
     {
       "id": "add-subtract-fractions-q6",
@@ -842,7 +842,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Add $\\frac{2}{5} + \\frac{1}{4}$. The least common denominator of $5$ and $4$ is $20$. Rewrite: $\\frac{2}{5} = \\frac{8}{20}$ and $\\frac{1}{4} = \\frac{5}{20}$. Add: $\\frac{8}{20} + \\frac{5}{20} = \\frac{13}{20}$. Choice $a$ adds numerators and adds denominators. Choice $b$ multiplies the fractions. Choice $d$ rewrites with a common denominator of $20$ incorrectly as $\\frac{8}{9}$."
+      "explanation": "Add $\\frac{2}{5} + \\frac{1}{4}$. The least common denominator of $5$ and $4$ is $20$. Rewrite: $\\frac{2}{5} = \\frac{8}{20}$ and $\\frac{1}{4} = \\frac{5}{20}$. Add: $\\frac{8}{20} + \\frac{5}{20} = \\frac{13}{20}$. Choice $a$ adds numerators and adds denominators. Choice $b$ ($\\frac{3}{20}$) adds the numerators and multiplies the denominators. Multiplying the fractions gives $\\frac{2}{5} \\times \\frac{1}{4} = \\frac{1}{10}$, not $\\frac{3}{20}$. Choice $d$ multiplies the first numerator by the second denominator and adds the denominators: $\\frac{2 \\times 4}{5 + 4} = \\frac{8}{9}$."
     },
     {
       "id": "expressions-q3",

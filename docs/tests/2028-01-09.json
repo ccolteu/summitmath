@@ -102,7 +102,7 @@
         },
         {
           "id": "b",
-          "text": "$8\\frac{6}{8}$"
+          "text": "$8\\frac{3}{4}$"
         },
         {
           "id": "c",
@@ -114,7 +114,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$8 \\times 8 = 64$, and $70 - 64 = 6$, so the mixed number is $8\\frac{6}{8}$."
+      "explanation": "$8 \\times 8 = 64$, and $70 - 64 = 6$, so the mixed number is $8\\frac{6}{8} = 8\\frac{3}{4}$."
     },
     {
       "id": "inequalities-g68",
@@ -186,7 +186,7 @@
         },
         {
           "id": "b",
-          "text": "$5(2 + 2) = 5\\times2\\times2$"
+          "text": "$5(2 + 2) = 5\\times2 + 2\\times2$"
         },
         {
           "id": "c",
@@ -394,7 +394,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Multiply numerators and denominators: $\\frac{9}{10}$. Simplify to get the keyed fraction."
+      "explanation": "Multiply numerators and denominators: $\\frac{9}{10}$. Simplify: $\\frac{9}{10} = \\frac{9}{10}$."
     },
     {
       "id": "add-subtract-fractions-g82",
@@ -618,7 +618,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "$35^2$ means $35$ multiplied $2$ times, which equals $1225$."
+      "explanation": "$35^2$ means $2$ factors of $35$, which equals $1225$."
     },
     {
       "id": "congruence-similarity-g107",
@@ -914,7 +914,7 @@
         },
         {
           "id": "b",
-          "text": "$6 < 11$"
+          "text": "$6 > 11$"
         },
         {
           "id": "c",
@@ -926,7 +926,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "On a number line, the number farther left is smaller. The true comparison is -11 < -6."
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-11 < -6$."
     },
     {
       "id": "fractions-g11",

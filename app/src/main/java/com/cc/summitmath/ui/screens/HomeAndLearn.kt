@@ -345,8 +345,15 @@ fun AboutScreen(onBack: () -> Unit) {
         ) {
             item {
                 Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                    Text("Summit Math", style = MaterialTheme.typography.headlineLarge)
-                    about.intro.forEach { paragraph ->
+                    about.intro.firstOrNull()?.let { headline ->
+                        Text(
+                            headline,
+                            style = MaterialTheme.typography.headlineSmall,
+                            fontWeight = FontWeight.Bold,
+                            color = Ink,
+                        )
+                    }
+                    about.intro.drop(1).forEach { paragraph ->
                         Text(paragraph, style = MaterialTheme.typography.bodyLarge, color = Ink)
                     }
                 }

@@ -32,19 +32,7 @@ Examples are worked line by line, with each step written out and a final answer.
 Lesson practice shows a full explanation after the student checks an answer: why the correct choice is right, and how to get there.
 Quiz and timed-test reviews list every question with the same kind of explanation, so a missed item becomes a short lesson instead of a bare score.
 
-LEARN
-Open a lesson. Read the definitions, properties, and proofs. Study at least 5 detailed examples. Then take the lesson practice: 12 four-choice questions, in increasing level of difficulty.
-
-QUIZ
-A mixed quiz draws 12 questions from every unit, easier ones first. Each unit also has its own 12-question quiz.
-
-TIMED TEST
-Each week has its own test: 34 questions in 45 minutes. Home shows the current week and how many days remain. A new test starts on Sunday. There is no penalty for guessing, so students should answer every question.
-
-PROGRESS
-Home shows today's goal, the weekly streak, and course progress. Progress lists lesson completion and recent scores, so you can see what is done and what still needs work.
-
-PARENT
+PARENTAL FEEDBACK
 A parent can check overall progress and progress in each unit. The check-in shows questions answered, percent correct, lessons done, timed-test scores, and a grade for each unit, so the parent can see what is going well and what still needs work, and guide the student to that practice.
 
 WHAT THE 37 LESSONS COVER

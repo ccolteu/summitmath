@@ -353,6 +353,24 @@ fun AboutScreen(onBack: () -> Unit) {
                             color = Ink,
                         )
                     }
+                    about.highlights.forEach { highlight ->
+                        Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                            Box(
+                                modifier = Modifier
+                                    .padding(top = 9.dp)
+                                    .size(8.dp)
+                                    .clip(CircleShape)
+                                    .background(Navy),
+                            )
+                            Text(
+                                highlight,
+                                style = MaterialTheme.typography.titleMedium,
+                                fontWeight = FontWeight.Bold,
+                                color = Ink,
+                                modifier = Modifier.weight(1f),
+                            )
+                        }
+                    }
                     about.intro.drop(1).forEach { paragraph ->
                         Text(paragraph, style = MaterialTheme.typography.bodyLarge, color = Ink)
                     }
@@ -499,6 +517,7 @@ private data class AboutContent(
     val lessonsHeading: String = "",
     val units: List<AboutUnit> = emptyList(),
     val footer: List<String> = emptyList(),
+    val highlights: List<String> = emptyList(),
 )
 
 private fun parseAbout(text: String): AboutContent {
@@ -507,6 +526,7 @@ private fun parseAbout(text: String): AboutContent {
     val sections = mutableListOf<AboutSection>()
     val units = mutableListOf<AboutUnit>()
     val footer = mutableListOf<String>()
+    val highlights = mutableListOf<String>()
     var facts = emptyList<AboutFact>()
     var lessonsHeading = ""
     var heading: String? = null
@@ -557,6 +577,10 @@ private fun parseAbout(text: String): AboutContent {
                 if (inLessons) lessonsHeading = line.lowercase().replaceFirstChar { it.titlecase() }
             }
             heading == null && line.isEmpty() -> flushIntro()
+            heading == null && line.startsWith("- ") -> {
+                flushIntro()
+                highlights += line.removePrefix("- ").trim()
+            }
             heading == null -> {
                 if (introBuf.isNotEmpty()) introBuf.append(' ')
                 introBuf.append(line)
@@ -577,7 +601,7 @@ private fun parseAbout(text: String): AboutContent {
     flushIntro()
     flushSection()
     flushUnit()
-    return AboutContent(intro, facts, sections, lessonsHeading, units, footer)
+    return AboutContent(intro, facts, sections, lessonsHeading, units, footer, highlights)
 }
 
 private fun aboutSection(heading: String, block: String): AboutSection {

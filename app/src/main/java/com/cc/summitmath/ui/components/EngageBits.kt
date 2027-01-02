@@ -239,6 +239,8 @@ fun rememberShortCelebration(trigger: Any?, durationMs: Long = 1400): Boolean {
             visible = true
             delay(durationMs)
             visible = false
+        } else {
+            visible = false
         }
     }
     return visible

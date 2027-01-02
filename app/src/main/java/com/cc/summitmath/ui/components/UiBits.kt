@@ -163,12 +163,7 @@ fun gradeChipLabel(grades: List<Int>): String? {
     val sorted = grades.distinct().sorted()
     if (sorted.isEmpty()) return null
     if (sorted.size == 1) return "Grade ${sorted.first()}"
-    val consecutive = sorted.last() - sorted.first() + 1 == sorted.size
-    return if (consecutive) {
-        "Grades ${sorted.first()}–${sorted.last()}"
-    } else {
-        "Grades ${sorted.joinToString(", ")}"
-    }
+    return "Grades ${sorted.first()}–${sorted.last()}"
 }
 
 @Composable
